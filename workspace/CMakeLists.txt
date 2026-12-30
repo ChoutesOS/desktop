@@ -116,7 +116,6 @@ set_package_properties(KF6QuickCharts PROPERTIES
     TYPE RUNTIME
 )
 
-find_package(KF6UserFeedback)
 
 find_package(KF6Baloo)
 set_package_properties(KF6Baloo PROPERTIES DESCRIPTION "File Searching"
@@ -441,7 +440,6 @@ if(TARGET KF6::NetworkManagerQt)
     add_subdirectory(geotimezoned)
 endif()
 add_subdirectory(menu)
-add_subdirectory(donationmessage)
 
 add_subdirectory(interactiveconsole)
 

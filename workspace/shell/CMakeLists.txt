@@ -55,13 +55,6 @@ set (plasma_shell_SRCS
     ${scripting_SRC}
 )
 
-if (TARGET KF6::UserFeedbackCore)
-    set(plasma_shell_SRCS
-        ${plasma_shell_SRCS}
-        userfeedback.cpp
-    )
-endif()
-
 kconfig_add_kcfg_files(plasma_shell_SRCS ../kcms/colors/colorssettings.kcfgc GENERATE_MOC)
 
 add_executable(plasmashell)
@@ -140,10 +133,6 @@ target_link_libraries(plasmashell PRIVATE
  Wayland::Client
 )
 target_link_libraries(plasmashell PRIVATE KF6::ConfigQml)
-if (TARGET KF6::UserFeedbackCore)
-    target_link_libraries(plasmashell PRIVATE KF6::UserFeedbackCore)
-    target_compile_definitions(plasmashell PRIVATE -DWITH_KUSERFEEDBACKCORE)
-endif()
 
 target_include_directories(plasmashell PRIVATE "${CMAKE_BINARY_DIR}")
 target_compile_definitions(plasmashell PRIVATE -DPROJECT_VERSION="${PROJECT_VERSION}")

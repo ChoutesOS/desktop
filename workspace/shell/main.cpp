@@ -10,10 +10,6 @@
 #include "debug.h"
 #include "shellcorona.h"
 #include "softwarerendernotifier.h"
-#ifdef WITH_KUSERFEEDBACKCORE
-#include "userfeedback.h"
-#endif
-
 #include <QApplication>
 #include <QCommandLineParser>
 #include <QDBusConnection>
@@ -148,17 +144,10 @@ int main(int argc, char *argv[])
 
         QCommandLineOption replaceOption({QStringLiteral("replace")}, i18n("Replace an existing instance"));
 
-#ifdef WITH_KUSERFEEDBACKCORE
-        QCommandLineOption feedbackOption(QStringList() << QStringLiteral("feedback"), i18n("Lists the available options for user feedback"));
-#endif
         cliOptions.addOption(dbgOption);
         cliOptions.addOption(noRespawnOption);
         cliOptions.addOption(shellPluginOption);
         cliOptions.addOption(replaceOption);
-#ifdef WITH_KUSERFEEDBACKCORE
-        cliOptions.addOption(feedbackOption);
-#endif
-
         aboutData.setupCommandLine(&cliOptions);
         cliOptions.process(app);
         aboutData.processCommandLine(&cliOptions);
@@ -171,14 +160,6 @@ int main(int argc, char *argv[])
             qCritical() << "starting invalid corona" << corona.shell();
             return 1;
         }
-
-#ifdef WITH_KUSERFEEDBACKCORE
-        auto userFeedback = new UserFeedback(&corona, &corona);
-        if (cliOptions.isSet(feedbackOption)) {
-            QTextStream(stdout) << userFeedback->describeDataSources();
-            return 0;
-        }
-#endif
 
         if (!cliOptions.isSet(noRespawnOption)) {
             KCrash::setFlags(KCrash::AutoRestart);

@@ -1,10 +1,6 @@
 add_subdirectory(desktoptheme)
 add_subdirectory(icons)
 
-if(KF6UserFeedback_FOUND)
-    add_subdirectory(feedback)
-endif()
-
 add_subdirectory(style)
 add_subdirectory(lookandfeel)
 add_subdirectory(colors)
