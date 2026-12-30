@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-framework
+pkgrel=1
+pkgdesc='ChoutesOS desktop: library the shell and its widgets are built on'
+_folder=framework
+_replaces=(libplasma)
+_cmake_options=()
+. "${startdir}/../common.sh"
+_setup_relations

@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-compositor
+pkgrel=1
+pkgdesc='ChoutesOS desktop: window manager and compositor'
+_folder=compositor
+_replaces=(kwin)
+_cmake_options=()
+. "${startdir}/../common.sh"
+_setup_relations

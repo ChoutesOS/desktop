@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-lockscreen
+pkgrel=1
+pkgdesc='ChoutesOS desktop: screen locker'
+_folder=lockscreen
+_replaces=(kscreenlocker)
+_cmake_options=()
+. "${startdir}/../common.sh"
+_setup_relations

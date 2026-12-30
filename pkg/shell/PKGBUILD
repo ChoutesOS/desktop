@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-shell
+pkgrel=1
+pkgdesc='ChoutesOS desktop: desktop and taskbar widgets, Start menu and settings modules'
+_folder=shell
+_replaces=(plasma-desktop)
+_cmake_options=()
+. "${startdir}/../common.sh"
+_setup_relations

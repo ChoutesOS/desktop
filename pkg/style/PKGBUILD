@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-style
+pkgrel=1
+pkgdesc='ChoutesOS desktop: ChoutesOS Classic app and window style'
+_folder=style
+_replaces=(breeze)
+_cmake_options=(-DBUILD_QT5=OFF)
+. "${startdir}/../common.sh"
+_setup_relations

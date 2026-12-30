@@ -1,4 +1,5 @@
-# Builds the whole desktop on the current base system, component by component.
+# Builds the pacman package of every component on the current base system, in order.
+# Nothing is signed or published.
 name: Build
 
 on:
@@ -24,11 +25,18 @@ jobs:
         run: pacman -Syu --noconfirm --needed base-devel git cmake ninja extra-cmake-modules ccache
       - uses: actions/checkout@v4
       - name: Build dependencies
-        run: scripts/build-deps "${GITHUB_WORKSPACE}/deps"
+        run: scripts/build-deps "${GITHUB_WORKSPACE}/deps" && cat "${GITHUB_WORKSPACE}"/deps/*.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: deps
           path: deps
-      - name: Build
-        run: scripts/build-all
+      - name: Build packages
+        run: scripts/build-packages
+      - name: Package list
+        run: for p in /tmp/pkg/*.pkg.tar.zst; do echo "== ${p##*/}"; pacman -Qip "${p}" | grep -E "^(Depends On|Provides|Conflicts With|Installed Size)"; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packages
+          path: /tmp/pkg/*.pkg.tar.zst
+          retention-days: 14

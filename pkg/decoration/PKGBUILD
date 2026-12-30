@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-decoration
+pkgrel=1
+pkgdesc='ChoutesOS desktop: window decoration library'
+_folder=decoration
+_replaces=(kdecoration)
+_cmake_options=()
+. "${startdir}/../common.sh"
+_setup_relations

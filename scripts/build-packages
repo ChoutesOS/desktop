@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Builds the pacman package of every component in order and installs each one, in place of the
+# base-system package it replaces, so the next component builds against it.
+# Run as root in a container of the base system; the packages land in $PKGDEST (default /tmp/pkg).
+set -euo pipefail
+root="$(cd "$(dirname "$0")/.." && pwd)"
+export PKGDEST="${PKGDEST:-/tmp/pkg}"
+mkdir -p "${PKGDEST}"
+id builder >/dev/null 2>&1 || useradd -m builder
+chown -R builder: "${root}" "${PKGDEST}"
+while read -r folder project pkg; do
+  [[ -z "${folder}" || "${folder}" == \#* ]] && continue
+  echo "::group::${folder}"
+  runuser -u builder -- env PKGDEST="${PKGDEST}" bash -c "cd '${root}/pkg/${folder}' && makepkg --nodeps --force --noconfirm --cleanbuild"
+  # --ask 4 answers yes to replacing the conflicting base-system package.
+  pacman -U --noconfirm --ask 4 "${PKGDEST}"/choutes-desktop-"${folder}"-[0-9]*.pkg.tar.zst
+  echo "::endgroup::"
+done < "${root}/scripts/components"
+ls -l "${PKGDEST}"

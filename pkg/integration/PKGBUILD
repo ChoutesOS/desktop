@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-integration
+pkgrel=1
+pkgdesc='ChoutesOS desktop: integration of Qt apps with the desktop'
+_folder=integration
+_replaces=(plasma-integration)
+_cmake_options=()
+. "${startdir}/../common.sh"
+_setup_relations

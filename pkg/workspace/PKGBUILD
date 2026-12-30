@@ -1,0 +1,9 @@
+# Maintainer: Choutes Project <admin@choutes.com>
+pkgname=choutes-desktop-workspace
+pkgrel=1
+pkgdesc='ChoutesOS desktop: shell, taskbar, notifications and session'
+_folder=workspace
+_replaces=(plasma-workspace)
+_cmake_options=(-DWITH_X11_SESSION=OFF)
+. "${startdir}/../common.sh"
+_setup_relations

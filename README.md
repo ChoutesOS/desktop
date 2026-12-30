@@ -38,14 +38,16 @@ Where each folder comes from is listed in [UPSTREAM.md](UPSTREAM.md).
 
 ## Building
 
-The CI builds every component in order on the current base system. To do the same by hand in a container of the base system:
+The CI builds a pacman package of every component, in order, on the current base system. Each package is named `choutes-desktop-<folder>` and takes the place of the base-system package it replaces. To do the same by hand, as root in a container of the base system:
 
 ```bash
 scripts/build-deps
-BUILD_DIR=/tmp/desktop-build scripts/build-all
+scripts/build-packages
 ```
 
-`build-all` installs each component into the system it runs on, so use a container or a throwaway machine.
+`build-packages` installs each package as soon as it is built, so use a container or a throwaway machine. The packages land in `/tmp/pkg`.
+
+The package files are in [`pkg`](pkg). After importing a new upstream version, run `scripts/rebrand.py` again so new text gets the ChoutesOS name too.
 
 ## Licence
 
