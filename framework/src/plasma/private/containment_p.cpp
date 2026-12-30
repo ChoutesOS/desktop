@@ -136,8 +136,8 @@ void ContainmentPrivate::containmentConstraintsEvent(Applet::Constraints constra
 
         action = q->internalAction(QStringLiteral("add widgets"));
         if (action) {
-            action->setEnabled(unlocked);
-            action->setVisible(unlocked);
+            action->setEnabled(false);
+            action->setVisible(false);
         }
 
         // tell the applets too

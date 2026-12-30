@@ -508,4 +508,11 @@ void AppletPrivate::resetConfigurationObject()
 
 uint AppletPrivate::s_maxAppletId = 0;
 
+bool AppletPrivate::isPanelContainment() const
+{
+    const auto *containment = qobject_cast<const Containment *>(q);
+    return containment
+        && (containment->containmentType() == Containment::Type::Panel || containment->containmentType() == Containment::Type::CustomPanel);
+}
+
 } // namespace Plasma

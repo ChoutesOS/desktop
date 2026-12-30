@@ -115,8 +115,9 @@ void Containment::init()
     QAction *configAction = internalAction(QStringLiteral("configure"));
     if (configAction) {
         if (d->type == Containment::Type::Panel || d->type == Containment::Type::CustomPanel) {
-            configAction->setText(i18n("Enter Edit Mode"));
-            configAction->setIcon(QIcon::fromTheme(QStringLiteral("document-edit")));
+            // ChoutesOS: the taskbar is set up from Settings, not from the taskbar itself.
+            configAction->setVisible(false);
+            configAction->setEnabled(false);
         } else {
             configAction->setText(i18nc("%1 is the name of the applet", "Configure %1...", title()));
         }
@@ -124,9 +125,9 @@ void Containment::init()
 
     QAction *appletBrowserAction = internalAction(QStringLiteral("add widgets"));
     if (appletBrowserAction) {
-        appletBrowserAction->setVisible(unlocked);
-        appletBrowserAction->setEnabled(unlocked);
-        connect(appletBrowserAction, SIGNAL(triggered()), this, SLOT(triggerShowAddWidgets()));
+        // ChoutesOS: widgets are not added by hand.
+        appletBrowserAction->setVisible(false);
+        appletBrowserAction->setEnabled(false);
     }
 
     if (immutability() != Types::SystemImmutable && corona()) {

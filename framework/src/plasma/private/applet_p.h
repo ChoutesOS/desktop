@@ -40,6 +40,8 @@ public:
     void setDestroyed(bool destroyed);
     void askDestroy();
     virtual void cleanUpAndDelete();
+    // True for a taskbar, which is never configured from itself on ChoutesOS.
+    bool isPanelContainment() const;
 
     void scheduleConstraintsUpdate(Applet::Constraints c);
     void scheduleModificationNotification();

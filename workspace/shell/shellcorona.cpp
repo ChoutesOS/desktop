@@ -252,6 +252,9 @@ void ShellCorona::init()
     setAction(QStringLiteral("manage-containments"), manageContainmentsAction);
     manageContainmentsAction->setIcon(QIcon::fromTheme(QStringLiteral("preferences-system-windows-effect-fadedesktop")));
     manageContainmentsAction->setText(i18nc("@action:button", "Manage Desktops and Panels…"));
+    // ChoutesOS: desktops and the taskbar are set up from Settings.
+    manageContainmentsAction->setVisible(false);
+    manageContainmentsAction->setEnabled(false);
     connect(manageContainmentsAction, &QAction::triggered, this, [this]() {
         if (m_shellContainmentConfig == nullptr) {
             m_shellContainmentConfig = new ShellContainmentConfig(this);
@@ -2292,6 +2295,9 @@ void ShellCorona::checkAddPanelAction()
     if (m_addPanelAction) {
         m_addPanelAction->setText(i18n("Add Panel"));
         m_addPanelAction->setIcon(QIcon::fromTheme(QStringLiteral("list-add")));
+        // ChoutesOS: taskbars are not added by hand; the style is picked in Settings.
+        m_addPanelAction->setVisible(false);
+        m_addPanelAction->setEnabled(false);
         setAction(QStringLiteral("add panel"), m_addPanelAction);
     }
 }

@@ -568,7 +568,7 @@ void Applet::flushPendingConstraintsEvents()
         QAction *configAction = d->actions.value(QStringLiteral("configure"));
         if (configAction) {
             if (d->hasConfigurationInterface) {
-                bool canConfig = unlocked || KAuthorized::authorize(QStringLiteral("plasma/allow_configure_when_locked"));
+                bool canConfig = (unlocked || KAuthorized::authorize(QStringLiteral("plasma/allow_configure_when_locked"))) && !d->isPanelContainment();
                 configAction->setVisible(canConfig);
                 configAction->setEnabled(canConfig);
             }
@@ -585,7 +585,7 @@ void Applet::flushPendingConstraintsEvents()
 
         action = d->actions.value(QStringLiteral("configure"));
         if (action && d->hasConfigurationInterface) {
-            bool canConfig = unlocked || KAuthorized::authorize(QStringLiteral("plasma/allow_configure_when_locked"));
+            bool canConfig = (unlocked || KAuthorized::authorize(QStringLiteral("plasma/allow_configure_when_locked"))) && !d->isPanelContainment();
             action->setVisible(canConfig);
             action->setEnabled(canConfig);
         }

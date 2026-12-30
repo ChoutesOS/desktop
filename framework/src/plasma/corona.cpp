@@ -284,6 +284,8 @@ void Corona::setImmutability(const Types::ImmutabilityType immutable)
             action->setVisible(true);
             break;
         }
+        action->setEnabled(false);
+        action->setVisible(false);
     }
 
     if (d->immutability != Types::SystemImmutable) {
@@ -302,6 +304,10 @@ void Corona::setImmutability(const Types::ImmutabilityType immutable)
 
 void Corona::setEditMode(bool edit)
 {
+    // ChoutesOS has no edit mode: the desktop and taskbar are set up from Settings.
+    if (edit) {
+        return;
+    }
     if (edit == d->editMode || (edit && d->immutability != Plasma::Types::Mutable)) {
         return;
     }
@@ -436,6 +442,8 @@ void CoronaPrivate::init()
     editAction->setAutoRepeat(true);
     editAction->setIcon(QIcon::fromTheme(QStringLiteral("document-edit")));
     editAction->setShortcutContext(Qt::ApplicationShortcut);
+    editAction->setVisible(false);
+    editAction->setEnabled(false);
 }
 
 void CoronaPrivate::toggleImmutability()
