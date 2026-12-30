@@ -40,3 +40,37 @@ jobs:
           name: packages
           path: /tmp/pkg/*.pkg.tar.zst
           retention-days: 14
+
+  vm:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ChoutesOS/packaging
+          path: packaging
+          sparse-checkout: packages/choutes-keyring
+      - uses: actions/download-artifact@v4
+        with:
+          name: packages
+          path: /tmp/pkg
+      - name: QEMU
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq qemu-system-x86 qemu-utils cloud-image-utils > /dev/null
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Desktop in a VM, screenshots
+        run: timeout 4800 bash scripts/vm-test/vm.sh /tmp/shots packaging/packages/choutes-keyring /tmp/pkg/*.pkg.tar.zst
+      - name: Screenshots in the log
+        if: always()
+        run: for f in /tmp/shots/*.png; do [ -f "$f" ] || continue; echo "===== IMAGE ${f##*/}"; base64 -w0 "$f"; echo; echo "===== END IMAGE"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: /tmp/shots
+          retention-days: 14
