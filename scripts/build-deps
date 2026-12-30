@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Installs what the components need to build, taken from the base system's own build files for
+# the packages they replace, and writes the list of each one to deps/<folder>.txt.
+set -euo pipefail
+root="$(cd "$(dirname "$0")/.." && pwd)"
+out="${1:-${root}/deps}"
+mkdir -p "${out}" /tmp/upstream-build
+all=()
+while read -r folder project pkg; do
+  [[ -z "${folder}" || "${folder}" == \#* ]] && continue
+  dir="/tmp/upstream-build/${pkg}"
+  [[ -d "${dir}" ]] || git clone -q --depth 1 "https://gitlab.archlinux.org/archlinux/packaging/packages/${pkg}.git" "${dir}"
+  make="$(cd "${dir}" && bash -c 'source PKGBUILD >/dev/null 2>&1; printf "%s\n" "${makedepends[@]}" "${checkdepends[@]}"')"
+  run="$(pacman -Si "${pkg}" | sed -n 's/^Depends On *: //p' | tr -s ' ' '\n' | grep -v '^None$' || true)"
+  {
+    echo "# ${pkg} $(pacman -Si "${pkg}" | sed -n 's/^Version *: //p')"
+    echo "[depends]"; printf '%s\n' ${run}
+    echo "[makedepends]"; printf '%s\n' ${make}
+  } > "${out}/${folder}.txt"
+  all+=(${run} ${make})
+done < "${root}/scripts/components"
+# Strip version constraints, keep each name once.
+mapfile -t names < <(printf '%s\n' "${all[@]}" | sed 's/[<>=].*//' | sort -u)
+pacman -S --noconfirm --needed "${names[@]}"

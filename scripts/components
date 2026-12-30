@@ -1,0 +1,10 @@
+# Components of the ChoutesOS desktop, in build order.
+# folder        upstream project      Arch package it replaces
+decoration      kdecoration           kdecoration
+framework       libplasma             libplasma
+style           breeze                breeze
+compositor      kwin                  kwin
+lockscreen      kscreenlocker         kscreenlocker
+workspace       plasma-workspace      plasma-workspace
+shell           plasma-desktop        plasma-desktop
+integration     plasma-integration    plasma-integration
