@@ -19,8 +19,8 @@ msgstr ""
 
 #: main.cpp:60 plasmawindowedcorona.cpp:106
 #, kde-format
-msgid "Plasma Windowed"
-msgstr "窗口化 Plasma"
+msgid "ChoutesOS Windowed"
+msgstr "窗口化 ChoutesOS"
 
 #: main.cpp:62
 #, kde-format
@@ -32,7 +32,7 @@ msgstr "启用 QML Javascript 调试器"
 msgid ""
 "Makes the plasmoid stay alive in the Notification Area, even when the window "
 "is closed."
-msgstr "保持 Plasma 小程序在通知区域中存在，即使它的窗口已被关闭。"
+msgstr "保持 ChoutesOS 小程序在通知区域中存在，即使它的窗口已被关闭。"
 
 #: main.cpp:67
 #, kde-format
@@ -47,7 +47,7 @@ msgstr "要打开的小程序。"
 #: main.cpp:72 plasmawindowedcorona.cpp:110
 #, kde-format
 msgid "Arguments to pass to the plasmoid."
-msgstr "要传递到 Plasma 小程序的参数。"
+msgstr "要传递到 ChoutesOS 小程序的参数。"
 
 #: main.cpp:73
 #, kde-format

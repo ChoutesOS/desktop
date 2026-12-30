@@ -556,7 +556,7 @@ msgstr "ஒளிபுகாமை"
 #: contents/configuration/PanelConfiguration.qml:465
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "The current Plasma style does not support opacity options."
+msgid "The current ChoutesOS style does not support opacity options."
 msgstr "தற்போதைய பிளாஸ்மா தோற்றத்திட்டம், ஒளிபுகாமையை மாற்றுவதை ஆதரிக்காது."
 
 #: contents/configuration/PanelConfiguration.qml:487

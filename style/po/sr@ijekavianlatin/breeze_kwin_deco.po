@@ -23,17 +23,17 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
+msgid "New Exception - ChoutesOS Classic Settings"
 msgstr "Novi izuzetak — postavke Povetarca"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
+msgid "Edit Exception - ChoutesOS Classic Settings"
 msgstr "Uređivanje izuzetka — postavke Povetarca"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
+msgid "Question - ChoutesOS Classic Settings"
 msgstr "Pitanje — postavke Povetarca"
 
 #: config/breezeexceptionlistwidget.cpp:168
@@ -50,7 +50,7 @@ msgstr "Ukloni"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
+msgid "Warning - ChoutesOS Classic Settings"
 msgstr "Upozorenje — postavke Povetarca"
 
 #: config/breezeexceptionlistwidget.cpp:300

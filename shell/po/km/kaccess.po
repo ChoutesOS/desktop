@@ -33,7 +33,7 @@ msgstr "khoemsokhem@khmeros.info,​​evannak@khmeros.info,piseth_dv@khmeros.in
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "ឧបករណ៍​មធ្យោបាយ​ងាយស្រួល​ KDE"
+msgstr "ឧបករណ៍​មធ្យោបាយ​ងាយស្រួល​ ChoutesOS"
 
 #: main.cpp:44
 #, kde-format

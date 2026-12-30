@@ -39,14 +39,14 @@ msgstr "Επανεκκίνηση"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Να επιτρέπεται στο Plasma η εμφάνιση:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Να επιτρέπεται στο ChoutesOS η εμφάνιση:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -58,13 +58,13 @@ msgstr "Υποδείξεις πινάκων και συστατικών"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
 "Επιτρέπει σε όλους τους πίνακες και τα συστατικά επιφάνειας εργασίας του "
-"Plasma να εμφανίζουν περιγραφικές υποδείξεις όταν περνά ο δείκτης από πάνω "
+"ChoutesOS να εμφανίζουν περιγραφικές υποδείξεις όταν περνά ο δείκτης από πάνω "
 "τους. Δεν επηρεάζει τις μικρές υποδείξεις στα μεμονωμένα κουμπιά και τα άλλα "
 "στοιχεία του περιβάλλοντος."
 
@@ -83,7 +83,7 @@ msgstr "Εμφάνιση αναδυόμενου παραθύρου σε αλλα
 #| "or volume"
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "Εμφάνιση μιας οθόνης για την ένδειξη αλλαγών κατάστασης, όπως η φωτεινότητα "
@@ -403,9 +403,9 @@ msgstr "Εμφάνιση μεγάλων υποδείξεων πινάκων κα
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Να επιτρέπεται στα συστατικά του Plasma να εμφανίζουν μεγάλες υποδείξεις "
+"Να επιτρέπεται στα συστατικά του ChoutesOS να εμφανίζουν μεγάλες υποδείξεις "
 "πινάκων και συστατικών όταν περνά ο δείκτης από πάνω τους"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -421,7 +421,7 @@ msgstr "Εμφάνιση οπτικής ανάδρασης για αλλαγές
 #| "Show an on-screen display to indicate status changes such as brightness "
 #| "or volume"
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "Εμφάνιση μιας οθόνης για την ένδειξη αλλαγών κατάστασης, όπως η φωτεινότητα "

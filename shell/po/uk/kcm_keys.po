@@ -45,7 +45,7 @@ msgstr "Керування вікнами"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "Робочий простір Плазми"
 
 #: globalaccelmodel.cpp:281

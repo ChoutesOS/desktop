@@ -25,7 +25,7 @@ msgstr ""
 #. i18n: ectx: label, entry (name), group (Theme)
 #: desktopthemesettings.kcfg:9
 #, kde-format
-msgid "Name of the current Plasma Style"
+msgid "Name of the current ChoutesOS Style"
 msgstr "Nykyisen Plasma-tyylin nimi"
 
 #: kcm.cpp:111
@@ -56,7 +56,7 @@ msgstr "Teeman poisto epäonnistui: %1"
 #: plasma-apply-desktoptheme.cpp:33
 #, kde-format
 msgid ""
-"This tool allows you to set the theme of the current Plasma session, without "
+"This tool allows you to set the theme of the current ChoutesOS session, without "
 "accidentally setting it to one that is either not available, or which is "
 "already set."
 msgstr ""
@@ -67,7 +67,7 @@ msgstr ""
 #: plasma-apply-desktoptheme.cpp:37
 #, kde-format
 msgid ""
-"The name of the theme you wish to set for your current Plasma session "
+"The name of the theme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
 "Plasma-istuntoon haluamasi teeman nimi (täydestä polkunimestä käytetään vain "
@@ -84,12 +84,12 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr "Pyydetty teema ”%1” on jo asetettu Plasma-teemaksi."
 
 #: plasma-apply-desktoptheme.cpp:76
 #, kde-format
-msgid "The current Plasma session's theme has been set to %1"
+msgid "The current ChoutesOS session's theme has been set to %1"
 msgstr "Plasman istunnon teemaksi on asetettu %1"
 
 #: plasma-apply-desktoptheme.cpp:78
@@ -101,7 +101,7 @@ msgstr "Teemaa ”%1” ei löytynyt. Teeman tulisi olla yksi seuraavista: %2"
 
 #: plasma-apply-desktoptheme.cpp:86
 #, kde-format
-msgid "You have the following Plasma themes on your system:"
+msgid "You have the following ChoutesOS themes on your system:"
 msgstr "Järjestelmään on asennettu seuraavat Plasma-teemat:"
 
 # Asetusten Plasma-tyylin valinnan pudotusvalikko, josta voi valita kaikki, tummat, vaaleat tai väriteemaan mukautuvat tyylit
@@ -155,25 +155,25 @@ msgstr "Muokkaa teemaa…"
 #: ui/main.qml:158
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Remove Plasma style"
+msgid "Remove ChoutesOS style"
 msgstr "Poista Plasma-tyyli"
 
 #: ui/main.qml:160
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete the active Plasma style"
+msgid "Cannot delete the active ChoutesOS style"
 msgstr "Aktiivista Plasma-tyyliä ei voi poistaa"
 
 #: ui/main.qml:162
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete system-installed Plasma styles"
+msgid "Cannot delete system-installed ChoutesOS styles"
 msgstr "Järjestelmän asentamia Plasma-tyylejä ei voi poistaa"
 
 #: ui/main.qml:170
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Don’t delete this Plasma style"
+msgid "Don’t delete this ChoutesOS style"
 msgstr "Älä poista tätä Plasma-tyyliä"
 
 #: ui/main.qml:189

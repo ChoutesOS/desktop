@@ -194,8 +194,8 @@ msgstr "Filtry"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
 "Tento widget byl napsán pro neznámou starší verzi Plasmy a není kompatibilní "
@@ -204,33 +204,33 @@ msgstr ""
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Tento widget byl napsán pro prostředí Plasma verze %1 a není kompatibilní s "
-"prostředím Plasma verze %2. Pro aktualizovanou verzi kontaktujte autora "
+"Tento widget byl napsán pro prostředí ChoutesOS verze %1 a není kompatibilní s "
+"prostředím ChoutesOS verze %2. Pro aktualizovanou verzi kontaktujte autora "
 "widgetu."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Tento widget byl napsán pro prostředí Plasma verze %1 a není kompatibilní s "
-"prostředím Plasma verze %2. Pro použití widgetu aktualizujte prostředí "
-"Plasma."
+"Tento widget byl napsán pro prostředí ChoutesOS verze %1 a není kompatibilní s "
+"prostředím ChoutesOS verze %2. Pro použití widgetu aktualizujte prostředí "
+"ChoutesOS."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Tento widget byl napsán pro prostředí Plasma verze %1 a není kompatibilní se "
+"Tento widget byl napsán pro prostředí ChoutesOS verze %1 a není kompatibilní se "
 "starší verzí instalovanou na tomto systému. Aktualizujte prosím prostředí "
-"Plasma, abyste mohli widget používat."
+"ChoutesOS, abyste mohli widget používat."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -381,8 +381,8 @@ msgstr "Kategorie:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Stáhnout nové widgety Plasma"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Stáhnout nové widgety ChoutesOS"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

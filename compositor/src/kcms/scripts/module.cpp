@@ -49,8 +49,8 @@ void Module::importScript()
     QFileDialog *dialog = new QFileDialog;
     dialog->setAttribute(Qt::WA_DeleteOnClose);
     dialog->setFileMode(QFileDialog::ExistingFile);
-    dialog->setWindowTitle(i18n("Import KWin Script"));
-    dialog->setNameFilter(i18n("KWin Script (*.kwinscript)"));
+    dialog->setWindowTitle(i18n("Import ChoutesOS Script"));
+    dialog->setNameFilter(i18n("ChoutesOS Script (*.kwinscript)"));
 
     connect(dialog, &QFileDialog::accepted, this, [this, dialog] {
         using namespace KPackage;
@@ -128,7 +128,7 @@ void Module::save()
         KJob *uninstallJob = PackageJob::uninstall(QStringLiteral("KWin/Script"), info.pluginId(), root.absolutePath());
         connect(uninstallJob, &KJob::result, this, [this, uninstallJob, info]() {
             if (!uninstallJob->errorString().isEmpty()) {
-                setErrorMessage(i18n("Error when uninstalling KWin Script: %1", uninstallJob->errorString()));
+                setErrorMessage(i18n("Error when uninstalling ChoutesOS Script: %1", uninstallJob->errorString()));
             } else {
                 // Clean up kwinrc
                 KConfigGroup kwinConfig(KSharedConfig::openConfig("kwinrc", KConfig::SimpleConfig), QStringLiteral("Plugins"));

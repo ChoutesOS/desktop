@@ -32,10 +32,10 @@ msgstr "wm consól"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
-"Osclaíonn sé seo consól idirghníomhach na deisce Plasma le conair scripte ar "
+"Osclaíonn sé seo consól idirghníomhach na deisce ChoutesOS le conair scripte ar "
 "an diosca."
 
 #: plasma-desktop-runner.cpp:29
@@ -47,9 +47,9 @@ msgstr "consól :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
-"Osclaíonn sé seo consól idirghníomhach KWin le conair scripte ar an diosca."
+"Osclaíonn sé seo consól idirghníomhach ChoutesOS le conair scripte ar an diosca."
 
 #: plasma-desktop-runner.cpp:32
 #, kde-format
@@ -59,10 +59,10 @@ msgstr "wm consól :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Oscail consól idirghníomhach na deisce Plasma"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "Oscail consól idirghníomhach na deisce ChoutesOS"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
-msgstr "Oscail consól idirghníomhach KWin"
+msgid "Open ChoutesOS interactive console"
+msgstr "Oscail consól idirghníomhach ChoutesOS"

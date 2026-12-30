@@ -22,13 +22,13 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
-msgstr "Імпортування скрипту KWin"
+msgid "Import ChoutesOS Script"
+msgstr "Імпортування скрипту ChoutesOS"
 
 #: module.cpp:53
 #, kde-format
-msgid "KWin Script (*.kwinscript)"
-msgstr "скрипт KWin (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
+msgstr "скрипт ChoutesOS (*.kwinscript)"
 
 #: module.cpp:65
 #, kde-format
@@ -48,8 +48,8 @@ msgstr "Скрипт «%1» успішно імпортовано."
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
-msgstr "Помилка під час спроби вилучити скрипт KWin: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
+msgstr "Помилка під час спроби вилучити скрипт ChoutesOS: %1"
 
 #: ui/main.qml:23
 #, kde-format

@@ -92,7 +92,7 @@ KCM.SimpleKCM {
             position: Kirigami.InlineMessage.Position.Header
             type: Kirigami.MessageType.Warning
             showCloseButton: true
-            text: i18nc("@info:usagetip", "Plasma is not designed to be usable with fonts smaller than 4pt. Size has been reset to 4pt.")
+            text: i18nc("@info:usagetip", "ChoutesOS is not designed to be usable with fonts smaller than 4pt. Size has been reset to 4pt.")
 
             Connections {
                 target: kcm

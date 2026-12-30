@@ -32,7 +32,7 @@ msgstr "swetakothi@gmail.com"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "KDE ઉપલબ્ધતા સાધન"
+msgstr "ChoutesOS ઉપલબ્ધતા સાધન"
 
 #: main.cpp:44
 #, kde-format

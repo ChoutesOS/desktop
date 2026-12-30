@@ -44,7 +44,7 @@ msgstr "Vindaugshandsaming"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "Plasma-arbeidsområde"
 
 #: globalaccelmodel.cpp:281

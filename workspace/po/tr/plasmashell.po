@@ -38,62 +38,62 @@ msgstr "Fare Eylemleri Eklentisini Yapılandır"
 #: desktopview.cpp:206
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "KDE Plasma 6.0 Geliştirme Sürümü"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS 6.0 Geliştirme Sürümü"
 
 #: desktopview.cpp:209
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "KDE Plasma 6.0 Alfa"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS 6.0 Alfa"
 
 #: desktopview.cpp:212
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "KDE Plasma 6.0 Beta 1"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS 6.0 Beta 1"
 
 #: desktopview.cpp:215
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "KDE Plasma 6.0 Beta 2"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS 6.0 Beta 2"
 
 #: desktopview.cpp:218
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "KDE Plasma 6.0 Sürüm Adayı 1"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS 6.0 Sürüm Adayı 1"
 
 #: desktopview.cpp:221
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "KDE Plasma 6.0 Sürüm Adayı 2"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS 6.0 Sürüm Adayı 2"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "KDE Plasma %1 Geliştirme Sürümü"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS %1 Geliştirme Sürümü"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "KDE Plasma %1 Beta"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS %1 Beta"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
-msgstr "KDE Plasma %1 Beta %2"
+msgid "ChoutesOS %1 Beta %2"
+msgstr "ChoutesOS %1 Beta %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "KDE Plasma %1"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS %1"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -104,8 +104,8 @@ msgstr "Hataları bildirmek için bugs.kde.org adresine gidin"
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
-msgstr "Plasma Sürümünü Kopyala"
+msgid "Copy ChoutesOS Version"
+msgstr "ChoutesOS Sürümünü Kopyala"
 
 #: desktopview.cpp:278
 #, kde-format
@@ -163,13 +163,13 @@ msgstr "Düzenleme Kipinden Çık"
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
-msgstr "Plasma Kabuğu"
+msgid "ChoutesOS Shell"
+msgstr "ChoutesOS Kabuğu"
 
 #: main.cpp:139
 #, kde-format
 msgid "Enable QML Javascript debugger"
-msgstr "Plasma Kabuğu"
+msgstr "ChoutesOS Kabuğu"
 
 #: main.cpp:142
 #, kde-format
@@ -193,17 +193,17 @@ msgstr "Kullanıcı geri bildirimi için kullanılabilir seçenekleri listeler"
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
-msgstr "Plasma Başlatılamadı"
+msgid "ChoutesOS Failed To Start"
+msgstr "ChoutesOS Başlatılamadı"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
-"Plasma, OpenGL 2’yi doğru kullanamadığı için başlatılamadı.\n"
+"ChoutesOS, OpenGL 2’yi doğru kullanamadığı için başlatılamadı.\n"
 "Lütfen grafik sürücülerinizin doğru şekilde kurulduğundan emin olun."
 
 #: osd.cpp:70

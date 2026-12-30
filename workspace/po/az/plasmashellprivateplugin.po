@@ -195,11 +195,11 @@ msgstr "Süzgəclər"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Bu vidjet məlum  olmayan köhnə Plasma versiyası üçün yazılıb və plasma %1 "
+"Bu vidjet məlum  olmayan köhnə ChoutesOS versiyası üçün yazılıb və plasma %1 "
 "ilə uyğun deyil. Vidjetin yenilənmiş versiyası üçün onun müəllifinə müraciət "
 "edin."
 
@@ -209,10 +209,10 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"bu vidjet Plasma %1 üçün yazılb və Plasma %2 üçün uyğun deyil. Vidjetin yeni "
+"bu vidjet ChoutesOS %1 üçün yazılb və ChoutesOS %2 üçün uyğun deyil. Vidjetin yeni "
 "versiyası üçün onun müəllifinə müraciət edin."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
@@ -221,10 +221,10 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"bu vidjet Plasma %1 üçün yazılıb və Plasma %2 ilə uyğun deyil. Vidjeti "
+"bu vidjet ChoutesOS %1 üçün yazılıb və ChoutesOS %2 ilə uyğun deyil. Vidjeti "
 "istifadə edə bilmək üçün Plasmanı yeniləyin."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
@@ -233,11 +233,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Bu vidjet Plasma %1 üçün yazılıb və sonuncu Plasma versiyası ilə uyğun "
+"Bu vidjet ChoutesOS %1 üçün yazılıb və sonuncu ChoutesOS versiyası ilə uyğun "
 "deyil. Vidjeti istifadə edə bilmək üçün Plasmanı yeniləyin."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -389,8 +389,8 @@ msgstr "Kateqoriyalar:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Yeni Plasma vidjetini yükləmək"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Yeni ChoutesOS vidjetini yükləmək"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

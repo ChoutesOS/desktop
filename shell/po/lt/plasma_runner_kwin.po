@@ -21,10 +21,10 @@ msgstr ""
 
 #: kwin-runner.cpp:42
 #, kde-format
-msgid "Open KWin debug console"
-msgstr "Atverti KWin derinimo pultą"
+msgid "Open ChoutesOS debug console"
+msgstr "Atverti ChoutesOS derinimo pultą"
 
 #: kwin-runner.cpp:69
 #, kde-format
-msgid "Opens the KWin (Plasma Window Manager) debug console."
-msgstr "Atveria KWin (Plasma langų tvarkytuvės) derinimo pultą."
+msgid "Opens the ChoutesOS (ChoutesOS Window Manager) debug console."
+msgstr "Atveria ChoutesOS (ChoutesOS langų tvarkytuvės) derinimo pultą."

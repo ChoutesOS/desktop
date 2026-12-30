@@ -97,7 +97,7 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
@@ -114,7 +114,7 @@ msgstr "Прикажи све теме доступне на систему (и 
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
 "Путања %1 разрешена је у тему „%2“ за Ауроре (К‑вин), покушаћу да је "
@@ -138,7 +138,7 @@ msgstr "Тражена тема „%1“ је већ постављена као
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr "Тема показивача %1 успешно је примењена на текућу сесију Плазме"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -159,7 +159,7 @@ msgstr "Не могу да нађем тему „%1“. Тема треба д�
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
 msgstr "На систему имате следеће теме декорације прозора за К‑вин:"
 
 #: ui/Buttons.qml:85

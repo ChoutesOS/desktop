@@ -31,11 +31,11 @@ msgstr "nemhirsl@gmail.com"
 #: kcmqtquicksettingswidget.ui:23
 #, kde-format
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
-"Ove postavke podešavaju postavke Qt Quicka koje koristi Plasma. Mijenjanje "
+"Ove postavke podešavaju postavke Qt Quicka koje koristi ChoutesOS. Mijenjanje "
 "ovih postavki može da pokvari vašu površ. Podešavajte ih samo ako znate šta "
 "radite."
 

@@ -1152,21 +1152,21 @@ msgstr "fókusz"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
-"Ez az eszköz lehetővé teszi a jelenlegi Plasma munkamenet színsémájának "
+"Ez az eszköz lehetővé teszi a jelenlegi ChoutesOS munkamenet színsémájának "
 "beállítását anélkül, hogy véletlenül egy nem elérhetőt, vagy már "
 "beállítottat választana ki."
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"A Plasma munkamenethez beállítandó színséma neve (teljes elérési út megadása "
+"A ChoutesOS munkamenethez beállítandó színséma neve (teljes elérési út megadása "
 "esetén csak az útvonal utolsó része lesz figyelembe véve)"
 
 #: plasma-apply-colorscheme.cpp:47
@@ -1194,15 +1194,15 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"A kért „%1” téma már be van állítva, mint aktuálisa téma a jelenlegi Plasma "
+"A kért „%1” téma már be van állítva, mint aktuálisa téma a jelenlegi ChoutesOS "
 "munkamenetben."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
-msgstr "A(z) %1 színséma sikeresen beállítva a jelenlegi Plasma munkamenethez"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
+msgstr "A(z) %1 színséma sikeresen beállítva a jelenlegi ChoutesOS munkamenethez"
 
 #: plasma-apply-colorscheme.cpp:114
 #, kde-format

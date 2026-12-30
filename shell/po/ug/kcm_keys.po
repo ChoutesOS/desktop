@@ -43,8 +43,8 @@ msgstr "كۆزنەك باشقۇرۇش"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Plasma خىزمەت بوشلۇقى"
+msgid "ChoutesOS Workspace"
+msgstr "ChoutesOS خىزمەت بوشلۇقى"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

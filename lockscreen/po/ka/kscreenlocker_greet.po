@@ -56,8 +56,8 @@ msgstr "განბლოკვის შეცდომა"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma სამუშაო გარემოს ეკრანის დამბლოკის შემგებებელი"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS სამუშაო გარემოს ეკრანის დამბლოკის შემგებებელი"
 
 #: main.cpp:106
 #, kde-format

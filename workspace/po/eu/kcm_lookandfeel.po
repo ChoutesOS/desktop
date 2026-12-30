@@ -132,8 +132,8 @@ msgstr "Eragotzi --apply aukerak modu automatikoa ezgaitzea"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Berrezarri Plasma mahaigainaren antolamendua"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Berrezarri ChoutesOS mahaigainaren antolamendua"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -253,7 +253,7 @@ msgstr "Gorde uneko gaia"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 "Plasmaren uneko itxura- eta gai-ezarpenak gai global berri batean gordeko "
@@ -377,7 +377,7 @@ msgstr "Ikonoak"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "Plasmaren estiloa"
 
 #: ui/MoreOptions.qml:75

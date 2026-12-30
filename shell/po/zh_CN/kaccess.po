@@ -21,7 +21,7 @@ msgstr ""
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr ""
-"KDE China, Gou Zhuang, Guo Yunhe, Liang Qi, Tyson, Tan, Weng Xuetian, Xiong "
+"ChoutesOS China, Gou Zhuang, Guo Yunhe, Liang Qi, Tyson, Tan, Weng Xuetian, Xiong "
 "Jiang"
 
 #, kde-format

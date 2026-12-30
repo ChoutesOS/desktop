@@ -322,11 +322,11 @@ msgstr "Permetti l'uso come puntatore e tastiera"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Permetti ai controller di gioco di comportarsi come puntatori e tastiere in "
-"Plasma e nelle applicazioni non di gioco.<nl/><nl/>I giochi possono sempre "
+"ChoutesOS e nelle applicazioni non di gioco.<nl/><nl/>I giochi possono sempre "
 "usare il controller."
 
 #: ui/main.qml:51

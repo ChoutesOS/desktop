@@ -196,8 +196,8 @@ msgstr "Po&užívat šifrování"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Průvodce sítí pro KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Průvodce sítí pro ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

@@ -93,11 +93,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"KWin कृते भवन्तः यत् विण्डो अलङ्कारविषयं सेट् कर्तुम् इच्छन्ति तस्य नाम । पूर्णमार्गं पारयित्वा "
+"ChoutesOS कृते भवन्तः यत् विण्डो अलङ्कारविषयं सेट् कर्तुम् इच्छन्ति तस्य नाम । पूर्णमार्गं पारयित्वा "
 "तस्मिन् निर्देशिकायां विषयं अन्वेष्टुं प्रयतते, ततः तत् प्रयोजयिष्यति यदि निष्कर्षः कर्तुं शक्यते ।"
 
 #: kwin-applywindowdecoration.cpp:36
@@ -109,10 +109,10 @@ msgstr "प्रणाल्यां उपलभ्यमानानि स�
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"KWin Aurorae विषयवस्तु \"%2\" प्रति %1 समाधानं कृतम्, तत् च भवतः वर्तमानविषयत्वेन सेट् "
+"ChoutesOS Aurorae विषयवस्तु \"%2\" प्रति %1 समाधानं कृतम्, तत् च भवतः वर्तमानविषयत्वेन सेट् "
 "कर्तुं प्रयतते ।"
 
 #: kwin-applywindowdecoration.cpp:73
@@ -135,7 +135,7 @@ msgstr "अनुरोधितः विषयः \"%1\" पूर्वमे
 #| msgid ""
 #| "Successfully applied the cursor theme %1 to your current Plasma session"
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr "भवतः वर्तमानप्लाज्मासत्रे %1 इति कर्सरविषयं सफलतया प्रयुक्तम्"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -156,8 +156,8 @@ msgstr "\"%1\" इति विषयः न लब्धः । विषयः
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "भवतः प्रणाल्यां निम्नलिखित KWin विण्डो अलङ्कारविषयाणि सन्ति ।"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "भवतः प्रणाल्यां निम्नलिखित ChoutesOS विण्डो अलङ्कारविषयाणि सन्ति ।"
 
 #: ui/Buttons.qml:85
 #, kde-format

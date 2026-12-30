@@ -1150,21 +1150,21 @@ msgstr "فوكۇس"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
-"بۇ قورال نۆۋەتتىكى Plasma جەريانچاقنىڭ رەڭ ئۆرنىكىنى تەڭشەشكە يول قويىدۇ، "
+"بۇ قورال نۆۋەتتىكى ChoutesOS جەريانچاقنىڭ رەڭ ئۆرنىكىنى تەڭشەشكە يول قويىدۇ، "
 "ئۇنى ئىشلەتكىلى بولمايدىغان لايىھە قىلىپ تەڭشەش ياكى  ئىشلىتىلىۋاتقان لايىھە "
 "قىلىپ تەڭشەشتىن ساقلىنىدۇ."
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"نۆۋەتتىكى Plasma جەريانچاق (تولۇق يول يەتكۈزۈلسە يولنىڭ پەقەت ئاخىرقى "
+"نۆۋەتتىكى ChoutesOS جەريانچاق (تولۇق يول يەتكۈزۈلسە يولنىڭ پەقەت ئاخىرقى "
 "بۆلىكىلا ئىشلىتىلىدۇ) قا تەڭشىمەكچى بولغان رەڭ لايىھە ئىسمى"
 
 #: plasma-apply-colorscheme.cpp:47
@@ -1191,16 +1191,16 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"ئىلتىماس قىلىنغان ئۆرنەك «%1» ئاللىبۇرۇن نۆۋەتتىكى  Plasma جەريانچاقنىڭ "
+"ئىلتىماس قىلىنغان ئۆرنەك «%1» ئاللىبۇرۇن نۆۋەتتىكى  ChoutesOS جەريانچاقنىڭ "
 "ئۆرنىكىگە تەڭشەلگەن."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
 msgstr ""
-"رەڭ لايىھە ئۆرنىكى «%1» نۆۋەتتىكى Plasma جەريانچاققا مۇۋەپپەقىيەتلىك "
+"رەڭ لايىھە ئۆرنىكى «%1» نۆۋەتتىكى ChoutesOS جەريانچاققا مۇۋەپپەقىيەتلىك "
 "قوللىنىلدى"
 
 #: plasma-apply-colorscheme.cpp:114

@@ -21,7 +21,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr ""
 
 #: kcmaccess.cpp:126
@@ -854,7 +854,7 @@ msgstr ""
 msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
-"ប្រើ​យន្តការ​ជូនដំណឹង​ប្រព័ន្ធ​របស់ KDE រាល់​ពេល​ដែល​គ្រាប់ចុច​កែប្រែ ឬ គ្រាប់​ចុច​ចាក់សោ ផ្លាស់ ប្តូរ​សភាព​"
+"ប្រើ​យន្តការ​ជូនដំណឹង​ប្រព័ន្ធ​របស់ ChoutesOS រាល់​ពេល​ដែល​គ្រាប់ចុច​កែប្រែ ឬ គ្រាប់​ចុច​ចាក់សោ ផ្លាស់ ប្តូរ​សភាព​"
 "របស់វា"
 
 #: ui/ModifierKeys.qml:126

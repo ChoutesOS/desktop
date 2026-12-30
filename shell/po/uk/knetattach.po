@@ -203,8 +203,8 @@ msgstr "&Використовувати шифрування"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Майстер мережі KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Майстер мережі ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

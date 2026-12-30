@@ -126,7 +126,7 @@ msgstr "Estä --apply-valitsinta poistamista automaattista tilaa käytöstä"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "Palauta Plasma-työpöydän alkuperäinen asettelu"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -245,10 +245,10 @@ msgstr "Tallenna nykyinen teema"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Plasma nykyiset ulkoasu- ja teema-asetukset tallennetaan uudeksi "
+"ChoutesOS nykyiset ulkoasu- ja teema-asetukset tallennetaan uudeksi "
 "yleisteemaksi."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -370,7 +370,7 @@ msgstr "Kuvakkeet"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "Plasma-tyyli"
 
 #: ui/MoreOptions.qml:75

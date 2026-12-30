@@ -195,8 +195,8 @@ msgstr "암호화 사용하기(&U)"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE 네트워크 마법사"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS 네트워크 마법사"
 
 #: main.cpp:25
 #, kde-format

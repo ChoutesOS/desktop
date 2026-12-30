@@ -23,7 +23,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "צוות התרגום של KDE ישראל"
+msgstr "צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -195,8 +195,8 @@ msgstr "מסננים"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
 "הווידג׳ט הזה נכתב לגרסה ישנה יותר ולא ידועה של פלזמה ואין נתמך בפלזמה %1. נא "
@@ -205,7 +205,7 @@ msgstr ""
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
 "הווידג׳ט הזה נכתב לפלזמה %1 ואינו נתמך בפלזמה %2. נא ליצור קשר עם יוצרי "
@@ -214,8 +214,8 @@ msgstr ""
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
 "הווידג׳ט הזה נכתב לפלזמה %1 ואינו נתמך בפלזמה %2. נא לעדכן את פלזמה כדי "
 "להשתמש ביישומון."
@@ -223,8 +223,8 @@ msgstr ""
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
 "הווידג׳ט הזה נכתב לפלזמה %1 ואינו נתמך בגרסה הישנה יותר של פלזמה שמותקנת "
@@ -379,7 +379,7 @@ msgstr "קטגוריות:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
+msgid "Download New ChoutesOS Widgets"
 msgstr "הורדת יישומונים חדשים לפלזמה"
 
 #: shellprivate/widgetexplorer.cpp:245

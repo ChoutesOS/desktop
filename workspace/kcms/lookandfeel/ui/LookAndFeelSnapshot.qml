@@ -22,7 +22,7 @@ KCM.SimpleKCM {
             Layout.fillWidth: true
             Layout.margins: Kirigami.Units.gridUnit
 
-            text: i18nc("@info", "Plasma’s current appearance and theme settings will be saved in a new global theme.")
+            text: i18nc("@info", "ChoutesOS’s current appearance and theme settings will be saved in a new global theme.")
             textFormat: Text.PlainText
             wrapMode: Text.WordWrap
             horizontalAlignment: Text.AlignHCenter

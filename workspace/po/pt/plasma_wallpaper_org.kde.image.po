@@ -88,7 +88,7 @@ msgstr "Obter Novos Papéis de Parede…"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
+msgid "Based on whether the ChoutesOS style is light or dark "
 msgstr ""
 
 #: imagepackage/contents/ui/config.qml:209
@@ -215,19 +215,19 @@ msgstr "Remover a imagem de fundo"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Esta ferramenta permite-lhe atribuir uma imagem como papel de parede para a "
-"sessão do Plasma."
+"sessão do ChoutesOS."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Um ficheiro de imagem ou um KPackage de papel de parede instalado que deseja "
-"atribuir como papel de parede para a sua sessão do Plasma"
+"atribuir como papel de parede para a sua sessão do ChoutesOS"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -252,8 +252,8 @@ msgstr ""
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "Ocorreu um erro ao tentar atribuir o papel de parede do Plasma:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
+msgstr "Ocorreu um erro ao tentar atribuir o papel de parede do ChoutesOS:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -423,14 +423,14 @@ msgstr ""
 #, fuzzy, kde-kuit-format
 #| msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
-msgstr "Ocorreu um erro ao tentar atribuir o papel de parede do Plasma:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
+msgstr "Ocorreu um erro ao tentar atribuir o papel de parede do ChoutesOS:\n"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, fuzzy, kde-format
 #| msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
 msgid "An error occurred while attempting to open kscreenlockerrc config file."
-msgstr "Ocorreu um erro ao tentar atribuir o papel de parede do Plasma:\n"
+msgstr "Ocorreu um erro ao tentar atribuir o papel de parede do ChoutesOS:\n"
 
 #, fuzzy
 #~| msgid "Tiled"

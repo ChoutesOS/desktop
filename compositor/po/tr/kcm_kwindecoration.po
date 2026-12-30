@@ -98,11 +98,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"KWin için ayarlamak istediğiniz pencere dekorasyonu temasının adı. Tam bir "
+"ChoutesOS için ayarlamak istediğiniz pencere dekorasyonu temasının adı. Tam bir "
 "yol geçmek, o dizinde bir tema bulmaya çalışacak ve ardından eğer bir tema "
 "çıkarılabilirse bunu uygulayacaktır."
 
@@ -115,10 +115,10 @@ msgstr "Sistemde mevcut olan tüm temaları göster (ve mevcut tema hangisi ise)
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"%1 KWin Aurorae teması “%2” olarak çözüldü ve geçerli temanız olarak "
+"%1 ChoutesOS Aurorae teması “%2” olarak çözüldü ve geçerli temanız olarak "
 "ayarlanmaya çalışacak."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -140,8 +140,8 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
-msgstr "İşaretçi teması %1, geçerli Plasma oturumunuza başarıyla uygulandı"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
+msgstr "İşaretçi teması %1, geçerli ChoutesOS oturumunuza başarıyla uygulandı"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -161,8 +161,8 @@ msgstr "Tema “%1” bulunamadı. Tema şu seçeneklerden biri olmalı: %2"
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "Sisteminizde aşağıdaki KWin pencere dekorasyonu temalarına sahipsiniz:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "Sisteminizde aşağıdaki ChoutesOS pencere dekorasyonu temalarına sahipsiniz:"
 
 #: ui/Buttons.qml:85
 #, kde-format

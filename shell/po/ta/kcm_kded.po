@@ -38,7 +38,7 @@ msgstr "சேவையை துவக்க முடியவில்லை.
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
 "சேமிக்கப்பட்ட மாற்றங்களை பற்றி கே.டீ.யீ. சேவை மேலாளரிடம் (kded6-இடம்) தெரியப்படுத்த "
 "முடியவில்லை: %1 "

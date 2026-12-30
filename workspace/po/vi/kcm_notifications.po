@@ -119,13 +119,13 @@ msgstr ""
 #: ui/main.qml:107
 #, kde-format
 msgctxt "Vendor and product name"
-msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
-msgstr "Thông báo hiện được cung cấp bởi '%1 %2' thay vì Plasma."
+msgid "Notifications are currently provided by '%1 %2' instead of ChoutesOS."
+msgstr "Thông báo hiện được cung cấp bởi '%1 %2' thay vì ChoutesOS."
 
 #: ui/main.qml:111
 #, kde-format
-msgid "Notifications are currently not provided by Plasma."
-msgstr "Thông báo hiện không được cung cấp bởi Plasma."
+msgid "Notifications are currently not provided by ChoutesOS."
+msgstr "Thông báo hiện không được cung cấp bởi ChoutesOS."
 
 #: ui/main.qml:126
 #, kde-format

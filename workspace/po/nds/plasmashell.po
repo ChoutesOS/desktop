@@ -38,69 +38,69 @@ msgstr "Moduul instellen"
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:209
 #, fuzzy, kde-format
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:212
 #, fuzzy, kde-format
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:215
 #, fuzzy, kde-format
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:218
 #, fuzzy, kde-format
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:221
 #, fuzzy, kde-format
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:247
 #, fuzzy, kde-format
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "Plasma"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:251
 #, fuzzy, kde-format
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "Plasma"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
+msgid "ChoutesOS %1 Beta %2"
 msgstr ""
 
 #: desktopview.cpp:258
@@ -108,8 +108,8 @@ msgstr ""
 #| msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "Plasma"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -120,7 +120,7 @@ msgstr ""
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
+msgid "Copy ChoutesOS Version"
 msgstr ""
 
 #: desktopview.cpp:278
@@ -176,8 +176,8 @@ msgstr ""
 #: main.cpp:126
 #, fuzzy, kde-format
 #| msgid "Plasma"
-msgid "Plasma Shell"
-msgstr "Plasma"
+msgid "ChoutesOS Shell"
+msgstr "ChoutesOS"
 
 #: main.cpp:139
 #, kde-format
@@ -206,13 +206,13 @@ msgstr ""
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
+msgid "ChoutesOS Failed To Start"
 msgstr ""
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""

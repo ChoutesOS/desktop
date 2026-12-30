@@ -19,19 +19,19 @@ msgstr ""
 #: config/breezeexceptionlistwidget.cpp:88
 #, fuzzy, kde-format
 #| msgid "Warning - Oxygen Settings"
-msgid "New Exception - Breeze Settings"
+msgid "New Exception - ChoutesOS Classic Settings"
 msgstr "Wohrschoen - Oxygen-Instellen"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, fuzzy, kde-format
 #| msgid "Warning - Oxygen Settings"
-msgid "Edit Exception - Breeze Settings"
+msgid "Edit Exception - ChoutesOS Classic Settings"
 msgstr "Wohrschoen - Oxygen-Instellen"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, fuzzy, kde-format
 #| msgid "Question - Oxygen Settings"
-msgid "Question - Breeze Settings"
+msgid "Question - ChoutesOS Classic Settings"
 msgstr "Fraag - Oxygen-Instellen"
 
 #: config/breezeexceptionlistwidget.cpp:168
@@ -49,7 +49,7 @@ msgstr "Wegmaken"
 #: config/breezeexceptionlistwidget.cpp:300
 #, fuzzy, kde-format
 #| msgid "Warning - Oxygen Settings"
-msgid "Warning - Breeze Settings"
+msgid "Warning - ChoutesOS Classic Settings"
 msgstr "Wohrschoen - Oxygen-Instellen"
 
 #: config/breezeexceptionlistwidget.cpp:300

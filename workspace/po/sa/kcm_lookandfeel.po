@@ -124,8 +124,8 @@ msgstr ""
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Plasma Desktop लेआउट् पुनः सेट् कुर्वन्तु"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "ChoutesOS Desktop लेआउट् पुनः सेट् कुर्वन्तु"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -244,7 +244,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 
@@ -367,7 +367,7 @@ msgstr "चिह्नानि"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "प्लाज्मा शैली"
 
 #: ui/MoreOptions.qml:75

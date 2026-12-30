@@ -128,7 +128,7 @@ msgstr "Zabránit --apply ve vypnutí automatického režimu"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "Obnovit rozvržení pracovní plochy"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -249,10 +249,10 @@ msgstr "Uložit aktuální motiv"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Aktuální vzhled a nastavení motivu aplikace Plasma budou uloženy v novém "
+"Aktuální vzhled a nastavení motivu aplikace ChoutesOS budou uloženy v novém "
 "globálním motivu."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -373,8 +373,8 @@ msgstr "Ikony"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Styl Plasma"
+msgid "ChoutesOS Style"
+msgstr "Styl ChoutesOS"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

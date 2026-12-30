@@ -25,14 +25,14 @@ msgstr "ਚਲਾਓ(&E)"
 #: interactiveconsole.cpp:66
 #, kde-format
 msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
-msgid "Plasma"
+msgid "ChoutesOS"
 msgstr "ਪਲਾਜ਼ਮਾ"
 
 #: interactiveconsole.cpp:67
 #, kde-format
 msgctxt "Toolbar Button to switch to KWin Scripting Mode"
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: interactiveconsole.cpp:68
 #, kde-format

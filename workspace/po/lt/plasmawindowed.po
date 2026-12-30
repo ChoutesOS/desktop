@@ -21,8 +21,8 @@ msgstr ""
 
 #: main.cpp:60 plasmawindowedcorona.cpp:106
 #, kde-format
-msgid "Plasma Windowed"
-msgstr "Languota Plasma"
+msgid "ChoutesOS Windowed"
+msgstr "Languota ChoutesOS"
 
 #: main.cpp:62
 #, kde-format
@@ -35,7 +35,7 @@ msgid ""
 "Makes the plasmoid stay alive in the Notification Area, even when the window "
 "is closed."
 msgstr ""
-"Priverčia Plasma įskiepį pasilikti pranešimų srityje net tuo atveju, jei yra "
+"Priverčia ChoutesOS įskiepį pasilikti pranešimų srityje net tuo atveju, jei yra "
 "užveriamas langas."
 
 #: main.cpp:67
@@ -51,7 +51,7 @@ msgstr "Programėlė, kurią atverti."
 #: main.cpp:72 plasmawindowedcorona.cpp:110
 #, kde-format
 msgid "Arguments to pass to the plasmoid."
-msgstr "Argumentai, kuriuos perduoti į Plasma įskiepį."
+msgstr "Argumentai, kuriuos perduoti į ChoutesOS įskiepį."
 
 #: main.cpp:73
 #, kde-format

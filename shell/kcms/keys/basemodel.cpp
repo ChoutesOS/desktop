@@ -191,7 +191,7 @@ QVariant BaseModel::data(const QModelIndex &index, int role) const
             return i18nc("@item:intable", "Window Management");
         }
         if (component.id == QLatin1String("plasmashell")) {
-            return i18nc("@item:intable", "Plasma Workspace");
+            return i18nc("@item:intable", "ChoutesOS Workspace");
         }
 
         return component.displayName;

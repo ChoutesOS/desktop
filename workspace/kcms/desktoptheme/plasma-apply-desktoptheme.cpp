@@ -30,11 +30,11 @@ int main(int argc, char **argv)
     auto *parser = new QCommandLineParser;
     parser->addHelpOption();
     parser->setApplicationDescription(
-        i18n("This tool allows you to set the theme of the current Plasma session, without accidentally setting it to one that is either not available, or "
+        i18n("This tool allows you to set the theme of the current ChoutesOS session, without accidentally setting it to one that is either not available, or "
              "which is already set."));
     parser->addPositionalArgument(
         QStringLiteral("themename"),
-        i18n("The name of the theme you wish to set for your current Plasma session (passing a full path will only use the last part of the path)"));
+        i18n("The name of the theme you wish to set for your current ChoutesOS session (passing a full path will only use the last part of the path)"));
     parser->addOption(QCommandLineOption(QStringLiteral("list-themes"), i18n("Show all the themes available on the system (and which is the current theme)")));
     parser->process(app);
 
@@ -52,7 +52,7 @@ int main(int argc, char **argv)
             requestedTheme = requestedTheme.split(dirSplit, Qt::SkipEmptyParts).constLast();
         }
         if (themeGroup.readEntry("name", u"default"_s) == requestedTheme) {
-            ts << i18n("The requested theme \"%1\" is already set as the theme for the current Plasma session.", requestedTheme) << Qt::endl;
+            ts << i18n("The requested theme \"%1\" is already set as the theme for the current ChoutesOS session.", requestedTheme) << Qt::endl;
             // Not an error condition really, let's just ignore that
         } else {
             bool found{false};
@@ -73,7 +73,7 @@ int main(int argc, char **argv)
                 availableThemes << currentTheme;
             }
             if (found) {
-                ts << i18n("The current Plasma session's theme has been set to %1", requestedTheme) << Qt::endl;
+                ts << i18n("The current ChoutesOS session's theme has been set to %1", requestedTheme) << Qt::endl;
             } else {
                 ts << i18n("Could not find theme \"%1\". The theme should be one of the following options: %2",
                            requestedTheme,
@@ -83,7 +83,7 @@ int main(int argc, char **argv)
             }
         }
     } else if (parser->isSet(QStringLiteral("list-themes"))) {
-        ts << i18n("You have the following Plasma themes on your system:") << Qt::endl;
+        ts << i18n("You have the following ChoutesOS themes on your system:") << Qt::endl;
         model->load();
         for (int i = 0; i < model->rowCount(); ++i) {
             QString themeName{model->data(model->index(i), ThemesModel::PluginNameRole).toString()};

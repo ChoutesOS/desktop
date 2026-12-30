@@ -184,8 +184,8 @@ msgstr "Bütün açılmış pəncərələri göstərmək"
 #, fuzzy, kde-format
 #| msgid "Plasma Desktop"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma İş masası"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS İş masası"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Panel düyməsində aktiv tətbiqlərin adı göstərilsin"

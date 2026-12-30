@@ -197,8 +197,8 @@ msgstr "&Verslöteln bruken"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Nettwark-Hölper vun KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Nettwark-Hölper vun ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

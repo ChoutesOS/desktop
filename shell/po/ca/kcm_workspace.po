@@ -41,14 +41,14 @@ msgstr "Reinicia"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Permet que el Plasma mostri:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Permet que el ChoutesOS mostri:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -60,12 +60,12 @@ msgstr "Consells del plafó i dels ginys"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Permet que tots els ginys del plafó i de l'escriptori del Plasma mostrin "
+"Permet que tots els ginys del plafó i de l'escriptori del ChoutesOS mostrin "
 "consells descriptius quan es passa per sobre amb el punter. Aquesta "
 "configuració no té cap efecte en els consells d'eina petits que es mostren "
 "en passar per sobre dels botons individuals i altres elements de la "
@@ -82,10 +82,10 @@ msgstr "Finestres emergents OSD de canvis d'estat"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Permet que els ginys del Plasma mostrin finestres emergents en pantalla "
+"Permet que els ginys del ChoutesOS mostrin finestres emergents en pantalla "
 "(OSD) de canvis com el volum i el nivell de lluminositat o el canvi de "
 "dispositius d'àudio."
 
@@ -390,9 +390,9 @@ msgstr "Mostra consells grans del plafó i dels ginys"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Permet que els ginys del Plasma mostrin consells d'eina un plafó grans del "
+"Permet que els ginys del ChoutesOS mostrin consells d'eina un plafó grans del "
 "plafó i dels ginys en passar-hi per sobre"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -405,10 +405,10 @@ msgstr "Mostra finestres emergents petites dels canvis d'estat"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Permet que els ginys del Plasma mostrin finestres emergents petites dels "
+"Permet que els ginys del ChoutesOS mostrin finestres emergents petites dels "
 "canvis d'estat com la lluminositat o el volum"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

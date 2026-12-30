@@ -25,11 +25,11 @@ PlasmaDesktopRunner::PlasmaDesktopRunner(QObject *parent, const KPluginMetaData 
     , m_kwinConsoleKeyword(i18nc("Note this is a KRunner keyword", "wm console"))
 {
     setObjectName(QLatin1String("Plasma-Desktop"));
-    addSyntax(m_desktopConsoleKeyword, i18n("Opens the Plasma desktop interactive console with a file path to a script on disk."));
+    addSyntax(m_desktopConsoleKeyword, i18n("Opens the ChoutesOS desktop interactive console with a file path to a script on disk."));
     addSyntax(i18nc("Note this is a KRunner keyword", "desktop console :q:"),
-              i18n("Opens the Plasma desktop interactive console with a file path to a script on disk."));
-    addSyntax(m_kwinConsoleKeyword, i18n("Opens the KWin interactive console with a file path to a script on disk."));
-    addSyntax(i18nc("Note this is a KRunner keyword", "wm console :q:"), i18n("Opens the KWin interactive console with a file path to a script on disk."));
+              i18n("Opens the ChoutesOS desktop interactive console with a file path to a script on disk."));
+    addSyntax(m_kwinConsoleKeyword, i18n("Opens the ChoutesOS interactive console with a file path to a script on disk."));
+    addSyntax(i18nc("Note this is a KRunner keyword", "wm console :q:"), i18n("Opens the ChoutesOS interactive console with a file path to a script on disk."));
 }
 
 void PlasmaDesktopRunner::match(RunnerContext &context)
@@ -39,7 +39,7 @@ void PlasmaDesktopRunner::match(RunnerContext &context)
         match.setId(QStringLiteral("plasma-desktop-console"));
         match.setCategoryRelevance(QueryMatch::CategoryRelevance::Highest);
         match.setIconName(QStringLiteral("plasma"));
-        match.setText(i18n("Open Plasma desktop interactive console"));
+        match.setText(i18n("Open ChoutesOS desktop interactive console"));
         match.setRelevance(1.0);
         context.addMatch(match);
     }
@@ -48,7 +48,7 @@ void PlasmaDesktopRunner::match(RunnerContext &context)
         match.setId(QStringLiteral("plasma-desktop-console"));
         match.setCategoryRelevance(QueryMatch::CategoryRelevance::Highest);
         match.setIconName(QStringLiteral("kwin"));
-        match.setText(i18n("Open KWin interactive console"));
+        match.setText(i18n("Open ChoutesOS interactive console"));
         match.setRelevance(1.0);
         context.addMatch(match);
     }

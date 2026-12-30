@@ -79,8 +79,8 @@ msgstr "동적 배경 그림 전환:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "Plasma 스타일이 밝음인가 어두움인가에 따라서"
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "ChoutesOS 스타일이 밝음인가 어두움인가에 따라서"
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -202,16 +202,16 @@ msgstr "배경 그림 삭제"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
-msgstr "이 도구를 사용하여 Plasma 세션의 배경 그림을 설정할 수 있습니다."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
+msgstr "이 도구를 사용하여 ChoutesOS 세션의 배경 그림을 설정할 수 있습니다."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
-"Plasma 세션의 배경 그림으로 설정할 그림 파일이나 설치된 배경 그림 KPackage"
+"ChoutesOS 세션의 배경 그림으로 설정할 그림 파일이나 설치된 배경 그림 KPackage"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -235,8 +235,8 @@ msgstr "잘못된 채우기 모드 지정됨: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "Plasma 바탕 화면 배경 그림을 설정하는 중 오류 발생:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
+msgstr "ChoutesOS 바탕 화면 배경 그림을 설정하는 중 오류 발생:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -397,8 +397,8 @@ msgstr "둘 다"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
-msgstr "Plasma 바탕 화면 배경 그림을 설정하는 중 오류 발생:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
+msgstr "ChoutesOS 바탕 화면 배경 그림을 설정하는 중 오류 발생:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, kde-format

@@ -56,9 +56,9 @@ msgstr "Nie udało się odblokować"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
 msgstr ""
-"Program pozdrawiający z blokady ekranu Przestrzeni Roboczych Plazmy dla KDE"
+"Program pozdrawiający z blokady ekranu Przestrzeni Roboczych Plazmy dla ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

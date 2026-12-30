@@ -44,8 +44,8 @@ msgstr "Langų valdymas"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Plasma darbo sritis"
+msgid "ChoutesOS Workspace"
+msgstr "ChoutesOS darbo sritis"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

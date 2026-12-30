@@ -54,8 +54,8 @@ msgstr "הפעלת השירות נכשלה."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
-msgstr "שליחת הודעה למנהל שירות KDE‏ (kded6) על השינויים שנשמרו נכשלה: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
+msgstr "שליחת הודעה למנהל שירות ChoutesOS‏ (kded6) על השינויים שנשמרו נכשלה: %1"
 
 #: ui/main.qml:48
 #, kde-kuit-format

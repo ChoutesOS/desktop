@@ -60,8 +60,8 @@ msgstr "Ошибка разблокировки"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Приветствие блокировщика экрана для рабочего пространства KDE Plasma."
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Приветствие блокировщика экрана для рабочего пространства ChoutesOS."
 
 #: main.cpp:106
 #, kde-format

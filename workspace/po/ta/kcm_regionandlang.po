@@ -533,7 +533,7 @@ msgstr "இக்கணினியில் '%1' இல்லை"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
 "கே.டீ.யீ. செயலிகளை <link url='%1'> உங்கள் மொழிக்கு மொழிபெயர்க்க</link> உதவலாம்."

@@ -195,8 +195,8 @@ msgstr "&गुप्तीकरणस्य उपयोगं कुर्व
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE संजालविजार्डः"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS संजालविजार्डः"
 
 #: main.cpp:25
 #, kde-format

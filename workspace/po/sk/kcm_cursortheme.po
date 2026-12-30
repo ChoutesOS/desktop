@@ -85,7 +85,7 @@ msgstr "Časový limit v sekundách"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
@@ -96,7 +96,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
 "Názov témy kurzora myši, ktorú chcete nastaviť pre svoje aktuálne sedenie "
@@ -116,7 +116,7 @@ msgstr "Použitie konkrétnej veľkosti namiesto predvolenej veľkosti témy"
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
 "Požadovaná téma „%1“ je už nastavená ako téma pre aktuálne sedenie Plasmy."
@@ -124,7 +124,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
 "Téma kurzora myši %1 bola úspešne použitá na vaše aktuálne sedenie Plasmy"
@@ -132,11 +132,11 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
 "Ak chcete, aby sa novo použitá téma kurzora myši zobrazovala správne, musíte "
-"znovu spustiť Plasma sedenie."
+"znovu spustiť ChoutesOS sedenie."
 
 #: plasma-apply-cursortheme.cpp:89
 #, kde-format
@@ -154,8 +154,8 @@ msgstr "Vo vašom systéme máte nasledujúce témy kurzora myši:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(Aktuálna téma tohto sedenia Plasma)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(Aktuálna téma tohto sedenia ChoutesOS)"
 
 #: ui/Delegate.qml:48
 #, kde-format

@@ -197,8 +197,8 @@ msgstr "暗号化を使用(&U)"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE ネットワークウィザード"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS ネットワークウィザード"
 
 #: main.cpp:25
 #, kde-format

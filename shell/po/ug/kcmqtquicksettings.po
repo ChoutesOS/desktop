@@ -32,11 +32,11 @@ msgstr "sahranbay@gmail.com, gheyret@gmail.com"
 #: kcmqtquicksettingswidget.ui:23
 #, kde-format
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
-"بۇ تەڭشەك Plasma ئىشلىتىدىغان QtQuick تەڭشىكىنى تەڭشەيدۇ. بۇ تەڭشەك ئۆزگەرسە "
+"بۇ تەڭشەك ChoutesOS ئىشلىتىدىغان QtQuick تەڭشىكىنى تەڭشەيدۇ. بۇ تەڭشەك ئۆزگەرسە "
 "ئۈستەلئۈستىنىڭ بۇزۇلۇشىنى كەلتۈرۈپ چىقىرىشى مۇمكىن. نېمە ئىش "
 "قىلىۋاتقانلىقىڭىزنى تولۇق چۈشەنگەندىلا ئاندىن بۇ تەڭشەكلەرنى ئۆزگەرتىڭ."
 

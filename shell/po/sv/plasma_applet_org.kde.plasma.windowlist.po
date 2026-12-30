@@ -178,8 +178,8 @@ msgstr "Inga öppna fönster"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma skrivbord"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS skrivbord"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Visa det aktiva programmets namn på panelknapp"

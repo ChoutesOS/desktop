@@ -223,7 +223,7 @@ void KDEDConfig::save()
         watcher->deleteLater();
 
         if (reply.isError()) {
-            Q_EMIT errorMessage(i18n("Failed to notify KDE Service Manager (kded6) of saved changed: %1", reply.error().message()));
+            Q_EMIT errorMessage(i18n("Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1", reply.error().message()));
             return;
         }
 

@@ -533,10 +533,10 @@ msgstr "시스템에 \"%1\"이(가) 포함되어 있지 않음"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
-"<link url='%1'>KDE 소프트웨어를 내 언어로 번역하는 것</link>을 도울 수 있는 "
+"<link url='%1'>ChoutesOS 소프트웨어를 내 언어로 번역하는 것</link>을 도울 수 있는 "
 "방법에 대해서 알아 보십시오."
 
 #: ui/AdvancedLanguageSelectPage.qml:246

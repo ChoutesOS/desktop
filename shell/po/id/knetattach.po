@@ -201,8 +201,8 @@ msgstr "&Gunakan enkripsi"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Asisten Jaringan KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Asisten Jaringan ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

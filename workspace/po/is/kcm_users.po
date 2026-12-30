@@ -459,7 +459,7 @@ msgstr "Tepid Teal"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "Plasma-blátt"
 
 #: src/ui/PicturesSheet.qml:39

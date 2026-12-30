@@ -191,39 +191,39 @@ msgstr "Szűrők"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Ez az elem ismeretlen Plasma verzióhoz készült, nem kompatibilis a Plasma %1 "
+"Ez az elem ismeretlen ChoutesOS verzióhoz készült, nem kompatibilis a ChoutesOS %1 "
 "verzióval. Lépjen kapcsolatba az elem szerzőjével egy frissített verzióért."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Ez az elem a Plasma %1 verziójához készült, és nem kompatibilis a Plasma %2 "
+"Ez az elem a ChoutesOS %1 verziójához készült, és nem kompatibilis a ChoutesOS %2 "
 "verzióval. Lépjen kapcsolatba az elem szerzőjével egy frissített verzióért."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Ez az elem a Plasma %1 verziójához készült, és nem kompatibilis a Plasma %2 "
+"Ez az elem a ChoutesOS %1 verziójához készült, és nem kompatibilis a ChoutesOS %2 "
 "verzióval. Frissítse a Plasmát az elem használatához."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Ez az elem a Plasma %1 verziójához készült, és nem kompatibilis a Plasma  "
+"Ez az elem a ChoutesOS %1 verziójához készült, és nem kompatibilis a ChoutesOS  "
 "legutóbbi verziójával. Frissítse a Plasmát az elem használatához."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -375,8 +375,8 @@ msgstr "Kategóriák:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Új Plasma elemek letöltése"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Új ChoutesOS elemek letöltése"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

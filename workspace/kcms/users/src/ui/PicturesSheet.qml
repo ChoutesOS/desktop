@@ -35,7 +35,7 @@ Kirigami.Dialog {
         {"name": i18nc("@item:intable", "Verdant Charm"),    "color": "#3DD425", "dark": false},
         {"name": i18nc("@item:intable", "Mellow Meadow"),    "color": "#00D485", "dark": false},
         {"name": i18nc("@item:intable", "Tepid Teal"),       "color": "#00D3B8", "dark": false},
-        {"name": i18nc("@item:intable", "Plasma Blue"),      "color": "#3DAEE9", "dark": true},
+        {"name": i18nc("@item:intable", "ChoutesOS Blue"),      "color": "#3DAEE9", "dark": true},
         {"name": i18nc("@item:intable", "Pon Purple"),       "color": "#B875DC", "dark": true},
         {"name": i18nc("@item:intable", "Bajo Purple"),      "color": "#926EE4", "dark": true},
         {"name": i18nc("@item:intable", "Burnt Charcoal"),   "color": "#232629", "dark": true},

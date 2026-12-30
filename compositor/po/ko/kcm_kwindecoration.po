@@ -93,7 +93,7 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
@@ -109,10 +109,10 @@ msgstr "시스템에 있는 모든 테마 표시(현재 테마 포함)"
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"%1은(는) KWin Aurorae 테마 \"%2\"(으)로 해석되었으며, 해당 테마를 현재 테마"
+"%1은(는) ChoutesOS Aurorae 테마 \"%2\"(으)로 해석되었으며, 해당 테마를 현재 테마"
 "로 설정합니다."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -133,8 +133,8 @@ msgstr "요청한 \"%1\" 테마는 현재 창 장식 테마로 설정되어 있�
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
-msgstr "현재 Plasma 세션 포인터 테마를 %1(으)로 설정함"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
+msgstr "현재 ChoutesOS 세션 포인터 테마를 %1(으)로 설정함"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -154,8 +154,8 @@ msgstr "테마 \"%1\"을(를) 찾을 수 없습니다. 다음 중 하나여야 �
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "시스템에 다음 KWin 창 장식 테마가 설치되어 있습니다:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "시스템에 다음 ChoutesOS 창 장식 테마가 설치되어 있습니다:"
 
 #: ui/Buttons.qml:85
 #, kde-format

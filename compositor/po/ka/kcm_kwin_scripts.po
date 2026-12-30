@@ -20,12 +20,12 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
+msgid "Import ChoutesOS Script"
 msgstr "KWin-ის სკრიპტის შემოტანა"
 
 #: module.cpp:53
 #, kde-format
-msgid "KWin Script (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
 msgstr "KWin-ის სკრიპტები (*.kwinscript)"
 
 #: module.cpp:65
@@ -46,7 +46,7 @@ msgstr "სკრიპტი წარმატებით იქნა შე
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
 msgstr "KWin-ის სკრიპტის წაშლის შეცდომა: %1"
 
 #: ui/main.qml:23

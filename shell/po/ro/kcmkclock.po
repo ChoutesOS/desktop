@@ -79,7 +79,7 @@ msgstr ""
 "<h1>Data și ora</h1> Acest modul din Configurări de sistem poate fi utilizat "
 "pentru a stabili data și ora sistemului. Deoarece aceste configurări nu vă "
 "afectează numai pe dumneavoastră ca utilizator, ci întregul sistem, le "
-"puteți modifica numai dacă ați pornit Configurări de sistem KDE cu drepturi "
+"puteți modifica numai dacă ați pornit Configurări de sistem ChoutesOS cu drepturi "
 "de root. Dacă nu aveți parola de root, dar credeți că data și/sau ora "
 "sistemului ar trebui corectate, contactați administratorul de sistem."
 

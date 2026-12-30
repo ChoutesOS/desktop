@@ -182,7 +182,7 @@ msgstr "אין חלונות פתוחים"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
+msgid "ChoutesOS Desktop"
 msgstr "שולחן העבודה פלזמה"
 
 #~ msgid "Show active application's name on Panel button"

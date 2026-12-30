@@ -200,8 +200,8 @@ msgstr "Gebruik Enkripsie"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE Netwerk Wysneus"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS Netwerk Wysneus"
 
 #: main.cpp:25
 #, kde-format

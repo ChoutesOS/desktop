@@ -35,11 +35,11 @@ msgstr "elchevive@opensuse.org, alvarenga@kde.org, guimarcalsilva@gmail.com"
 #: kcmqtquicksettingswidget.ui:23
 #, kde-format
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
-"Estas configurações ajustam as preferências do QtQuick usadas pelo Plasma. "
+"Estas configurações ajustam as preferências do QtQuick usadas pelo ChoutesOS. "
 "Modificá-las pode danificar sua área de trabalho. Apenas ajuste-as se você "
 "souber o que está fazendo."
 

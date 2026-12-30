@@ -55,7 +55,7 @@ msgstr "Aufheben der Sperre fehlgeschlagen"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
 msgstr ""
 "Anmeldungsdialog für die Bildschirmsperre des KDE-Plasma-Arbeitsbereichs"
 

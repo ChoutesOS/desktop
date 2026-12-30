@@ -25,9 +25,9 @@ int main(int argc, char **argv)
 
     QCommandLineParser parser;
     parser.addHelpOption();
-    parser.setApplicationDescription(i18n("This tool allows you to set an image as the wallpaper for the Plasma session."));
+    parser.setApplicationDescription(i18n("This tool allows you to set an image as the wallpaper for the ChoutesOS session."));
     parser.addPositionalArgument(QStringLiteral("imagefile"),
-                                 i18n("An image file or an installed wallpaper kpackage that you wish to set as the wallpaper for your Plasma session"));
+                                 i18n("An image file or an installed wallpaper kpackage that you wish to set as the wallpaper for your ChoutesOS session"));
 
     QCommandLineOption fillModeOption(QStringList() << QStringLiteral("f") << QStringLiteral("fill-mode"),
                                       i18n("Specify the fill mode (e.g., stretch, preserveAspectCrop, etc.)"),
@@ -109,7 +109,7 @@ int main(int argc, char **argv)
                 auto reply = QDBusConnection::sessionBus().call(message);
 
                 if (reply.type() == QDBusMessage::ErrorMessage) {
-                    ts << i18n("An error occurred while attempting to set the Plasma wallpaper:\n") << reply.errorMessage() << Qt::endl;
+                    ts << i18n("An error occurred while attempting to set the ChoutesOS wallpaper:\n") << reply.errorMessage() << Qt::endl;
                     errorCode = EXIT_FAILURE;
                 } else {
                     if (isKPackage) {

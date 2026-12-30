@@ -52,8 +52,8 @@ msgstr "Naciśnij prawy przycisk Ctrl, aby przechwycić wskaźnik"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "Kompozytor KDE Wayland %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "Kompozytor ChoutesOS Wayland %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -77,8 +77,8 @@ msgstr "Naciśnij prawy przycisk Ctrl, aby przechwycić wprowadzanie"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "Kompozytor KDE Wayland"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "Kompozytor ChoutesOS Wayland"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1298,8 +1298,8 @@ msgstr "Wiadomość do pokazania (na całym ekranie, bez obramowań)"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "Pomocnicze narzędzie KWin"
+msgid "ChoutesOS helper utility"
+msgstr "Pomocnicze narzędzie ChoutesOS"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1527,13 +1527,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "Zarządzanie oknami KDE"
+msgid "ChoutesOS window manager"
+msgstr "Zarządzanie oknami ChoutesOS"
 
 #: main.cpp:182
 #, kde-format
@@ -1699,8 +1699,8 @@ msgstr "Wydobądź dane językowe z locale1, a nie z ustawień użytkownika"
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Metoda wprowadzania, którą uruchamia KWin."
+msgid "Input method that ChoutesOS starts."
+msgstr "Metoda wprowadzania, którą uruchamia ChoutesOS."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1724,9 +1724,9 @@ msgstr "Wyłącz integrację KActivities."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr ""
-"Wyjdź po zamknięciu aplikacji sesji, która została uruchomiona przez KWin."
+"Wyjdź po zamknięciu aplikacji sesji, która została uruchomiona przez ChoutesOS."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4427,7 +4427,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4437,7 +4437,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"Informacje o wsparciu dla KWin:\n"
+"Informacje o wsparciu dla ChoutesOS:\n"
 "Pytając  na np. https://discuss.kde.org użyj wyświetlanych tu danych.\n"
 "Dostarczają one informacji o obecnie uruchomionym wystąpieniu, o opcjach, "
 "które są używane,\n"

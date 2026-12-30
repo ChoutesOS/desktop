@@ -201,8 +201,8 @@ msgstr "&Użyj szyfrowania"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Pomocnik KDE od sieci"
+msgid "ChoutesOS Network Wizard"
+msgstr "Pomocnik ChoutesOS od sieci"
 
 #: main.cpp:25
 #, kde-format

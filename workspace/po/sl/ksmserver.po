@@ -61,7 +61,7 @@ msgstr "Brez bralnega dostopa do '%1'."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Med poskusom zagona Plasme je bila zaznana naslednja\n"
 "napaka v namestitvi:"
@@ -80,7 +80,7 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
 "Zanesljivi upravljalnik sej za Plasmo, ki se pogovarja po standardnem\n"

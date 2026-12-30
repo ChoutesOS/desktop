@@ -43,8 +43,8 @@ msgstr "Upravljanje oken"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Delovni prosto Plasma"
+msgid "ChoutesOS Workspace"
+msgstr "Delovni prosto ChoutesOS"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

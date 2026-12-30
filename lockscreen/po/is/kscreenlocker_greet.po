@@ -56,8 +56,8 @@ msgstr "Mistókst að aflæsa"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Kveðjuviðmót fyrir KDE Plasma skjálæsinguna"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Kveðjuviðmót fyrir ChoutesOS skjálæsinguna"
 
 #: main.cpp:106
 #, kde-format

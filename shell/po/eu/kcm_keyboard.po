@@ -227,7 +227,7 @@ msgstr "Eredua:"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "ZkBlok Plasma abiaraztean:"
+msgstr "ZkBlok ChoutesOS abiaraztean:"
 
 #: ui/main.qml:112
 #, kde-format

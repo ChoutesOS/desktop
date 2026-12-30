@@ -99,7 +99,7 @@ int main(int argc, char *argv[])
     QCoreApplication::setOrganizationDomain(QStringLiteral("kde.org"));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(i18n("Greeter for the KDE Plasma Workspaces Screen locker"));
+    parser.setApplicationDescription(i18n("Greeter for the ChoutesOS Workspaces Screen locker"));
     parser.addHelpOption();
     parser.addVersionOption();
 

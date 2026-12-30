@@ -38,62 +38,62 @@ msgstr "Nastavit modul činností myši"
 #: desktopview.cpp:206
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "KDE Plasma 6.0 Vývoj"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS 6.0 Vývoj"
 
 #: desktopview.cpp:209
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "KDE Plasma 6.0 Alpha"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS 6.0 Alpha"
 
 #: desktopview.cpp:212
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "KDE Plasma 6.0 Beta 1"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS 6.0 Beta 1"
 
 #: desktopview.cpp:215
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "KDE Plasma 6.0 Beta 2"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS 6.0 Beta 2"
 
 #: desktopview.cpp:218
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "KDE Plasma 6.0 RC1"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS 6.0 RC1"
 
 #: desktopview.cpp:221
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "KDE Plasma 6.0 RC2"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS 6.0 RC2"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "KDE Plasma %1 Vývoj"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS %1 Vývoj"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "KDE Plasma %1 Beta"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS %1 Beta"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
-msgstr "KDE Plasma %1 Beta %2"
+msgid "ChoutesOS %1 Beta %2"
+msgstr "ChoutesOS %1 Beta %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "KDE Plasma %1"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS %1"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -104,8 +104,8 @@ msgstr "Pro hlášení chyb použijte http://bugs.kde.org"
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
-msgstr "Zkopírovat verzi Plasma"
+msgid "Copy ChoutesOS Version"
+msgstr "Zkopírovat verzi ChoutesOS"
 
 #: desktopview.cpp:278
 #, kde-format
@@ -162,8 +162,8 @@ msgstr "Ukončit režim úprav"
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
-msgstr "Shell Plasma"
+msgid "ChoutesOS Shell"
+msgstr "Shell ChoutesOS"
 
 #: main.cpp:139
 #, kde-format
@@ -192,17 +192,17 @@ msgstr "Seznam dostupných voleb pro uživatelskou zpětnou vazbu"
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
-msgstr "Start Plasma selhal"
+msgid "ChoutesOS Failed To Start"
+msgstr "Start ChoutesOS selhal"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
-"Plasma se nemůže spustit protože nemůže správně používat OpenGL 2 nebo "
+"ChoutesOS se nemůže spustit protože nemůže správně používat OpenGL 2 nebo "
 "softwarovou zálohu.\n"
 "Prosím, zkontrolujte, že máte správně nastaveny ovladače."
 

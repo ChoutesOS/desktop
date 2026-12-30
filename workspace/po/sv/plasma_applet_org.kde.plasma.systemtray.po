@@ -84,14 +84,14 @@ msgid ""
 "Look for a setting in <application>%1</application> to disable its tray icon "
 "before doing it here. Some apps’ tray icons were not designed to be "
 "disabled, and using this setting may cause them to behave unexpectedly.<nl/"
-"><nl/>Use this setting at your own risk, and do not report issues to KDE or "
+"><nl/>Use this setting at your own risk, and do not report issues to ChoutesOS or "
 "the app’s author."
 msgstr ""
 "Leta efter en inställning i <application>%1</application> för att inaktivera "
 "dess ikon i systembrickan innan du gör det här. Vissa program har ikoner som "
 "inte har utformats för att inaktiveras, och om du använder inställningen kan "
 "de bete sig på oväntat sätt.<nl/><nl/>Använd inställningen på egen risk och "
-"rapportera inte problem till KDE eller programmets upphovsman."
+"rapportera inte problem till ChoutesOS eller programmets upphovsman."
 
 #: qml/ConfigGeneral.qml:177
 #, kde-format

@@ -34,9 +34,9 @@ msgstr "恢复索引"
 msgctxt "@info inlinemessage"
 msgid ""
 "This will disable file searching in KRunner and launcher menus, and remove "
-"extended metadata display from all KDE applications."
+"extended metadata display from all ChoutesOS applications."
 msgstr ""
-"这将禁用 KRunner 和 程序启动器菜单中的文件搜索，并从所有 KDE 应用程序中移除扩"
+"这将禁用 KRunner 和 程序启动器菜单中的文件搜索，并从所有 ChoutesOS 应用程序中移除扩"
 "展的元数据显示内容。"
 
 #: ui/main.qml:71

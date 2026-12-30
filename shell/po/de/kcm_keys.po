@@ -47,7 +47,7 @@ msgstr "Fensterverwaltung"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "Plasma-Arbeitsbereich"
 
 #: globalaccelmodel.cpp:281

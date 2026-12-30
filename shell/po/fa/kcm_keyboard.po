@@ -222,7 +222,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "قفل اعداد هنگام راه‌اندازی KDE"
+msgstr "قفل اعداد هنگام راه‌اندازی ChoutesOS"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

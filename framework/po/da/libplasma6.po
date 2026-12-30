@@ -218,19 +218,19 @@ msgstr "Ukendt applet"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Denne widget var skrevet til en ukendt ældre version af Plasma og er derfor "
-"ikke kompatibel med Plasma %1. Venligst kontakt forfatteren af widgeten for "
+"Denne widget var skrevet til en ukendt ældre version af ChoutesOS og er derfor "
+"ikke kompatibel med ChoutesOS %1. Venligst kontakt forfatteren af widgeten for "
 "en opdateret version."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 er ikke kompatibel med Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 er ikke kompatibel med ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, fuzzy, kde-format
@@ -238,10 +238,10 @@ msgstr "%1 er ikke kompatibel med Plasma %2"
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Denne widget var skrevet til Plasma %1 og er ikke kompatibel med Plasma %2. "
+"Denne widget var skrevet til ChoutesOS %1 og er ikke kompatibel med ChoutesOS %2. "
 "Kontakt venligst forfatteren af widgeten for en opdateret version."
 
 #: plasmaquick/appletquickitem.cpp:588
@@ -250,11 +250,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Denne widget var skrevet til Plasma %1 og er ikke kompatibel med Plasma %2. "
-"Opdatér venligst Plasma for at bruge widgeten."
+"Denne widget var skrevet til ChoutesOS %1 og er ikke kompatibel med ChoutesOS %2. "
+"Opdatér venligst ChoutesOS for at bruge widgeten."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -298,12 +298,12 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr ""
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
+msgid "ChoutesOS Package"
 msgstr "Plasma-pakke"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578

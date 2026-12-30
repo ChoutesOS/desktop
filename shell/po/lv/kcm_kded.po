@@ -43,9 +43,9 @@ msgstr "Neizdevās palaist servisu."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Neizdevās informēt KDE servisu pārvaldnieku („kded6“) par saglabātajām "
+"Neizdevās informēt ChoutesOS servisu pārvaldnieku („kded6“) par saglabātajām "
 "izmaiņām: %1"
 
 #: ui/main.qml:48

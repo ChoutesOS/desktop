@@ -57,8 +57,8 @@ msgstr "Atrakinti nepavyko"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Pasisveikinimo langas, skirtas KDE Plasma darbo sričių ekrano užraktui"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Pasisveikinimo langas, skirtas ChoutesOS darbo sričių ekrano užraktui"
 
 #: main.cpp:106
 #, kde-format

@@ -1184,7 +1184,7 @@ msgstr "фокус"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
@@ -1194,7 +1194,7 @@ msgstr ""
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
 "Име шеме боја коју желите да поставите за текућу сесију Плазме (ако задате "
@@ -1223,12 +1223,12 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr "Тражена шема „%1“ је већ постављена као шема текуће сесије Плазме."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
 msgstr "Шема боја %1 успјешно је примијењена на текућу сесију Плазме"
 
 #: plasma-apply-colorscheme.cpp:114

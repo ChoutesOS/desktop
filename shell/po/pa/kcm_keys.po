@@ -42,7 +42,7 @@ msgstr "ਵਿੰਡੋ ਇੰਤਜ਼ਾਮ"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "ਪਲਾਜ਼ਮਾ ਵਰਕਸਪੇਸ"
 
 #: globalaccelmodel.cpp:281

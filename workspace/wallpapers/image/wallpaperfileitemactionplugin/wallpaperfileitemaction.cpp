@@ -92,7 +92,7 @@ void WallpaperFileItemAction::setAsDesktopBackground(const QString &file)
         if (reply.isError()) {
             auto errorMessage = xi18ndc("plasma_wallpaper_org.kde.image",
                                         "@info %1 is the dbus error message",
-                                        "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1")
+                                        "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1")
                                     .arg(reply.error().message());
             qWarning() << errorMessage;
             error(errorMessage);

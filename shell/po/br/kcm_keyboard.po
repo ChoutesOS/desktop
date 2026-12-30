@@ -223,7 +223,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "Prennañ sifrennoù pa vez loc'het KDE"
+msgstr "Prennañ sifrennoù pa vez loc'het ChoutesOS"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

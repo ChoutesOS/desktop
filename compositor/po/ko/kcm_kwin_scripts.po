@@ -19,13 +19,13 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
-msgstr "KWin 스크립트 가져오기"
+msgid "Import ChoutesOS Script"
+msgstr "ChoutesOS 스크립트 가져오기"
 
 #: module.cpp:53
 #, kde-format
-msgid "KWin Script (*.kwinscript)"
-msgstr "KWin 스크립트 (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
+msgstr "ChoutesOS 스크립트 (*.kwinscript)"
 
 #: module.cpp:65
 #, kde-format
@@ -45,8 +45,8 @@ msgstr "\"%1\" 스크립트를 가져왔습니다."
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
-msgstr "KWin 스크립트 삭제 오류: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
+msgstr "ChoutesOS 스크립트 삭제 오류: %1"
 
 #: ui/main.qml:23
 #, kde-format

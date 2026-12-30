@@ -79,8 +79,8 @@ msgstr "Dynamische achtergrondafbeeldingen omschakelen:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "Gebaseerd op of de Plasma stijl licht of donker is"
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "Gebaseerd op of de ChoutesOS stijl licht of donker is"
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -202,19 +202,19 @@ msgstr "Achtergrondafbeelding verwijderen"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Dit hulpmiddel biedt u het instellen van een afbeelding als "
-"achtergrondafbeelding voor de Plasma sessie."
+"achtergrondafbeelding voor de ChoutesOS sessie."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Een afbeeldingsbestand of een geïnstalleerd achtergrondafbeelding uit "
-"kpackage dat u wilt instellen als de achtergrondafbeelding voor uw Plasma "
+"kpackage dat u wilt instellen als de achtergrondafbeelding voor uw ChoutesOS "
 "sessie"
 
 #: plasma-apply-wallpaperimage.cpp:33
@@ -242,9 +242,9 @@ msgstr "Ongeldige vulmodus gespecificeerd: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr ""
-"Er deed zich een fout voor tijdens het instellen van de Plasma "
+"Er deed zich een fout voor tijdens het instellen van de ChoutesOS "
 "achtergrondafbeelding:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
@@ -415,9 +415,9 @@ msgstr "Beide"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr ""
-"Er deed zich een fout voor tijdens het instellen van de Plasma "
+"Er deed zich een fout voor tijdens het instellen van de ChoutesOS "
 "achtergrondafbeelding:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108

@@ -135,8 +135,8 @@ msgstr ""
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Επαναφορά της διάταξης επιφάνειας εργασίας Plasma"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Επαναφορά της διάταξης επιφάνειας εργασίας ChoutesOS"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -258,10 +258,10 @@ msgstr "Αποθήκευση τρέχοντος θέματος"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Οι τρέχουσες ρυθμίσεις εμφάνισης και θεμάτων του Plasma θα αποθηκευτούν σε "
+"Οι τρέχουσες ρυθμίσεις εμφάνισης και θεμάτων του ChoutesOS θα αποθηκευτούν σε "
 "ένα νέο καθολικό θέμα."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -383,8 +383,8 @@ msgstr "Εικονίδια"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Στυλ Plasma"
+msgid "ChoutesOS Style"
+msgstr "Στυλ ChoutesOS"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

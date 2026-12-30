@@ -230,7 +230,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "สถานะปุ่มพิมพ์ NumLock เมื่อ KDE เริ่มการทำงาน"
+msgstr "สถานะปุ่มพิมพ์ NumLock เมื่อ ChoutesOS เริ่มการทำงาน"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

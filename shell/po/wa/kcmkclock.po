@@ -79,7 +79,7 @@ msgstr ""
 "eployî po defini li date et l' eure di l' ôrlodje do sistinme. Come ces "
 "apontiaedjes la n' afectèt nén seulmint vos mins tos les uzeus di "
 "l' éndjole, vos n' poloz candjî çoula ki cwand l' apontiaedje do sistinme di "
-"KDE est enondé pa root. Si vos n' kinoxhoz nén li scret da root, mins k' vos "
+"ChoutesOS est enondé pa root. Si vos n' kinoxhoz nén li scret da root, mins k' vos "
 "pinsez ki l' eure ou l' date do sistinme divèt esse candjeyes, atôtchîz "
 "l' manaedjeu do sistinme."
 

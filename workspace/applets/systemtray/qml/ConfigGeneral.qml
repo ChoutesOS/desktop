@@ -171,7 +171,7 @@ KCMUtils.ScrollViewKCM {
 
             Layout.fillWidth: true
             type: Kirigami.MessageType.Warning
-            text: xi18nc("@info:usagetip", "Look for a setting in <application>%1</application> to disable its tray icon before doing it here. Some apps’ tray icons were not designed to be disabled, and using this setting may cause them to behave unexpectedly.<nl/><nl/>Use this setting at your own risk, and do not report issues to KDE or the app’s author.", appName)
+            text: xi18nc("@info:usagetip", "Look for a setting in <application>%1</application> to disable its tray icon before doing it here. Some apps’ tray icons were not designed to be disabled, and using this setting may cause them to behave unexpectedly.<nl/><nl/>Use this setting at your own risk, and do not report issues to ChoutesOS or the app’s author.", appName)
             actions: [
                 Kirigami.Action {
                     text: i18nc("@action:button", "I understand the risks")

@@ -193,32 +193,32 @@ msgstr "Φίλτρα"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Αυτό το συστατικό γράφτηκε για μια άγνωστη παλαιότερη έκδοση του Plasma και "
-"δεν είναι συμβατό με το Plasma %1. Παρακαλούμε επικοινωνήστε με τον "
+"Αυτό το συστατικό γράφτηκε για μια άγνωστη παλαιότερη έκδοση του ChoutesOS και "
+"δεν είναι συμβατό με το ChoutesOS %1. Παρακαλούμε επικοινωνήστε με τον "
 "συγγραφέα του συστατικού για μια ενημερωμένη έκδοση."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Αυτό το συστατικό γράφτηκε για το Plasma %1 και δεν είναι συμβατό με το "
-"Plasma %2. Παρακαλούμε επικοινωνήστε με τον δημιουργό του συστατικού για μια "
+"Αυτό το συστατικό γράφτηκε για το ChoutesOS %1 και δεν είναι συμβατό με το "
+"ChoutesOS %2. Παρακαλούμε επικοινωνήστε με τον δημιουργό του συστατικού για μια "
 "ενημερωμένη έκδοση."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Αυτό το συστατικό γράφτηκε για το Plasma %1 και δεν είναι συμβατό με το "
-"Plasma %2. Παρακαλούμε ενημερώστε το Plasma για να χρησιμοποιήσετε το "
+"Αυτό το συστατικό γράφτηκε για το ChoutesOS %1 και δεν είναι συμβατό με το "
+"ChoutesOS %2. Παρακαλούμε ενημερώστε το ChoutesOS για να χρησιμοποιήσετε το "
 "συστατικό."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
@@ -227,12 +227,12 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Αυτό το συστατικό γράφτηκε για το Plasma %1 και δεν είναι συμβατό με την "
-"τελευταία έκδοση του Plasma. Παρακαλούμε ενημερώστε το Plasma για να "
+"Αυτό το συστατικό γράφτηκε για το ChoutesOS %1 και δεν είναι συμβατό με την "
+"τελευταία έκδοση του ChoutesOS. Παρακαλούμε ενημερώστε το ChoutesOS για να "
 "χρησιμοποιήσετε το συστατικό."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -392,8 +392,8 @@ msgstr "Κατηγορίες:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Λήψη νέων συστατικού Plasma"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Λήψη νέων συστατικού ChoutesOS"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

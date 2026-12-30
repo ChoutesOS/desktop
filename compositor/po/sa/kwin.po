@@ -43,7 +43,7 @@ msgstr "सूचकं ग्रहीतुं दक्षिणनियन�
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
+msgid "ChoutesOS Wayland Compositor %1"
 msgstr "WHERE Wayland रचनाकार %1"
 
 #: backends/wayland/wayland_output.cpp:495
@@ -70,7 +70,7 @@ msgstr "इनपुट् ग्रहीतुं right control key नुद�
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
+msgid "ChoutesOS Wayland Compositor"
 msgstr "केडीई वेलैण्ड रचनाकार"
 
 #: core/gpumanager.cpp:278
@@ -1291,8 +1291,8 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin सहायक उपयोगिता"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS सहायक उपयोगिता"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1561,13 +1561,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr "केविन्"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE विण्डो प्रबन्धकः"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS विण्डो प्रबन्धकः"
 
 #: main.cpp:182
 #, kde-format
@@ -1733,8 +1733,8 @@ msgstr "उपयोक्तुः विन्यासस्य अपेक�
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "KWin आरभ्यते इति निवेशविधिः ।"
+msgid "Input method that ChoutesOS starts."
+msgstr "ChoutesOS आरभ्यते इति निवेशविधिः ।"
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1758,8 +1758,8 @@ msgstr "KActivities एकीकरण अक्षम करें।"
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
-msgstr "KWin द्वारा आरब्धस्य सत्रस्य अनुप्रयोगस्य बन्दीकरणानन्तरं निर्गच्छन्तु ।"
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
+msgstr "ChoutesOS द्वारा आरब्धस्य सत्रस्य अनुप्रयोगस्य बन्दीकरणानन्तरं निर्गच्छन्तु ।"
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4468,7 +4468,7 @@ msgstr ""
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4478,7 +4478,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"KWin समर्थनसूचना:\n"
+"ChoutesOS समर्थनसूचना:\n"
 "समर्थनस्य अनुरोधं कुर्वन् निम्नलिखितसूचनाः उपयोक्तव्याः यथा- https://चर्चा.kde.org.\n"
 "वर्तमानकाले चालितस्य दृष्टान्तस्य विषये सूचनां ददाति, के विकल्पाः उपयुज्यन्ते,\n"
 "किं OpenGL चालकं तथा च के प्रभावाः चालिताः सन्ति।\n"

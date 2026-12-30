@@ -177,8 +177,8 @@ msgstr "ئوچۇق كۆزنەك يوق"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma ئۈستەلئۈستى"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS ئۈستەلئۈستى"
 
 #~ msgid "Show list of opened windows"
 #~ msgstr "ئېچىلغان كۆزنەكلەرنىڭ تىزىمىنى كۆرسەت"

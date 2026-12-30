@@ -1147,21 +1147,21 @@ msgstr "포커스"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
 "이 도구를 사용하여 사용할 수 없는 색 구성표를 실수로 선택하거나 이미 선택된 "
-"색 구성표를 다시 선택하지 않고 현재 Plasma 세션의 색 구성표를 설정할 수 있습"
+"색 구성표를 다시 선택하지 않고 현재 ChoutesOS 세션의 색 구성표를 설정할 수 있습"
 "니다."
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"현재 Plasma 세션에 적용할 색 구성표(전체 경로를 지정하면 마지막 부분만 사용)"
+"현재 ChoutesOS 세션에 적용할 색 구성표(전체 경로를 지정하면 마지막 부분만 사용)"
 
 #: plasma-apply-colorscheme.cpp:47
 #, kde-format
@@ -1185,13 +1185,13 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
-msgstr "요청한 \"%1\" 테마는 현재 Plasma 세션의 테마로 설정되어 있습니다."
+"ChoutesOS session."
+msgstr "요청한 \"%1\" 테마는 현재 ChoutesOS 세션의 테마로 설정되어 있습니다."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
-msgstr "현재 Plasma 세션 색 구성표를 %1(으)로 설정함"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
+msgstr "현재 ChoutesOS 세션 색 구성표를 %1(으)로 설정함"
 
 #: plasma-apply-colorscheme.cpp:114
 #, kde-format

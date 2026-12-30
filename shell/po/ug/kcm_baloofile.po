@@ -35,9 +35,9 @@ msgstr "ئىندېكسلىغۇچنى داۋاملاشتۇر"
 msgctxt "@info inlinemessage"
 msgid ""
 "This will disable file searching in KRunner and launcher menus, and remove "
-"extended metadata display from all KDE applications."
+"extended metadata display from all ChoutesOS applications."
 msgstr ""
-"بۇ KRunner ۋە قوزغاتقۇچ تىزىملىكىدىكى ھۆججەت ئىزدەشنى چەكلەيدۇ ۋە بارلىق KDE "
+"بۇ KRunner ۋە قوزغاتقۇچ تىزىملىكىدىكى ھۆججەت ئىزدەشنى چەكلەيدۇ ۋە بارلىق ChoutesOS "
 "پىروگراممىسىدىن كېڭەيتىلگەن تەپسىلىي سانلىق مەلۇمات كۆرسىتىشنى چىقىرىۋېتىدۇ."
 
 #: ui/main.qml:71

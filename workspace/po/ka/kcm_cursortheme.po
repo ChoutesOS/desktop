@@ -83,7 +83,7 @@ msgstr "ვადა წამებში"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
@@ -94,7 +94,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
 "მაჩვენებლის სქემის სახელი, რომელიც მიმდინარე Plasma-ის სესიაზე დაყენებაც "
@@ -115,7 +115,7 @@ msgstr "თემის ნაგულისხმევის მაგიე�
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
 "მოთხოვნილი თემა \"%1\" უკვე წარმოადგენს Plasma-ის მიმდინარე სესიის თემას."
@@ -123,7 +123,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
 "თაგუნას მაჩვენებლის თემა %1 თქვენს მიმდინარე Plasma-ის სესიაზე წარმატებით "
@@ -132,7 +132,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
 "ახლახან გადატარებული თაგუნას მაჩვენებლის თემის სწორად საჩვენებლად "
@@ -152,7 +152,7 @@ msgstr "თქვენ ამჟამად სისტემაში შე
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
+msgid "(Current theme for this ChoutesOS session)"
 msgstr "(მიმდინარე თემა ამ Plasma-ის სესიისთვის)"
 
 #: ui/Delegate.qml:48

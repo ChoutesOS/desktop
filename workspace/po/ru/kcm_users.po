@@ -468,7 +468,7 @@ msgstr "Тёплый чирок"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "Синяя плазма"
 
 # color names; hints: https://marc.info/?l=kde-i18n-doc&m=159355931105508&w=2 --aspotashev

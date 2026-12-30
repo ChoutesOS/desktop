@@ -120,7 +120,7 @@ void KAccessConfig::configureInvertShortcuts()
     KShortcutsDialog *dialog = new KShortcutsDialog(KShortcutsEditor::GlobalAction, KShortcutsEditor::LetterShortcutsDisallowed);
 
     KActionCollection *actionCollection = new KActionCollection(dialog, QStringLiteral("kwin"));
-    actionCollection->setComponentDisplayName(i18n("KWin"));
+    actionCollection->setComponentDisplayName(i18n("ChoutesOS"));
 
     QAction *a = actionCollection->addAction(QStringLiteral("Invert"));
     a->setText(i18n("Toggle Invert Effect"));
@@ -148,7 +148,7 @@ void KAccessConfig::configureZoomMagnifyShortcuts()
     KShortcutsDialog *dialog = new KShortcutsDialog(KShortcutsEditor::GlobalAction, KShortcutsEditor::LetterShortcutsDisallowed);
 
     KActionCollection *actionCollection = new KActionCollection(dialog, QStringLiteral("kwin"));
-    actionCollection->setComponentDisplayName(i18n("KWin"));
+    actionCollection->setComponentDisplayName(i18n("ChoutesOS"));
 
     if (zoomMagnifierSettings()->zoom()) {
         // Show zoom effect shortcuts

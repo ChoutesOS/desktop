@@ -215,38 +215,38 @@ msgstr "Nežinoma programėlė"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Šis valdiklis buvo sukurtas senesnei nežinomai Plasma versijai ir nėra "
-"suderinamas su Plasma %1. Norėdami gauti atnaujintą valdiklio versiją, "
+"Šis valdiklis buvo sukurtas senesnei nežinomai ChoutesOS versijai ir nėra "
+"suderinamas su ChoutesOS %1. Norėdami gauti atnaujintą valdiklio versiją, "
 "susisiekite su valdiklio kūrėju."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 yra nesuderinamas su Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 yra nesuderinamas su ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Šis valdiklis buvo sukurtas Plasma %1 versijai ir nėra suderinamas su Plasma "
+"Šis valdiklis buvo sukurtas ChoutesOS %1 versijai ir nėra suderinamas su ChoutesOS "
 "%2. Norėdami gauti atnaujintą valdiklio versiją, susisiekite su valdiklio "
 "kūrėju."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Šis valdiklis buvo sukurtas Plasma %1 versijai ir nėra suderinamas su Plasma "
-"%2. Norėdami naudoti valdiklį, atnaujinkite Plasma versiją."
+"Šis valdiklis buvo sukurtas ChoutesOS %1 versijai ir nėra suderinamas su ChoutesOS "
+"%2. Norėdami naudoti valdiklį, atnaujinkite ChoutesOS versiją."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -292,13 +292,13 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "Klaida paleidžiant Plasma"
+msgid "Error Starting ChoutesOS"
+msgstr "Klaida paleidžiant ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Plasma paketas"
+msgid "ChoutesOS Package"
+msgstr "ChoutesOS paketas"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

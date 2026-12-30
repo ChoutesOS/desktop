@@ -32,11 +32,11 @@ msgstr "pan93412@gmail.com, mail@kisaragi-hiu.com"
 #: kcmqtquicksettingswidget.ui:23
 #, kde-format
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
-"此處為 Plasma 所用的 QtQuick 設定。修改這些設定值可能會使您的桌面無法正常運"
+"此處為 ChoutesOS 所用的 QtQuick 設定。修改這些設定值可能會使您的桌面無法正常運"
 "作。請只在知道您所調整的設定值用途為何時再行調整。"
 
 #. i18n: ectx: property (text), widget (QLabel, label)

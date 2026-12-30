@@ -33,7 +33,7 @@ msgstr "កុងសូល wm"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr "បើក​កុងសូល​អន្តរកម្ម​ផ្ទៃតុ​ប្លាស្មា ដែលមាន​ផ្លូវ​ឯកសារ​ទៅ​ស្គ្រីប​នៅ​លើ​ថាស ។"
 
@@ -46,8 +46,8 @@ msgstr "កុងសូល​ផ្ទៃតុ :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
-msgstr "បើក​កុងសូល​អន្តរកម្ម KWin ដែលមាន​ផ្លូវ​ឯកសារ​ទៅ​ស្គ្រីប​នៅ​លើ​ថាស ។"
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
+msgstr "បើក​កុងសូល​អន្តរកម្ម ChoutesOS ដែលមាន​ផ្លូវ​ឯកសារ​ទៅ​ស្គ្រីប​នៅ​លើ​ថាស ។"
 
 #: plasma-desktop-runner.cpp:32
 #, kde-format
@@ -57,10 +57,10 @@ msgstr "wm console :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
+msgid "Open ChoutesOS desktop interactive console"
 msgstr "បើក​កុងសូល​អន្តរកម្ម​ផ្ទៃតុ​ប្លាស្មា"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
-msgstr "បើក​កុងសូល​អន្តរកម្ម KWin"
+msgid "Open ChoutesOS interactive console"
+msgstr "បើក​កុងសូល​អន្តរកម្ម ChoutesOS"

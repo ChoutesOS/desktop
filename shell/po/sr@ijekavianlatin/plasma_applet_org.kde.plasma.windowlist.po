@@ -184,5 +184,5 @@ msgstr "Nema otvorenih prozora"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma površ"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS površ"

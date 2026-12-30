@@ -507,8 +507,8 @@ msgstr "Berde-urdinxka epela"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
-msgstr "Plasma urdina"
+msgid "ChoutesOS Blue"
+msgstr "ChoutesOS urdina"
 
 #: src/ui/PicturesSheet.qml:39
 #, kde-format

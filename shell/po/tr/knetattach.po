@@ -200,8 +200,8 @@ msgstr "Ş&ifreleme kullan"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE Ağ Sihirbazı"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS Ağ Sihirbazı"
 
 #: main.cpp:25
 #, kde-format

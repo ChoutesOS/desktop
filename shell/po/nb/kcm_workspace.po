@@ -40,14 +40,14 @@ msgstr "Start på nytt"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Tillat Plasma å vise:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Tillat ChoutesOS å vise:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -59,7 +59,7 @@ msgstr "Hjelpebobler for panel og skjermelementer"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -80,7 +80,7 @@ msgstr "Skjermmelding-sprettopp for statusendringer"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "Tillater alle Plasma-skjermelementer å vise skjermmelding-sprettopp for "
@@ -401,7 +401,7 @@ msgstr "Vis forstørret panel og element hjelpebobler"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
 "Tillat Plasma-element å vise forstørret panel og skjermelement hjelpebobler "
 "ved sveving"
@@ -416,7 +416,7 @@ msgstr "Vis små sprettopp for statusendringer"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "Tillat plasma-element å vise små sprettopp for statusendringer som lyd- og "

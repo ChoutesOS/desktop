@@ -50,7 +50,7 @@ int main(int argc, char **argv)
                                 "tool will ensure it is a global theme package and then attempt to apply it"),
                            i18n("packagename"));
     QCommandLineOption _keepAuto = QCommandLineOption(QStringList() << QStringLiteral("k") << _k, i18n("Prevent --apply from disabling the automatic mode"));
-    QCommandLineOption _resetLayout = QCommandLineOption(QStringList() << _r, i18n("Reset the Plasma Desktop layout"));
+    QCommandLineOption _resetLayout = QCommandLineOption(QStringList() << _r, i18n("Reset the ChoutesOS Desktop layout"));
 
     QCommandLineParser parser;
     parser.addOption(_list);

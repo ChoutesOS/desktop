@@ -224,7 +224,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "Pre-KDE startup"
 msgid "Pre-startup Scripts"
-msgstr "KDE алдында бастау"
+msgstr "ChoutesOS алдында бастау"
 
 #: ui/main.qml:204
 #, kde-format

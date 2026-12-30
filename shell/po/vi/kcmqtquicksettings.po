@@ -34,11 +34,11 @@ msgstr "phu.nguyen@kdemail.net"
 #| "These settings adjust the QtQuick settings used by Plasma. Only adjust if "
 #| "you know what you are doing."
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
-"Các thiết lập này điều chỉnh các thiết lập QtQuick được dùng bởi Plasma. Chỉ "
+"Các thiết lập này điều chỉnh các thiết lập QtQuick được dùng bởi ChoutesOS. Chỉ "
 "điều chỉnh nếu bạn biết mình đang làm gì."
 
 #. i18n: ectx: property (text), widget (QLabel, label)

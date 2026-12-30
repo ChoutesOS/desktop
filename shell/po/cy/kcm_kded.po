@@ -40,7 +40,7 @@ msgstr "Methu dechrau'r gwasanaeth."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
 
 #: ui/main.qml:48

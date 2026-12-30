@@ -23,7 +23,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr "К‑вин"
 
 #: kcmaccess.cpp:126

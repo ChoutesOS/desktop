@@ -33,10 +33,10 @@ msgstr "كۆزنەك باشقۇرغۇچ تىزگىن تاختىسى"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
-"دىسكىدىكى قوليازما ھۆججەت يولىنى ئىشلىتىپ Plasma ئۈستەلئۈستى سۆزلىشىشچان "
+"دىسكىدىكى قوليازما ھۆججەت يولىنى ئىشلىتىپ ChoutesOS ئۈستەلئۈستى سۆزلىشىشچان "
 "تىزگىن تاختىسىنى ئاچىدۇ."
 
 #: plasma-desktop-runner.cpp:29
@@ -48,9 +48,9 @@ msgstr "ئۈستەلئۈستى تىزگىن تاختىسى :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
-"دىسكىدىكى قوليازمىدا بەلگىلەنگەن ھۆججەت يولىغا ئاساسەن KWin نىڭ تەسىرلىشىش "
+"دىسكىدىكى قوليازمىدا بەلگىلەنگەن ھۆججەت يولىغا ئاساسەن ChoutesOS نىڭ تەسىرلىشىش "
 "تىزگىن تاختىسىنى ئاچىدۇ."
 
 #: plasma-desktop-runner.cpp:32
@@ -61,10 +61,10 @@ msgstr "كۆزنەك باشقۇرغۇچ تىزگىن تاختىسى:q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Plasma ئۈستەلئۈستى تەسىرلىشىشچان تىزگىن تاختىسىنى ئاچىدۇ"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "ChoutesOS ئۈستەلئۈستى تەسىرلىشىشچان تىزگىن تاختىسىنى ئاچىدۇ"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
-msgstr "KWin نىڭ تەسىرلىشىشچان تىزگىن تاختىسىنى ئاچىدۇ"
+msgid "Open ChoutesOS interactive console"
+msgstr "ChoutesOS نىڭ تەسىرلىشىشچان تىزگىن تاختىسىنى ئاچىدۇ"

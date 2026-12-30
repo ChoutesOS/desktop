@@ -416,7 +416,7 @@ msgstr "Лаосча"
 #, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Keyboard Model"
-msgstr "KDE учун тугматаг воситаси"
+msgstr "ChoutesOS учун тугматаг воситаси"
 
 #: ui/main_phone.qml:72
 #, fuzzy, kde-format

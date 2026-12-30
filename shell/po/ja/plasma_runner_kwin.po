@@ -18,10 +18,10 @@ msgstr ""
 
 #: kwin-runner.cpp:42
 #, kde-format
-msgid "Open KWin debug console"
-msgstr "KWin デバッグコンソールを開く"
+msgid "Open ChoutesOS debug console"
+msgstr "ChoutesOS デバッグコンソールを開く"
 
 #: kwin-runner.cpp:69
 #, kde-format
-msgid "Opens the KWin (Plasma Window Manager) debug console."
-msgstr "KWin (Plasma ウィンドウマネージャ) のデバックコンソールを開きます。"
+msgid "Opens the ChoutesOS (ChoutesOS Window Manager) debug console."
+msgstr "ChoutesOS (ChoutesOS ウィンドウマネージャ) のデバックコンソールを開きます。"

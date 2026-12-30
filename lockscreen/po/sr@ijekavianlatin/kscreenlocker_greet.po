@@ -58,7 +58,7 @@ msgstr "Otključavanje propalo"
 # rewrite-msgid: /KDE Plasma Workspaces//
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
 msgstr "Pozdravni dijalog zaključavača ekrana"
 
 #: main.cpp:106

@@ -220,7 +220,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "Pre-KDE startup"
 msgid "Pre-startup Scripts"
-msgstr "KDE প্রারম্ভের পূর্বে"
+msgstr "ChoutesOS প্রারম্ভের পূর্বে"
 
 #: ui/main.qml:204
 #, kde-format

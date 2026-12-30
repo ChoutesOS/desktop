@@ -24,7 +24,7 @@ Loader {
         title: root.title
         fileMode: root.isSaveDialog ? QtDialogs.FileDialog.SaveFile : QtDialogs.FileDialog.OpenFile
         currentFolder: root.lastFolder || StandardPaths.standardLocations(StandardPaths.HomeLocation)[0]
-        nameFilters: [ i18n("KWin Rules (*.kwinrule)") ]
+        nameFilters: [ i18n("ChoutesOS Rules (*.kwinrule)") ]
         defaultSuffix: "*.kwinrule"
 
         Component.onCompleted: {

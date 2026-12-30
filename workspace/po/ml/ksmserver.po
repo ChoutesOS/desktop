@@ -52,7 +52,7 @@ msgstr "'%1' ലേക്ക് വായനാവകാശമില്ല."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "പ്ലാസ്മ ആരംഭിക്കാൻ ശ്രമിക്കുമ്പോൾ\n"
 "ഇനിപ്പറയുന്ന ഇൻസ്റ്റാളേഷൻ പിശക് കണ്ടെത്തി:"
@@ -71,7 +71,7 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
 "സ്റ്റാൻഡേർഡ് എക്സ് 11 ആർ 6 മായി സംവദിക്കുന്ന വിശ്വസനീയമായ പ്ലാസ്മ സെഷൻ മാനേജർ\n"

@@ -20,18 +20,18 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
-msgstr "Ný undantekning - Stillingar Breeze"
+msgid "New Exception - ChoutesOS Classic Settings"
+msgstr "Ný undantekning - Stillingar ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
-msgstr "Breyta undantekningu - Stillingar Breeze"
+msgid "Edit Exception - ChoutesOS Classic Settings"
+msgstr "Breyta undantekningu - Stillingar ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
-msgstr "Spurning - Stillingar Breeze"
+msgid "Question - ChoutesOS Classic Settings"
+msgstr "Spurning - Stillingar ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:168
 #, kde-format
@@ -47,8 +47,8 @@ msgstr "Fjarlægja"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
-msgstr "Viðvörun - Stillingar Breeze"
+msgid "Warning - ChoutesOS Classic Settings"
+msgstr "Viðvörun - Stillingar ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format

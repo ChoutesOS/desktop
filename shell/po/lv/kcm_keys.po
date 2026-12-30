@@ -43,8 +43,8 @@ msgstr "Logu pārvaldība"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "„Plasma“ darbvieta"
+msgid "ChoutesOS Workspace"
+msgstr "„ChoutesOS“ darbvieta"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

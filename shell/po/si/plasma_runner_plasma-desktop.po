@@ -34,7 +34,7 @@ msgstr "වැඩතල කොන්සෝලය"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
 "තැටියේ ඇති ස්ක්‍රිප්ටයේ ගොණු මාර්ගය සමඟ ප්ලාස්මා වැඩතලය අන්තර්ක්‍රියාකාරී කොන්සෝලය තුළ විවෘත කරන්න"
@@ -51,7 +51,7 @@ msgstr "වැඩතල කොන්සෝලය :q:"
 #| "Opens the Plasma desktop interactive console with a file path to a script "
 #| "on disk."
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
 "තැටියේ ඇති ස්ක්‍රිප්ටයේ ගොණු මාර්ගය සමඟ ප්ලාස්මා වැඩතලය අන්තර්ක්‍රියාකාරී කොන්සෝලය තුළ විවෘත කරන්න"
 
@@ -65,11 +65,11 @@ msgstr "වැඩතල කොන්සෝලය :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
+msgid "Open ChoutesOS desktop interactive console"
 msgstr "ප්ලාස්මා වැඩතලය අන්තර්ක්‍රියාකාරී කොන්සෝලය තුළ විවෘත කරන්න"
 
 #: plasma-desktop-runner.cpp:51
 #, fuzzy, kde-format
 #| msgid "Open Plasma desktop interactive console"
-msgid "Open KWin interactive console"
+msgid "Open ChoutesOS interactive console"
 msgstr "ප්ලාස්මා වැඩතලය අන්තර්ක්‍රියාකාරී කොන්සෝලය තුළ විවෘත කරන්න"

@@ -322,11 +322,11 @@ msgstr "Позволяване на използване като показал
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Позволява на игровите контролери да действат като показалки и клавиатури в "
-"Plasma и приложения, които не са игри.<nl/><nl/>Игрите винаги могат да "
+"ChoutesOS и приложения, които не са игри.<nl/><nl/>Игрите винаги могат да "
 "използват контролера."
 
 #: ui/main.qml:51

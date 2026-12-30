@@ -65,10 +65,10 @@ msgstr "Enginn lesaðgangur að '%1'."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Eftirfarandi uppsetningarvandamál fundust\n"
-"þegar reynt var að keyra Plasma:"
+"þegar reynt var að keyra ChoutesOS:"
 
 #: main.cpp:87
 #, kde-format
@@ -79,15 +79,15 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"Tekst ekki að ræsa Plasma.\n"
+"Tekst ekki að ræsa ChoutesOS.\n"
 
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"Áreiðanlegi Plasma setustjórinn sem skilur almenna X11R6 \n"
+"Áreiðanlegi ChoutesOS setustjórinn sem skilur almenna X11R6 \n"
 "setustjórnunarstaðalinn (e. session management protocol, XSMP)."
 
 #: main.cpp:115

@@ -218,19 +218,19 @@ msgstr "不明なアプレット"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"このウィジェットは不明な古いバージョンの Plasma 用に作成されているため、"
-"Plasma %1 とは互換性がありません。アップデート版についてはウィジェットの作成"
+"このウィジェットは不明な古いバージョンの ChoutesOS 用に作成されているため、"
+"ChoutesOS %1 とは互換性がありません。アップデート版についてはウィジェットの作成"
 "者に問い合わせてください。"
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 は Plasma %2 と互換性がありません"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 は ChoutesOS %2 と互換性がありません"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, fuzzy, kde-format
@@ -238,10 +238,10 @@ msgstr "%1 は Plasma %2 と互換性がありません"
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"このウィジェットは Plasma %1 用に作成されており、Plasma %2 とは互換性がありま"
+"このウィジェットは ChoutesOS %1 用に作成されており、ChoutesOS %2 とは互換性がありま"
 "せん。アップデート版についてはウィジェットの作成者に問い合わせてください。"
 
 #: plasmaquick/appletquickitem.cpp:588
@@ -250,11 +250,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"このウィジェットは Plasma %1 用に作成されているため、Plasma %2 とは互換性があ"
-"りません。ウィジェットを使用するには Plasma をアップデートしてください。"
+"このウィジェットは ChoutesOS %1 用に作成されているため、ChoutesOS %2 とは互換性があ"
+"りません。ウィジェットを使用するには ChoutesOS をアップデートしてください。"
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -300,13 +300,13 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr ""
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Plasma パッケージ"
+msgid "ChoutesOS Package"
+msgstr "ChoutesOS パッケージ"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

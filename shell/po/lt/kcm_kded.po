@@ -40,9 +40,9 @@ msgstr "Nepavyko paleisti tarnybos."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Nepavyko pranešti KDE tarnybų tvarkytuvei (kded6) apie įrašytą pakeitimą: %1"
+"Nepavyko pranešti ChoutesOS tarnybų tvarkytuvei (kded6) apie įrašytą pakeitimą: %1"
 
 #: ui/main.qml:48
 #, kde-kuit-format

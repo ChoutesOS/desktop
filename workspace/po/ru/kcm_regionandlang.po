@@ -538,9 +538,9 @@ msgstr "В системе отсутствует «%1»"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
-msgstr "Как помочь <link url='%1'>перевести приложения KDE на ваш язык</link>."
+msgstr "Как помочь <link url='%1'>перевести приложения ChoutesOS на ваш язык</link>."
 
 #: ui/AdvancedLanguageSelectPage.qml:246
 #, kde-format

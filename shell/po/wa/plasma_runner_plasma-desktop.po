@@ -34,10 +34,10 @@ msgstr "conzôle do scribanne"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
-"Drove li conzôle interactive do scribanne di Plasma avou on tchmin viè on "
+"Drove li conzôle interactive do scribanne di ChoutesOS avou on tchmin viè on "
 "fitchî d' sicripe sol plake."
 
 #: plasma-desktop-runner.cpp:29
@@ -52,9 +52,9 @@ msgstr "conzôle do scribanne :q:"
 #| "Opens the Plasma desktop interactive console with a file path to a script "
 #| "on disk."
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
-"Drove li conzôle interactive do scribanne di Plasma avou on tchmin viè on "
+"Drove li conzôle interactive do scribanne di ChoutesOS avou on tchmin viè on "
 "fitchî d' sicripe sol plake."
 
 #: plasma-desktop-runner.cpp:32
@@ -67,11 +67,11 @@ msgstr "conzôle do scribanne :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Drovi l' conzôle interactive do scribanne di Plasma"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "Drovi l' conzôle interactive do scribanne di ChoutesOS"
 
 #: plasma-desktop-runner.cpp:51
 #, fuzzy, kde-format
 #| msgid "Open Plasma desktop interactive console"
-msgid "Open KWin interactive console"
-msgstr "Drovi l' conzôle interactive do scribanne di Plasma"
+msgid "Open ChoutesOS interactive console"
+msgstr "Drovi l' conzôle interactive do scribanne di ChoutesOS"

@@ -440,7 +440,7 @@ int main(int argc, char *argv[])
     parser.addOption(fullscreenOption);
 
     QCommandLineOption inputMethodOption(QStringLiteral("inputmethod"),
-                                         i18n("Input method that KWin starts."),
+                                         i18n("Input method that ChoutesOS starts."),
                                          QStringLiteral("path/to/imserver"));
     parser.addOption(inputMethodOption);
 
@@ -463,7 +463,7 @@ int main(int argc, char *argv[])
     parser.addOption(noActivitiesOption);
 
     QCommandLineOption exitWithSessionOption(QStringLiteral("exit-with-session"),
-                                             i18n("Exit after the session application, which is started by KWin, closed."),
+                                             i18n("Exit after the session application, which is started by ChoutesOS, closed."),
                                              QStringLiteral("/path/to/session"));
     parser.addOption(exitWithSessionOption);
 

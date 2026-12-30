@@ -32,7 +32,7 @@ msgstr "erdal.ronahi@nospam.gmail.com"
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Keyboard Layout Switcher"
-msgstr "Guherkera Planê Klavyeyê a KDE'yê"
+msgstr "Guherkera Planê Klavyeyê a ChoutesOS'yê"
 
 #: bindings.cpp:26
 #, kde-format
@@ -75,7 +75,7 @@ msgstr "Klavye &model:"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "Guherkera Planê Klavyeyê a KDE'yê"
+msgstr "Guherkera Planê Klavyeyê a ChoutesOS'yê"
 
 #: tastenbrett/main.cpp:139
 #, kde-format

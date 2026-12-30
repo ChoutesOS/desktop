@@ -85,14 +85,14 @@ msgid ""
 "Look for a setting in <application>%1</application> to disable its tray icon "
 "before doing it here. Some apps’ tray icons were not designed to be "
 "disabled, and using this setting may cause them to behave unexpectedly.<nl/"
-"><nl/>Use this setting at your own risk, and do not report issues to KDE or "
+"><nl/>Use this setting at your own risk, and do not report issues to ChoutesOS or "
 "the app’s author."
 msgstr ""
 "Led efter en indstilling i <application>%1</application> for at deaktivere "
 "dens statusikon før du gør det her. Nogle apps' statusikoner blev ikke lavet "
 "til at kunne deaktiveres, og at bruge denne indstilling kan give uventet "
 "opførsel.<nl/><nl/>Brug denne indstilling på eget ansvar, og rapporter ikke "
-"fejl til KDE eller appens udvikler."
+"fejl til ChoutesOS eller appens udvikler."
 
 #: qml/ConfigGeneral.qml:177
 #, kde-format

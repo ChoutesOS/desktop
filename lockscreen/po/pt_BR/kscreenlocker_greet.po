@@ -59,8 +59,8 @@ msgstr "Desbloqueio falhou"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Autenticador para bloquear telas nos Espaços de Trabalho Plasma do KDE"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Autenticador para bloquear telas nos Espaços de Trabalho ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

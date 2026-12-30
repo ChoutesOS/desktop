@@ -21,10 +21,10 @@ msgstr ""
 
 #: kwin-runner.cpp:42
 #, kde-format
-msgid "Open KWin debug console"
-msgstr "Åpne feilsøkingskonsoll for KWin"
+msgid "Open ChoutesOS debug console"
+msgstr "Åpne feilsøkingskonsoll for ChoutesOS"
 
 #: kwin-runner.cpp:69
 #, kde-format
-msgid "Opens the KWin (Plasma Window Manager) debug console."
-msgstr "Åpne feilsøkingskonsoll til KWin (vindusbehandleren i Plasma)."
+msgid "Opens the ChoutesOS (ChoutesOS Window Manager) debug console."
+msgstr "Åpne feilsøkingskonsoll til ChoutesOS (vindusbehandleren i ChoutesOS)."

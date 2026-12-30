@@ -131,7 +131,7 @@ msgstr "Ulangmuat"
 #| msgid "KDE Input Method Panel"
 msgctxt "@action:inmenu"
 msgid "Exit Input Method"
-msgstr "Panel Kaedah Masukan KDE"
+msgstr "Panel Kaedah Masukan ChoutesOS"
 
 #: qml/main.qml:254
 #, fuzzy, kde-format

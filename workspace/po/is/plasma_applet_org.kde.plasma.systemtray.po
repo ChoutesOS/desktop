@@ -85,7 +85,7 @@ msgid ""
 "Look for a setting in <application>%1</application> to disable its tray icon "
 "before doing it here. Some apps’ tray icons were not designed to be "
 "disabled, and using this setting may cause them to behave unexpectedly.<nl/"
-"><nl/>Use this setting at your own risk, and do not report issues to KDE or "
+"><nl/>Use this setting at your own risk, and do not report issues to ChoutesOS or "
 "the app’s author."
 msgstr ""
 "Leitaðu að stillingu í <application>%1</application> til að gera "
@@ -93,7 +93,7 @@ msgstr ""
 "forrita voru ekki hönnuð þannig að hægt sé að gera þau óvirk og ef þessi "
 "stilling er notuð getur það valdið ófyrirsjáanlegum viðbrögðum þeirra.<nl/"
 "><nl/>Notaðu þessa stillingu á eigin ábyrgð og ekki tilkynna vandamál til "
-"KDE eða þróunaraðila forritsins."
+"ChoutesOS eða þróunaraðila forritsins."
 
 #: qml/ConfigGeneral.qml:177
 #, kde-format

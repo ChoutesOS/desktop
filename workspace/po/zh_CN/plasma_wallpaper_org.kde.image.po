@@ -80,8 +80,8 @@ msgstr "切换动态壁纸："
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "基于 Plasma 样式是深色/浅色 "
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "基于 ChoutesOS 样式是深色/浅色 "
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -203,15 +203,15 @@ msgstr "移除壁纸"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
-msgstr "此工具用于为当前 Plasma 会话设置壁纸。"
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
+msgstr "此工具用于为当前 ChoutesOS 会话设置壁纸。"
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
-msgstr "您想要为当前 Plasma 会话设置的壁纸的图像文件或已安装的 kpackage 壁纸包"
+"wallpaper for your ChoutesOS session"
+msgstr "您想要为当前 ChoutesOS 会话设置的壁纸的图像文件或已安装的 kpackage 壁纸包"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -235,8 +235,8 @@ msgstr "指定了无效的填充模式：%1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "尝试设置 Plasma 壁纸时出错：\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
+msgstr "尝试设置 ChoutesOS 壁纸时出错：\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -395,8 +395,8 @@ msgstr "桌面和锁屏"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
-msgstr "尝试设置 Plasma 壁纸时出错：<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
+msgstr "尝试设置 ChoutesOS 壁纸时出错：<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, kde-format

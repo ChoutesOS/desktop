@@ -46,7 +46,7 @@ msgstr "Palvelua ei voitu käynnistää."
 # *** HUOM: Oletan, että ”saved changed” on kirjoitusvirhe, ja oikein olisi ”saved changes”
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
 "KDE-palvelunhallintaa (kded6) ei voitu tiedottaa tallennetuista muutoksista: "
 "%1"

@@ -37,13 +37,13 @@ msgstr "Uruchom ponownie"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
+msgid "ChoutesOS"
 msgstr "Plazma"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr "Zezwól Plazmie na pokazanie:"
 
 #: ui/main.qml:52
@@ -56,7 +56,7 @@ msgstr "Podpowiedzi na pasku i elementach interfejsu"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -77,7 +77,7 @@ msgstr "Okna OSD po zmianie stanu"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "Zezwala wszystkim elementom interfejsu Plazmy na pokazywanie okien "
@@ -390,7 +390,7 @@ msgstr "Wyświetl duże podpowiedzi na pasku i elementach interfejsu"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
 "Zezwól elementom interfejsu Plazmy na wyświetlanie dużych podpowiedzi na "
 "pasku i elementach interfejsu"
@@ -405,7 +405,7 @@ msgstr "Wyświetlaj małe okna po zmianie stanu"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "Zezwól Plazmie na wyświetlanie małych okien po zmianie poziomów jasności czy "

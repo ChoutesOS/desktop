@@ -65,10 +65,10 @@ msgstr "No tiene permiso de lectura en «%1»."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Se ha detectado el siguiente problema de instalación\n"
-"al tratar de iniciar Plasma:"
+"al tratar de iniciar ChoutesOS:"
 
 #: main.cpp:87
 #, kde-format
@@ -84,10 +84,10 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"El fiable gestor de sesiones de Plasma que se comunica con el\n"
+"El fiable gestor de sesiones de ChoutesOS que se comunica con el\n"
 "protocolo estándar para gestión de sesiones de X11R6 (XSMP)."
 
 #: main.cpp:115

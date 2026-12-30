@@ -178,8 +178,8 @@ msgstr "無已開啟視窗"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma 桌面"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS 桌面"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "在面板按鈕上顯示作用中應用程式的名稱"

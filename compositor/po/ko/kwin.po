@@ -44,8 +44,8 @@ msgstr "오른쪽 Ctrl 키를 누르면 포인터를 잡음"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland 컴포지터 %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland 컴포지터 %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -69,8 +69,8 @@ msgstr "오른쪽 Ctrl 키를 누르면 입력을 잡음"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland 컴포지터"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland 컴포지터"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1279,8 +1279,8 @@ msgstr "표시할 메시지(전체 화면, 테두리 없음)"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin 도우미"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS 도우미"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1504,13 +1504,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE 창 관리자"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS 창 관리자"
 
 #: main.cpp:182
 #, kde-format
@@ -1670,7 +1670,7 @@ msgstr "사용자 설정 대신 locale1에서 로캘 정보 추출"
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
+msgid "Input method that ChoutesOS starts."
 msgstr "KWin에서 불러오는 입력기입니다."
 
 #: main_wayland.cpp:449
@@ -1695,7 +1695,7 @@ msgstr "KActivities 통합을 사용하지 않습니다."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr "KWin에서 시작한 세션 앱이 끝난 후에 닫습니다."
 
 #: main_wayland.cpp:471
@@ -4375,7 +4375,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4385,7 +4385,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"KWin 지원 정보:\n"
+"ChoutesOS 지원 정보:\n"
 "포럼 (예: https://discuss.kde.org) 등에 지원을 요청하려면 다음 정보를 사용하"
 "십시오.\n"
 "현재 실행 중인 창 관리자의 옵션, 사용 중인 OpenGL 드라이버, 실행 중인 효과와 "

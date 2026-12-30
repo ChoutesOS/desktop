@@ -191,8 +191,8 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "Plasma Desktop"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Абалонка працоўнага стала Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Абалонка працоўнага стала ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Паказваць на кнопках панэлі назвы праграм, якія працуюць"

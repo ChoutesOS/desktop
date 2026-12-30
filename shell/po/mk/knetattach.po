@@ -202,8 +202,8 @@ msgstr "&Користи криптирање"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Волшебник за мрежа во KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Волшебник за мрежа во ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

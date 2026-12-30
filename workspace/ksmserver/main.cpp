@@ -82,7 +82,7 @@ void sanity_check(int /*argc*/, char * /*argv*/[])
     if (!msg.isEmpty()) {
         const QString msg_pre = i18n(
                                     "The following installation problem was detected\n"
-                                    "while trying to start Plasma:")
+                                    "while trying to start ChoutesOS:")
             + QStringLiteral("\n\n    ");
         const QString msg_post = i18n("\n\nPlasma is unable to start.\n");
         fputs(msg_pre.toUtf8().constData(), stderr);
@@ -108,7 +108,7 @@ int main(int argc, char *argv[])
     KCrash::initialize();
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(i18n("The reliable Plasma session manager that talks the standard X11R6 \nsession management protocol (XSMP)."));
+    parser.setApplicationDescription(i18n("The reliable ChoutesOS session manager that talks the standard X11R6 \nsession management protocol (XSMP)."));
     parser.addHelpOption();
     parser.addVersionOption();
 

@@ -53,8 +53,8 @@ msgstr "按下右側 Ctrl 鍵來抓取游標"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland 合成器 %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland 合成器 %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -78,8 +78,8 @@ msgstr "按下右側 Ctrl 鍵來抓取輸入"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland 合成器"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland 合成器"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1290,8 +1290,8 @@ msgstr "要顯示的訊息（全螢幕、無邊框）"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin 協助工具程式"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS 協助工具程式"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1512,13 +1512,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE 視窗管理程式"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS 視窗管理程式"
 
 #: main.cpp:182
 #, kde-format
@@ -1676,8 +1676,8 @@ msgstr "從 locale1 抓取地域資訊而非從使用者設定"
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "KWin 啟動的輸入法。"
+msgid "Input method that ChoutesOS starts."
+msgstr "ChoutesOS 啟動的輸入法。"
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1701,8 +1701,8 @@ msgstr "關閉 KActivities 整合。"
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
-msgstr "在由 KWin 啟動的工作階段應用程式關閉後離開。"
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
+msgstr "在由 ChoutesOS 啟動的工作階段應用程式關閉後離開。"
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4378,7 +4378,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4388,7 +4388,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"KWin 支援資訊：\n"
+"ChoutesOS 支援資訊：\n"
 "以下的資訊在您到，好比說，https://discuss.kde.org 上請求支援時必須提供出"
 "來：\n"
 "包括您目前正在執行哪些實體，使用的選項，使用哪一個 OpenGL 驅動程式，以及正在"

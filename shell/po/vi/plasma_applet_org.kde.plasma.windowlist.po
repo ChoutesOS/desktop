@@ -183,8 +183,8 @@ msgstr "Hiện danh sách các cửa sổ đã mở"
 #, fuzzy, kde-format
 #| msgid "Plasma Desktop"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Bàn làm việc Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Bàn làm việc ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Ở nút trong bảng, hiện tên ứng dụng hoạt động"

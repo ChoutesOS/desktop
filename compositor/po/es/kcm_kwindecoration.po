@@ -101,11 +101,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"El nombre del tema de decoraciones de ventanas que desea definir para KWin. "
+"El nombre del tema de decoraciones de ventanas que desea definir para ChoutesOS. "
 "Si pasa una ruta completa se intentará encontrar un tema en dicho "
 "directorio, que se aplicará si se puede deducir uno."
 
@@ -120,10 +120,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Se ha determinado %1 como el tema «%2» de KWin Aurorae y se intentará "
+"Se ha determinado %1 como el tema «%2» de ChoutesOS Aurorae y se intentará "
 "asignarlo como tema actual."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -147,9 +147,9 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr ""
-"Se ha aplicado con éxito el tema de punteros %1 a la sesión actual de Plasma"
+"Se ha aplicado con éxito el tema de punteros %1 a la sesión actual de ChoutesOS"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -172,9 +172,9 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
 msgstr ""
-"Su sistema tiene los siguientes temas de decoración de ventanas para KWin:"
+"Su sistema tiene los siguientes temas de decoración de ventanas para ChoutesOS:"
 
 #: ui/Buttons.qml:85
 #, kde-format

@@ -119,7 +119,7 @@ int main(int argc, char *argv[])
     // This does not make much sense for plasmashell.
     app.removeLibraryPath(QCoreApplication::applicationDirPath());
 
-    KAboutData aboutData(QStringLiteral("plasmashell"), QString(), QStringLiteral(PROJECT_VERSION), i18n("Plasma Shell"), KAboutLicense::GPL);
+    KAboutData aboutData(QStringLiteral("plasmashell"), QString(), QStringLiteral(PROJECT_VERSION), i18n("ChoutesOS Shell"), KAboutLicense::GPL);
 
     KAboutData::setApplicationData(aboutData);
     KCrash::initialize();
@@ -186,8 +186,8 @@ int main(int argc, char *argv[])
             } else {
                 QCoreApplication::setAttribute(Qt::AA_ForceRasterWidgets);
                 QMessageBox::critical(nullptr,
-                                      i18n("Plasma Failed To Start"),
-                                      i18n("Plasma is unable to start as it could not correctly use OpenGL 2 or software fallback\nPlease check that your "
+                                      i18n("ChoutesOS Failed To Start"),
+                                      i18n("ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software fallback\nPlease check that your "
                                            "graphic drivers are set up correctly."));
             }
             app.exit(-1);

@@ -31,11 +31,11 @@ msgstr "g.sora@tiscali.it"
 #: kcmqtquicksettingswidget.ui:23
 #, kde-format
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
-"Iste preferentias adapta le preferentias de QtQuick usate per Plasma. "
+"Iste preferentias adapta le preferentias de QtQuick usate per ChoutesOS. "
 "Modificar iste preferentias pote rumper tu scriptorio. Solmente adapta iste "
 "preferentias  si tu sape lo que tu es facente."
 

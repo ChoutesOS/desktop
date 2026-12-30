@@ -60,10 +60,10 @@ msgstr "Nema pristupa čitanja sa '%1'."
 #| "while trying to start KDE:"
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Slijedeći instalacioni problem je uočen\n"
-"prilikom pokušaja pokretanja KDE:"
+"prilikom pokušaja pokretanja ChoutesOS:"
 
 #: main.cpp:87
 #, fuzzy, kde-format
@@ -86,10 +86,10 @@ msgstr ""
 #| "The reliable KDE session manager that talks the standard X11R6 \n"
 #| "session management protocol (XSMP)."
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"Pouzdan KDE‑ov menadžer sesija koji komunicira standardnim\n"
+"Pouzdan ChoutesOS‑ov menadžer sesija koji komunicira standardnim\n"
 "X‑ovim protokolom za upravljanje sesijama (XSMP)."
 
 #: main.cpp:115

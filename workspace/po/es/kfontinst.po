@@ -55,7 +55,7 @@ msgstr "Dónde instalar"
 #: apps/Installer.cpp:113
 #, kde-format
 msgid "Font Installer"
-msgstr "Instalador de tipos de letra de KDE"
+msgstr "Instalador de tipos de letra de ChoutesOS"
 
 #: apps/Installer.cpp:115
 #, kde-format

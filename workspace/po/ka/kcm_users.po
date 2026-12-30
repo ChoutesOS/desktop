@@ -465,7 +465,7 @@ msgstr "თბილი იხვინჯა"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "ლურჯი პლაზმა"
 
 #: src/ui/PicturesSheet.qml:39

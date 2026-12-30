@@ -104,11 +104,11 @@ KCM.SimpleKCM {
             text: {
                 if (currentOwnerInfo.vendor && currentOwnerInfo.name) {
                     return i18nc("Vendor and product name",
-                                 "Notifications are currently provided by '%1 %2' instead of Plasma.",
+                                 "Notifications are currently provided by '%1 %2' instead of ChoutesOS.",
                                  currentOwnerInfo.vendor, currentOwnerInfo.name);
                 }
 
-                return i18n("Notifications are currently not provided by Plasma.");
+                return i18n("Notifications are currently not provided by ChoutesOS.");
             }
             visible: root.currentOwnerInfo.status === NotificationManager.ServerInfo.Running
                 && (currentOwnerInfo.vendor !== root.ourServerVendor || currentOwnerInfo.name !== root.ourServerName)

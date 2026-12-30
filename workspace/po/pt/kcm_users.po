@@ -510,8 +510,8 @@ msgstr "Azul Tépido"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
-msgstr "Azul do Plasma"
+msgid "ChoutesOS Blue"
+msgstr "Azul do ChoutesOS"
 
 #: src/ui/PicturesSheet.qml:39
 #, kde-format

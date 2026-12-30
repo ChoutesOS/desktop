@@ -57,8 +57,8 @@ msgstr "Lukituksen avaaminen epäonnistui"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Tervehdys KDE Plasma -työtilojen näytönlukitukseen"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Tervehdys ChoutesOS -työtilojen näytönlukitukseen"
 
 #: main.cpp:106
 #, kde-format

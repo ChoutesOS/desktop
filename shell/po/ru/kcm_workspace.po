@@ -40,13 +40,13 @@ msgstr "Перезагрузить"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr "Разрешить выводить:"
 
 #: ui/main.qml:52
@@ -59,12 +59,12 @@ msgstr "Подсказки к панелям и виджетам"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Разрешить Plasma показывать всплывающие подсказки с описанием при наведении "
+"Разрешить ChoutesOS показывать всплывающие подсказки с описанием при наведении "
 "курсора на панель и виджеты рабочего стола. Этот параметр не влияет на вывод "
 "маленьких всплывающих подсказок при наведении курсора на отдельные кнопки и "
 "другие элементы интерфейса."
@@ -80,10 +80,10 @@ msgstr "Экранные уведомления при регулировке у
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Разрешить всем виджетам Plasma выводить экранные уведомления при регулировке "
+"Разрешить всем виджетам ChoutesOS выводить экранные уведомления при регулировке "
 "устройств, например, при изменении громкости, изменении яркости экрана, "
 "смене устройства вывода звука."
 
@@ -394,9 +394,9 @@ msgstr "Выводить большие всплывающие подсказк�
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Разрешить виджетам Plasma выводить большие всплывающие подсказки при "
+"Разрешить виджетам ChoutesOS выводить большие всплывающие подсказки при "
 "наведении курсора на панель и виджеты"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -409,7 +409,7 @@ msgstr "Показывать всплывающие уведомления пр�
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "Разрешить виджетам плазма выводить экранные уведомления при регулировке "

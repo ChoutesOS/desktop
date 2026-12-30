@@ -20,7 +20,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE 中国, csslayer, Guo Yunhe, Tyson Tan"
+msgstr "ChoutesOS 中国, csslayer, Guo Yunhe, Tyson Tan"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -41,8 +41,8 @@ msgstr "按右 Ctrl 键抓取指针"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland 显示特效混合器 %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland 显示特效混合器 %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -66,8 +66,8 @@ msgstr "按右 Ctrl 键抓取输入"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland 显示特效混合器"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland 显示特效混合器"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1276,8 +1276,8 @@ msgstr "要显示的消息 (全屏，无边框)"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin 辅助工具程序"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS 辅助工具程序"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1499,13 +1499,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE 窗口管理器"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS 窗口管理器"
 
 #: main.cpp:182
 #, kde-format
@@ -1662,8 +1662,8 @@ msgstr "从 locale1 提取本地化信息，而不从用户配置中提取。"
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "KWin 启动的输入法。"
+msgid "Input method that ChoutesOS starts."
+msgstr "ChoutesOS 启动的输入法。"
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1687,8 +1687,8 @@ msgstr "禁用 KActivities 集成。"
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
-msgstr "在会话应用程序 (由 KWin 启动) 关闭后退出。"
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
+msgstr "在会话应用程序 (由 ChoutesOS 启动) 关闭后退出。"
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4364,7 +4364,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4374,7 +4374,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"KWin 技术支持信息：\n"
+"ChoutesOS 技术支持信息：\n"
 "请在寻求技术支持时 (例如 https://discuss.kde.org 网站) 提供以下信息。\n"
 "这些信息包括关于当前正在运行的 Kwin 实例的相关信息、\n"
 "使用的选项、OpenGL 驱动程序、正在运行的特效等。\n"

@@ -56,8 +56,8 @@ msgstr "Deblocare eșuată"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Ecran de salut pentru blocarea ecranului din Plasma Workspaces"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Ecran de salut pentru blocarea ecranului din ChoutesOS Workspaces"
 
 #: main.cpp:106
 #, kde-format

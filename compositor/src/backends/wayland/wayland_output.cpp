@@ -489,7 +489,7 @@ void WaylandOutput::updateWindowTitle()
     }
 
     QString title = i18nc("Title of nested KWin Wayland with Wayland socket identifier as argument",
-                          "KDE Wayland Compositor %1", name());
+                          "ChoutesOS Wayland Compositor %1", name());
 
     if (!isEnabled()) {
         title += i18n("- Output disabled");

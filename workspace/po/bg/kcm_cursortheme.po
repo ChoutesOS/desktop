@@ -84,22 +84,22 @@ msgstr "Време за изчакване в секунди"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
 "Този инструмент ви позволява да зададете темата за показалеца на мишката за "
-"текущата Plasma сесия, без случайно да го зададете на този, който или не е "
+"текущата ChoutesOS сесия, без случайно да го зададете на този, който или не е "
 "на разположение, или който вече е зададен."
 
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
 "Името на темата на показалеца, която искате да зададете за текущата си сесия "
-"на Plasma (посочването на пълен път, ще използва само последната част на "
+"на ChoutesOS (посочването на пълен път, ще използва само последната част на "
 "пътя)"
 
 #: plasma-apply-cursortheme.cpp:43
@@ -117,26 +117,26 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
-"Заявената тема „%1“ вече е зададена като тема за текущата сесия на Plasma."
+"Заявената тема „%1“ вече е зададена като тема за текущата сесия на ChoutesOS."
 
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
-"Успешно прилагане на тема на показалеца %1 към текущата сесия на Plasma"
+"Успешно прилагане на тема на показалеца %1 към текущата сесия на ChoutesOS"
 
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"Трябва да рестартирате сесията на Plasma, за да се покаже правилно новата "
+"Трябва да рестартирате сесията на ChoutesOS, за да се покаже правилно новата "
 "тема на показалеца на мишката."
 
 #: plasma-apply-cursortheme.cpp:89
@@ -154,8 +154,8 @@ msgstr "Имате следните теми на показалеца на ми
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(Текуща тема за тази сесия на Plasma)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(Текуща тема за тази сесия на ChoutesOS)"
 
 #: ui/Delegate.qml:48
 #, kde-format

@@ -42,7 +42,7 @@ msgstr "Waar om te Installeer"
 #: apps/Installer.cpp:113
 #, fuzzy, kde-format
 msgid "Font Installer"
-msgstr "KDE Lettertipe Installeerder"
+msgstr "ChoutesOS Lettertipe Installeerder"
 
 #: apps/Installer.cpp:115
 #, fuzzy, kde-format

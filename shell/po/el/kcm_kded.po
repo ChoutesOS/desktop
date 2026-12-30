@@ -46,9 +46,9 @@ msgstr "Αποτυχία εκκίνησης υπηρεσίας."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Αποτυχία ειδοποίησης της Διαχείρισης Υπηρεσιών KDE (kded6) για την "
+"Αποτυχία ειδοποίησης της Διαχείρισης Υπηρεσιών ChoutesOS (kded6) για την "
 "αποθηκευμένη αλλαγή: %1"
 
 #: ui/main.qml:48

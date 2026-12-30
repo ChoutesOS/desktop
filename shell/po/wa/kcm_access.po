@@ -22,7 +22,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr ""
 
 #: kcmaccess.cpp:126
@@ -864,7 +864,7 @@ msgstr ""
 msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
-"Eployî l' façon do sistinme di notifiaedje da KDE cwand on modifieu oudonbén "
+"Eployî l' façon do sistinme di notifiaedje da ChoutesOS cwand on modifieu oudonbén "
 "ene tape ki sere candje si estat"
 
 #: ui/ModifierKeys.qml:126

@@ -196,8 +196,8 @@ msgstr "ਇੰਕ੍ਰਿਪਸ਼ਨ ਵਰਤੋਂ(&U)"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE ਨੈੱਟਵਰਕ ਸਹਾਇਕ"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS ਨੈੱਟਵਰਕ ਸਹਾਇਕ"
 
 #: main.cpp:25
 #, kde-format

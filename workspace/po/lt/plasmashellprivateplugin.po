@@ -196,43 +196,43 @@ msgstr "Filtrai"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Šis valdiklis buvo sukurtas senesnei nežinomai Plasma versijai ir nėra "
-"suderinamas su Plasma %1. Norėdami gauti atnaujintą valdiklio versiją, "
+"Šis valdiklis buvo sukurtas senesnei nežinomai ChoutesOS versijai ir nėra "
+"suderinamas su ChoutesOS %1. Norėdami gauti atnaujintą valdiklio versiją, "
 "susisiekite su valdiklio kūrėju."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Šis valdiklis buvo sukurtas Plasma %1 versijai ir nėra suderinamas su Plasma "
+"Šis valdiklis buvo sukurtas ChoutesOS %1 versijai ir nėra suderinamas su ChoutesOS "
 "%2. Norėdami gauti atnaujintą valdiklio versiją, susisiekite su valdiklio "
 "kūrėju."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Šis valdiklis buvo sukurtas Plasma %1 versijai ir nėra suderinamas su Plasma "
-"%2. Norėdami naudoti valdiklį, atnaujinkite Plasma versiją."
+"Šis valdiklis buvo sukurtas ChoutesOS %1 versijai ir nėra suderinamas su ChoutesOS "
+"%2. Norėdami naudoti valdiklį, atnaujinkite ChoutesOS versiją."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Šis valdiklis buvo sukurtas Plasma %1 versijai ir nėra suderinamas su "
-"senesne šioje sistemoje įdiegta Plasma versija. Norėdami naudoti valdiklį, "
-"atnaujinkite Plasma versiją."
+"Šis valdiklis buvo sukurtas ChoutesOS %1 versijai ir nėra suderinamas su "
+"senesne šioje sistemoje įdiegta ChoutesOS versija. Norėdami naudoti valdiklį, "
+"atnaujinkite ChoutesOS versiją."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -383,8 +383,8 @@ msgstr "Kategorijos:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Atsisiųsti naujus Plasma valdiklius"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Atsisiųsti naujus ChoutesOS valdiklius"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format
@@ -400,7 +400,7 @@ msgstr "Gauti naujų valdiklių"
 #: shellprivate/widgetexplorer.cpp:503
 #, kde-format
 msgid "Select Plasmoid File"
-msgstr "Pasirinkti Plasma įskiepio failą"
+msgstr "Pasirinkti ChoutesOS įskiepio failą"
 
 #: shellprivate/widgetexplorer.cpp:519
 #, kde-format

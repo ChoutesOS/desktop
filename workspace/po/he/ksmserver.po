@@ -34,7 +34,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "צוות התרגום של KDE ישראל"
+msgstr "צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -66,7 +66,7 @@ msgstr "אין הרשאות קריאה מ־‚%1’."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "הבעיות האלו התגלו בהתקנה\n"
 "בניסיון להפעיל את פלזמה:"
@@ -85,7 +85,7 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
 "מנהל ההפעלה האמין של פלזמה שמשתמש בפרוטוקול ניהול\n"

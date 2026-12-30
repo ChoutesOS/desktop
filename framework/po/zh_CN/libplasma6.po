@@ -211,35 +211,35 @@ msgstr "未知小程序"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"此小部件是为未知的旧版 Plasma 编写的，它与 Plasma %1 不兼容。请联系小部件的作"
+"此小部件是为未知的旧版 ChoutesOS 编写的，它与 ChoutesOS %1 不兼容。请联系小部件的作"
 "者获取新版小部件。"
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 不兼容 Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 不兼容 ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"此小部件是为 Plasma %1 编写的，它与 Plasma %2 不兼容。请联系小部件的作者获取"
+"此小部件是为 ChoutesOS %1 编写的，它与 ChoutesOS %2 不兼容。请联系小部件的作者获取"
 "新版小部件。"
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"此小部件是为 Plasma %1 编写的，它与 Plasma %2 不兼容。请升级 Plasma 桌面环境"
+"此小部件是为 ChoutesOS %1 编写的，它与 ChoutesOS %2 不兼容。请升级 ChoutesOS 桌面环境"
 "以使用此小部件。"
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
@@ -279,17 +279,17 @@ msgstr "%1 设置"
 #, kde-format
 msgctxt "Fatal error message: impossible to show panels or desktops"
 msgid "There was a problem loading %1. Please check your installation."
-msgstr "加载 %1 时遇到问题。请检查 Plasma 是否正确安装。"
+msgstr "加载 %1 时遇到问题。请检查 ChoutesOS 是否正确安装。"
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "启动 Plasma 时出错"
+msgid "Error Starting ChoutesOS"
+msgstr "启动 ChoutesOS 时出错"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Plasma 软件包"
+msgid "ChoutesOS Package"
+msgstr "ChoutesOS 软件包"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

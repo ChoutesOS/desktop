@@ -35,7 +35,7 @@ msgstr "sairan@computer.org"
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Keyboard Layout Switcher"
-msgstr "KDE пернетақта сәйкестік ауыстырғышы"
+msgstr "ChoutesOS пернетақта сәйкестік ауыстырғышы"
 
 #: bindings.cpp:26
 #, kde-format
@@ -77,7 +77,7 @@ msgstr "Пернетақтаның қайталауы"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "KDE пернетақта сәйкестік ауыстырғышы"
+msgstr "ChoutesOS пернетақта сәйкестік ауыстырғышы"
 
 #: tastenbrett/main.cpp:139
 #, kde-format
@@ -229,7 +229,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "KDE бастағандағы StartupNumLock күйі"
+msgstr "ChoutesOS бастағандағы StartupNumLock күйі"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

@@ -22,8 +22,8 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: kcmaccess.cpp:126
 #, kde-format

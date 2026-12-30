@@ -201,8 +201,8 @@ msgstr "Versleuteling gebr&uiken"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE Netwerkassistent"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS Netwerkassistent"
 
 #: main.cpp:25
 #, kde-format

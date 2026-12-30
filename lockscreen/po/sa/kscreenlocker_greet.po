@@ -55,8 +55,8 @@ msgstr ""
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma Workspaces Screen locker इत्यस्य अभिवादनम्"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS Workspaces Screen locker इत्यस्य अभिवादनम्"
 
 #: main.cpp:106
 #, kde-format

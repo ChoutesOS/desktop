@@ -43,8 +43,8 @@ msgstr "Bainistíocht Fuinneog"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Spás Oibre Plasma"
+msgid "ChoutesOS Workspace"
+msgstr "Spás Oibre ChoutesOS"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

@@ -23,8 +23,8 @@ msgstr ""
 #. i18n: ectx: label, entry (name), group (Theme)
 #: desktopthemesettings.kcfg:9
 #, kde-format
-msgid "Name of the current Plasma Style"
-msgstr "Geçerli Plasma biçeminin adı"
+msgid "Name of the current ChoutesOS Style"
+msgstr "Geçerli ChoutesOS biçeminin adı"
 
 #: kcm.cpp:111
 #, kde-format
@@ -54,21 +54,21 @@ msgstr "%1 temasını kaldırma işlemi başarısız oldu"
 #: plasma-apply-desktoptheme.cpp:33
 #, kde-format
 msgid ""
-"This tool allows you to set the theme of the current Plasma session, without "
+"This tool allows you to set the theme of the current ChoutesOS session, without "
 "accidentally setting it to one that is either not available, or which is "
 "already set."
 msgstr ""
-"Bu araç, geçerli Plasma oturumunuz için temayı, bir öncekinin üzerine "
+"Bu araç, geçerli ChoutesOS oturumunuz için temayı, bir öncekinin üzerine "
 "yazmadan veya mevcut olmayan birinin yerine ayarlamanızı önleyerek kurmanıza "
 "izin verir."
 
 #: plasma-apply-desktoptheme.cpp:37
 #, kde-format
 msgid ""
-"The name of the theme you wish to set for your current Plasma session "
+"The name of the theme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"Geçerli Plasma oturumunuz için ayarlamak istediğiniz temanın adı (tam bir "
+"Geçerli ChoutesOS oturumunuz için ayarlamak istediğiniz temanın adı (tam bir "
 "yol geçirmek yalnızca yolun son kısmını kullanır)"
 
 #: plasma-apply-desktoptheme.cpp:38
@@ -82,14 +82,14 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"İstenen tema “%1”, hâlihazırda geçerli Plasma oturumu için zaten ayarlanmış."
+"İstenen tema “%1”, hâlihazırda geçerli ChoutesOS oturumu için zaten ayarlanmış."
 
 #: plasma-apply-desktoptheme.cpp:76
 #, kde-format
-msgid "The current Plasma session's theme has been set to %1"
-msgstr "Geçerli Plasma oturumunun teması %1 olarak ayarlandı"
+msgid "The current ChoutesOS session's theme has been set to %1"
+msgstr "Geçerli ChoutesOS oturumunun teması %1 olarak ayarlandı"
 
 #: plasma-apply-desktoptheme.cpp:78
 #, kde-format
@@ -101,8 +101,8 @@ msgstr ""
 
 #: plasma-apply-desktoptheme.cpp:86
 #, kde-format
-msgid "You have the following Plasma themes on your system:"
-msgstr "Sisteminizde aşağıdaki Plasma temaları var:"
+msgid "You have the following ChoutesOS themes on your system:"
+msgstr "Sisteminizde aşağıdaki ChoutesOS temaları var:"
 
 #: ui/main.qml:101
 #, kde-format
@@ -151,26 +151,26 @@ msgstr "Temayı Düzenle…"
 #: ui/main.qml:158
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Remove Plasma style"
-msgstr "Plasma biçemini kaldır"
+msgid "Remove ChoutesOS style"
+msgstr "ChoutesOS biçemini kaldır"
 
 #: ui/main.qml:160
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete the active Plasma style"
-msgstr "Etkin Plasma biçemi silinemez"
+msgid "Cannot delete the active ChoutesOS style"
+msgstr "Etkin ChoutesOS biçemi silinemez"
 
 #: ui/main.qml:162
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete system-installed Plasma styles"
-msgstr "Sistem ile kurulu gelen Plasma biçemleri silinemez"
+msgid "Cannot delete system-installed ChoutesOS styles"
+msgstr "Sistem ile kurulu gelen ChoutesOS biçemleri silinemez"
 
 #: ui/main.qml:170
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Don’t delete this Plasma style"
-msgstr "Bu Plasma biçemini silme"
+msgid "Don’t delete this ChoutesOS style"
+msgstr "Bu ChoutesOS biçemini silme"
 
 #: ui/main.qml:189
 #, kde-format

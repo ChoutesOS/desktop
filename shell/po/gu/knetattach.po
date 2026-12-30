@@ -186,8 +186,8 @@ msgstr "એનક્રિપ્શન ને વાપરો (&U)"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE નેટવર્ક વિઝાર્ડ"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS નેટવર્ક વિઝાર્ડ"
 
 #: main.cpp:25
 #, kde-format

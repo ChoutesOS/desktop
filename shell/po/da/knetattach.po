@@ -200,8 +200,8 @@ msgstr "&Brug kryptering"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE's netværksguide"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS's netværksguide"
 
 #: main.cpp:25
 #, kde-format

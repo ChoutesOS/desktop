@@ -214,36 +214,36 @@ msgstr "Óþekkt smáforrit"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Þessi græja var gerð fyrir óþekkta eldri útgáfu af Plasma og virkar ekki í "
-"Plasma %1. Hafðu samband við höfund græjunnar til að fá uppfærða útgáfu."
+"Þessi græja var gerð fyrir óþekkta eldri útgáfu af ChoutesOS og virkar ekki í "
+"ChoutesOS %1. Hafðu samband við höfund græjunnar til að fá uppfærða útgáfu."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 er ekki samhæfð við Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 er ekki samhæfð við ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Þessi græja var gerð fyrir %1 og virkar ekki í Plasma %2. Hafðu samband við "
+"Þessi græja var gerð fyrir %1 og virkar ekki í ChoutesOS %2. Hafðu samband við "
 "höfund græjunnar til að fá uppfærða útgáfu."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Þessi græja var gerð fyrir Plasma %1 og virkar ekki í Plasma %2. Uppfærðu "
-"Plasma til að geta notað græjuna."
+"Þessi græja var gerð fyrir ChoutesOS %1 og virkar ekki í ChoutesOS %2. Uppfærðu "
+"ChoutesOS til að geta notað græjuna."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -288,12 +288,12 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr ""
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
+msgid "ChoutesOS Package"
 msgstr "Plasma-pakki"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578

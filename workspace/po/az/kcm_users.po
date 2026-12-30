@@ -473,7 +473,7 @@ msgstr "İlıq dəniz mavisi"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "Mavi plasma"
 
 #: src/ui/PicturesSheet.qml:39

@@ -56,8 +56,8 @@ msgstr "Kilit açılamadı"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma Çalışma Alanı ekran kilitleyicisi için karşılayıcı"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS Çalışma Alanı ekran kilitleyicisi için karşılayıcı"
 
 #: main.cpp:106
 #, kde-format

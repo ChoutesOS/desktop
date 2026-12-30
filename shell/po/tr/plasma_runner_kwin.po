@@ -20,10 +20,10 @@ msgstr ""
 
 #: kwin-runner.cpp:42
 #, kde-format
-msgid "Open KWin debug console"
-msgstr "KWin hata ayıklama konsolunu aç"
+msgid "Open ChoutesOS debug console"
+msgstr "ChoutesOS hata ayıklama konsolunu aç"
 
 #: kwin-runner.cpp:69
 #, kde-format
-msgid "Opens the KWin (Plasma Window Manager) debug console."
-msgstr "KWin (Plasma Pencere Yöneticisi) hata ayıklama konsolunu açar."
+msgid "Opens the ChoutesOS (ChoutesOS Window Manager) debug console."
+msgstr "ChoutesOS (ChoutesOS Pencere Yöneticisi) hata ayıklama konsolunu açar."

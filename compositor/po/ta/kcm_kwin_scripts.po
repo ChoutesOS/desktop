@@ -19,13 +19,13 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
+msgid "Import ChoutesOS Script"
 msgstr "கேவின் சிறுநிரலை இறக்குமதி செய்"
 
 #: module.cpp:53
 #, fuzzy, kde-format
 #| msgid "*.kwinscript|KWin scripts (*.kwinscript)"
-msgid "KWin Script (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
 msgstr "*.kwinscript|கேவின் சிறுநிரல்கள் (*.kwinscript)"
 
 #: module.cpp:65
@@ -46,7 +46,7 @@ msgstr "\"%1\" என்ற சிறுநிரல் வெற்றிகர
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
 msgstr "கேவின் சிறுநிரலை நீக்குவதில் சிக்கல்: %1"
 
 #: ui/main.qml:23

@@ -194,8 +194,8 @@ msgstr "ใ&ช้การเข้ารหัส"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "ตัวช่วยปรับแต่งเครือข่ายของ KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "ตัวช่วยปรับแต่งเครือข่ายของ ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

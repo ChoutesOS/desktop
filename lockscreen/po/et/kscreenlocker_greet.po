@@ -59,8 +59,8 @@ msgstr "Lukustuse eemaldamine nurjus"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma töötsoonide ekraani lukustaja tervitusekraan"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS töötsoonide ekraani lukustaja tervitusekraan"
 
 #: main.cpp:106
 #, kde-format

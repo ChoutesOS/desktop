@@ -196,8 +196,8 @@ msgstr "Shifrlashdan &foydalanish"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE tarmoq yordamchisi"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS tarmoq yordamchisi"
 
 #: main.cpp:25
 #, kde-format

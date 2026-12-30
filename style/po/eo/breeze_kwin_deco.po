@@ -20,18 +20,18 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
-msgstr "Nova Escepto - Breeze Agordoj"
+msgid "New Exception - ChoutesOS Classic Settings"
+msgstr "Nova Escepto - ChoutesOS Classic Agordoj"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
-msgstr "Redakti Escepton - Agordoj de Breeze"
+msgid "Edit Exception - ChoutesOS Classic Settings"
+msgstr "Redakti Escepton - Agordoj de ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
-msgstr "Demando - Agordoj de Breeze"
+msgid "Question - ChoutesOS Classic Settings"
+msgstr "Demando - Agordoj de ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:168
 #, kde-format
@@ -47,8 +47,8 @@ msgstr "Forigi"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
-msgstr "Averto - Agordoj de Breeze"
+msgid "Warning - ChoutesOS Classic Settings"
+msgstr "Averto - Agordoj de ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format

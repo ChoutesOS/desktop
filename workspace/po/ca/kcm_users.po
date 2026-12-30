@@ -502,7 +502,7 @@ msgstr "Anedó tebi"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "Blau plasma"
 
 #: src/ui/PicturesSheet.qml:39

@@ -178,8 +178,8 @@ msgstr "Nulle fenestras aperite"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma Desktop (Scriptorio Plasma)"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS Desktop (Scriptorio ChoutesOS)"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Monstra nomine de applicationes sur button de Pannello"

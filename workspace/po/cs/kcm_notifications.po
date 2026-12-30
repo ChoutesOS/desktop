@@ -114,13 +114,13 @@ msgstr ""
 #: ui/main.qml:107
 #, kde-format
 msgctxt "Vendor and product name"
-msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
-msgstr "Upozornění jsou aktuálně poskytována '%1 %2', namísto Plasma."
+msgid "Notifications are currently provided by '%1 %2' instead of ChoutesOS."
+msgstr "Upozornění jsou aktuálně poskytována '%1 %2', namísto ChoutesOS."
 
 #: ui/main.qml:111
 #, kde-format
-msgid "Notifications are currently not provided by Plasma."
-msgstr "Upozornění Plasma aktuálně neposkytuje."
+msgid "Notifications are currently not provided by ChoutesOS."
+msgstr "Upozornění ChoutesOS aktuálně neposkytuje."
 
 #: ui/main.qml:126
 #, kde-format

@@ -197,44 +197,44 @@ msgstr "Filtres"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
 "Ce composant graphique a été écrit pour une ancienne version inconnue de "
-"Plasma. Il est incompatible avec la version %1 de Plasma. Veuillez contacter "
+"ChoutesOS. Il est incompatible avec la version %1 de ChoutesOS. Veuillez contacter "
 "l'auteur du composant graphique pour une version à jour."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Ce composant graphique a été écrit pour Plasma %1. Il est incompatible avec "
-"Plasma %2. Veuillez contacter l'auteur du composant graphique pour une "
+"Ce composant graphique a été écrit pour ChoutesOS %1. Il est incompatible avec "
+"ChoutesOS %2. Veuillez contacter l'auteur du composant graphique pour une "
 "version à jour."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Ce composant graphique a été écrit pour Plasma %1. Il est incompatible avec "
-"Plasma %2. Veuillez mettre à jour Plasma pour pouvoir utiliser ce composant "
+"Ce composant graphique a été écrit pour ChoutesOS %1. Il est incompatible avec "
+"ChoutesOS %2. Veuillez mettre à jour ChoutesOS pour pouvoir utiliser ce composant "
 "graphique."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Ce composant graphique a été écrit pour Plasma %1. Il est incompatible avec "
-"l'ancienne version de Plasma installée sur ce système. Veuillez mettre à "
-"jour Plasma pour pouvoir utiliser ce composant graphique."
+"Ce composant graphique a été écrit pour ChoutesOS %1. Il est incompatible avec "
+"l'ancienne version de ChoutesOS installée sur ce système. Veuillez mettre à "
+"jour ChoutesOS pour pouvoir utiliser ce composant graphique."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -385,7 +385,7 @@ msgstr "Catégories :"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
+msgid "Download New ChoutesOS Widgets"
 msgstr "Télécharger de nouveaux composants graphiques"
 
 #: shellprivate/widgetexplorer.cpp:245

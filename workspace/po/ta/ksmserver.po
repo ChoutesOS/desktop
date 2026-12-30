@@ -55,7 +55,7 @@ msgstr "'%1' என்பதை படிக்க அனுமதி இல்�
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "பிளாஸ்மாவை துவக்க முயற்சிக்கும்போது கீழ்வரும்\n"
 " நிறுவல்நேர பிரச்சனை கண்டறியப்பட்டது:"
@@ -74,7 +74,7 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
 "செந்தர X11R6 அமர்வு மேலாண் வரைமுறை (XSMP) யின் நம்பகதக்க பிளாஸ்மா \n"

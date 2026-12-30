@@ -87,21 +87,21 @@ msgstr "Időkorlát másodpercben"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
-"Ez az eszköz lehetővé teszi a jelenlegi Plasma munkamenet mutatótémájának "
+"Ez az eszköz lehetővé teszi a jelenlegi ChoutesOS munkamenet mutatótémájának "
 "beállítását anélkül, hogy véletlenül egy nem elérhetőt, vagy már "
 "beállítottat választana ki."
 
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
-"A Plasma munkamenethez beállítandó mutatótéma neve (teljes elérési út "
+"A ChoutesOS munkamenethez beállítandó mutatótéma neve (teljes elérési út "
 "megadása esetén csak az útvonal utolsó része lesz figyelembe véve)"
 
 #: plasma-apply-cursortheme.cpp:43
@@ -120,27 +120,27 @@ msgstr "Konkrét méret használata a téma alapértelmezett mérete helyett"
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
-"A kért „%1” téma már be van állítva, mint aktuálisa téma a jelenlegi Plasma "
+"A kért „%1” téma már be van állítva, mint aktuálisa téma a jelenlegi ChoutesOS "
 "munkamenetben."
 
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
-"A(z) %1 mutatótéma sikeresen beállítva a jelenlegi Plasma munkamenethez"
+"A(z) %1 mutatótéma sikeresen beállítva a jelenlegi ChoutesOS munkamenethez"
 
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"A Plasma munkamenetet újra kell indítani, hogy a beállított új mutatótéma "
+"A ChoutesOS munkamenetet újra kell indítani, hogy a beállított új mutatótéma "
 "megfelelően jelenjen meg."
 
 #: plasma-apply-cursortheme.cpp:89
@@ -159,8 +159,8 @@ msgstr "Az alábbi mutatótémák találhatók meg a rendszeren:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(A Plasma munkamenet aktuális témája)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(A ChoutesOS munkamenet aktuális témája)"
 
 #: ui/Delegate.qml:48
 #, kde-format

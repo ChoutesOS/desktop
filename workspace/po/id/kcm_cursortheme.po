@@ -94,12 +94,12 @@ msgstr "Waktu habis dalam detik"
 #| "session, without accidentally setting it to one that is either not "
 #| "available, or which is already set."
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
 "Alat ini memungkinkan kamu untuk mengatur tema kursor mouse untuk sesi "
-"Plasma saat ini, tanpa secara tidak sengaja mengaturnya ke tema yang tidak "
+"ChoutesOS saat ini, tanpa secara tidak sengaja mengaturnya ke tema yang tidak "
 "tersedia, atau yang sudah diatur."
 
 #: plasma-apply-cursortheme.cpp:42
@@ -108,10 +108,10 @@ msgstr ""
 #| "The name of the cursor theme you wish to set for your current Plasma "
 #| "session (passing a full path will only use the last part of the path)"
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
-"Nama tema kursor yang ingin kamu atur untuk sesi Plasma saat ini (melalui "
+"Nama tema kursor yang ingin kamu atur untuk sesi ChoutesOS saat ini (melalui "
 "alur penuh hanya akan menggunakan bagian terakhir dari alur)"
 
 #: plasma-apply-cursortheme.cpp:43
@@ -133,10 +133,10 @@ msgstr "Gunakan ukuran tertentu, bukan ukuran baku tema"
 #| "The requested theme \"%1\" is already set as the theme for the current "
 #| "Plasma session."
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
-"Tema \"%1\" yang diminta sudah ditetapkan sebagai tema untuk sesi Plasma "
+"Tema \"%1\" yang diminta sudah ditetapkan sebagai tema untuk sesi ChoutesOS "
 "saat ini."
 
 #: plasma-apply-cursortheme.cpp:77
@@ -145,9 +145,9 @@ msgstr ""
 #| "Successfully applied the mouse cursor theme %1 to your current Plasma "
 #| "session"
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
-msgstr "Berhasil menerapkan tema kursor mouse %1 ke sesi Plasma saat ini"
+msgstr "Berhasil menerapkan tema kursor mouse %1 ke sesi ChoutesOS saat ini"
 
 #: plasma-apply-cursortheme.cpp:79
 #, fuzzy, kde-format
@@ -155,10 +155,10 @@ msgstr "Berhasil menerapkan tema kursor mouse %1 ke sesi Plasma saat ini"
 #| "You have to restart the Plasma session for your newly applied mouse "
 #| "cursor theme to display correctly."
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"Kamu harus menjalankan ulang sesi Plasma untuk menerapkan tema kursor mouse "
+"Kamu harus menjalankan ulang sesi ChoutesOS untuk menerapkan tema kursor mouse "
 "yang baru agar ditampilkan dengan benar."
 
 #: plasma-apply-cursortheme.cpp:89
@@ -181,8 +181,8 @@ msgstr "Kamu memiliki tema kursor mouse berikut di sistem:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(Tema saat ini untuk sesi Plasma ini)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(Tema saat ini untuk sesi ChoutesOS ini)"
 
 #: ui/Delegate.qml:48
 #, fuzzy, kde-format

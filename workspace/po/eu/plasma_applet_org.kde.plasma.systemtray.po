@@ -88,14 +88,14 @@ msgid ""
 "Look for a setting in <application>%1</application> to disable its tray icon "
 "before doing it here. Some apps’ tray icons were not designed to be "
 "disabled, and using this setting may cause them to behave unexpectedly.<nl/"
-"><nl/>Use this setting at your own risk, and do not report issues to KDE or "
+"><nl/>Use this setting at your own risk, and do not report issues to ChoutesOS or "
 "the app’s author."
 msgstr ""
 "Bilatu <application>%1</application>(e)(a)n bere erretiluko ikonoa "
 "ezgaitzeko ezarpen bat hori hemen egin aurretik. Aplikazio batzuen "
 "erretiluko ikonoak ez ziren ezgaitzeko diseinatu, eta ezarpen hau erabiltzea "
 "haiek espero ez den moduan jokatzea eragin dezake.<nl/><nl/>Erabili ezarpen "
-"hau zeure ardurapean, eta ez eman auzien berri KDE edo aplikazioaren egileei."
+"hau zeure ardurapean, eta ez eman auzien berri ChoutesOS edo aplikazioaren egileei."
 
 #: qml/ConfigGeneral.qml:177
 #, kde-format

@@ -20,7 +20,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE 中国, Guo Yunhe, Tyson Tan"
+msgstr "ChoutesOS 中国, Guo Yunhe, Tyson Tan"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -1139,20 +1139,20 @@ msgstr "焦点"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
-"此工具可以设置当前 Plasma 会话的配色方案，且不会设置为不可用方案或或已设置方"
+"此工具可以设置当前 ChoutesOS 会话的配色方案，且不会设置为不可用方案或或已设置方"
 "案。"
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"您想要为当前的 Plasma 会话设置的配色方案名称 (传递完整路径只会使用路径的最后"
+"您想要为当前的 ChoutesOS 会话设置的配色方案名称 (传递完整路径只会使用路径的最后"
 "一部分)"
 
 #: plasma-apply-colorscheme.cpp:47
@@ -1177,13 +1177,13 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
-msgstr "请求的主题“%1”已经是当前的 Plasma 会话的主题。"
+"ChoutesOS session."
+msgstr "请求的主题“%1”已经是当前的 ChoutesOS 会话的主题。"
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
-msgstr "成功应用配色方案 %1 到当前的 Plasma 会话"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
+msgstr "成功应用配色方案 %1 到当前的 ChoutesOS 会话"
 
 #: plasma-apply-colorscheme.cpp:114
 #, kde-format

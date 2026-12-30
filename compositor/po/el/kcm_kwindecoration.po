@@ -104,12 +104,12 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
 "Το όνομα του θέματος διακόσμησης παραθύρου που θέλετε να ορίσετε για το "
-"KWin. Αν περάσετε μια πλήρη διαδρομή, θα προσπαθήσει να βρει ένα θέμα σε "
+"ChoutesOS. Αν περάσετε μια πλήρη διαδρομή, θα προσπαθήσει να βρει ένα θέμα σε "
 "αυτόν τον κατάλογο και στη συνέχεια θα εφαρμόσει αυτό το θέμα αν μπορεί να "
 "εξαχθεί."
 
@@ -124,10 +124,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Έγινε επίλυση του %1 στο θέμα KWin Aurorae «%2», και θα προσπαθήσει να το "
+"Έγινε επίλυση του %1 στο θέμα ChoutesOS Aurorae «%2», και θα προσπαθήσει να το "
 "ορίσει ως το τρέχον θέμα σας."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -152,8 +152,8 @@ msgstr ""
 #| msgid ""
 #| "Successfully applied the cursor theme %1 to your current Plasma session"
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
-msgstr "Επιτυχία εφαρμογής θέματος δρομέα %1 στην τρέχουσα συνεδρία του Plasma"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
+msgstr "Επιτυχία εφαρμογής θέματος δρομέα %1 στην τρέχουσα συνεδρία του ChoutesOS"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -176,8 +176,8 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "Έχετε τα ακόλουθα θέματα διακόσμησης παραθύρων KWin στο σύστημά σας:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "Έχετε τα ακόλουθα θέματα διακόσμησης παραθύρων ChoutesOS στο σύστημά σας:"
 
 #: ui/Buttons.qml:85
 #, kde-format

@@ -322,11 +322,11 @@ msgstr "Tillåt användning som pekare och tangentbord"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Tillåt spelkontroller att fungera som pekare och tangentbordsenheter i "
-"Plasma och program som inte är spel.<nl/><nl/>Spel kan alltid använda "
+"ChoutesOS och program som inte är spel.<nl/><nl/>Spel kan alltid använda "
 "kontrollen."
 
 #: ui/main.qml:51

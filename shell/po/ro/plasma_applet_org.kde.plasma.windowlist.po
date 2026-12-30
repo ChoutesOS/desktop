@@ -181,8 +181,8 @@ msgstr "Nicio fereastră deschisă"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Biroul Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Biroul ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Arată denumirea aplicației active pe butonul panoului"

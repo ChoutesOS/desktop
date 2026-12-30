@@ -97,11 +97,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"Ime teme dekoracije prozora koju želite da postavite za KWin. Ako zadate "
+"Ime teme dekoracije prozora koju želite da postavite za ChoutesOS. Ako zadate "
 "punu putanju, pokušaću da nađem temu u toj fascikli i da je primenim ako "
 "može da se odredi."
 
@@ -114,10 +114,10 @@ msgstr "Prikaži sve teme dostupne na sistemu (i koja je tekuća tema)"
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Putanja %1 razrešena je u temu „%2“ za Aurore (KWin), pokušaću da je "
+"Putanja %1 razrešena je u temu „%2“ za Aurore (ChoutesOS), pokušaću da je "
 "postavim kao tekuću temu."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -138,7 +138,7 @@ msgstr "Tražena tema „%1“ je već postavljena kao tema dekoracije prozora."
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr "Tema pokazivača %1 uspešno je primenjena na tekuću sesiju Plasme"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -159,8 +159,8 @@ msgstr "Ne mogu da nađem temu „%1“. Tema treba da bude jedna od sledećih: 
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "Na sistemu imate sledeće teme dekoracije prozora za KWin:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "Na sistemu imate sledeće teme dekoracije prozora za ChoutesOS:"
 
 #: ui/Buttons.qml:85
 #, kde-format

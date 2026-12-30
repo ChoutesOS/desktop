@@ -536,7 +536,7 @@ msgstr "A(z) „%1” nem része ennek a rendszernek."
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
 "Tudja meg, hogyan segíthet <link url='%1'>lefordítani a KDE-t a saját "

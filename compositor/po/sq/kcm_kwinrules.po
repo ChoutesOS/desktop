@@ -436,7 +436,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"KWin tries to prevent windows that were opened without direct user action "
+"ChoutesOS tries to prevent windows that were opened without direct user action "
 "from raising themselves and taking focus while you're currently interacting "
 "with another window. This property can be used to change the level of focus "
 "stealing prevention applied to individual windows and apps.<nl/><nl/>Here's "
@@ -444,10 +444,10 @@ msgid ""
 "of focus stealing prevention:<nl/><list><item><emphasis strong='true'>None:</"
 "emphasis> The window will be raised and focused.</item><item><emphasis "
 "strong='true'>Low:</emphasis> Focus stealing prevention will be applied, but "
-"in the case of a situation KWin considers ambiguous, the window will be "
+"in the case of a situation ChoutesOS considers ambiguous, the window will be "
 "raised and focused.</item><item><emphasis strong='true'>Normal:</emphasis> "
 "Focus stealing prevention will be applied, but  in the case of a situation "
-"KWin considers ambiguous, the window will <emphasis>not</emphasis> be raised "
+"ChoutesOS considers ambiguous, the window will <emphasis>not</emphasis> be raised "
 "and focused.</item><item><emphasis strong='true'>High:</emphasis> The window "
 "will only be raised and focused if it belongs to the same app as the "
 "currently-focused window.</item><item><emphasis strong='true'>Extreme:</"
@@ -471,10 +471,10 @@ msgid ""
 "has focus:<nl/><list><item><emphasis strong='true'>None</emphasis>: Newly-"
 "opened windows always raise themselves and take focus.</item><item><emphasis "
 "strong='true'>Low:</emphasis> Focus stealing prevention will be applied to "
-"the newly-opened window, but in the case of a situation KWin considers "
+"the newly-opened window, but in the case of a situation ChoutesOS considers "
 "ambiguous, the window will be raised and focused.</item><item><emphasis "
 "strong='true'>Normal:</emphasis> Focus stealing prevention will be applied "
-"to the newly-opened window, but in the case of a situation KWin considers "
+"to the newly-opened window, but in the case of a situation ChoutesOS considers "
 "ambiguous, the window will <emphasis>not</emphasis> be raised and focused.</"
 "item><item><emphasis strong='true'>High:</emphasis> Newly-opened windows "
 "will only raise themselves and take focus if they belongs to the same app as "
@@ -777,7 +777,7 @@ msgstr "Në Dritaren Kryesore"
 
 #: rulesmodel.cpp:965
 #, kde-format
-msgid "Could not detect window properties. The window is not managed by KWin."
+msgid "Could not detect window properties. The window is not managed by ChoutesOS."
 msgstr ""
 
 #: ui/FileDialogLoader.qml:15
@@ -787,7 +787,7 @@ msgstr ""
 
 #: ui/FileDialogLoader.qml:27
 #, kde-format
-msgid "KWin Rules (*.kwinrule)"
+msgid "ChoutesOS Rules (*.kwinrule)"
 msgstr ""
 
 #: ui/main.qml:28

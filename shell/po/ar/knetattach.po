@@ -196,7 +196,7 @@ msgstr "&استخدم التعمية"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "مرشد الشبكة للكِيدِي"
 
 #: main.cpp:25

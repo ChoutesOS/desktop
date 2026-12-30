@@ -57,10 +57,10 @@ msgstr "Nav „%1“ lasīšanas piekļuves."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Konstatēta instalācijas problēma,\n"
-"mēģinot palaist „Plasma“:"
+"mēģinot palaist „ChoutesOS“:"
 
 #: main.cpp:87
 #, kde-format
@@ -71,15 +71,15 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"„Plasma“ nevar palaist.\n"
+"„ChoutesOS“ nevar palaist.\n"
 
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"Uzticamais „Plasma“ sesijas pārvaldnieks, kas darbojas ar standarta X11R6\n"
+"Uzticamais „ChoutesOS“ sesijas pārvaldnieks, kas darbojas ar standarta X11R6\n"
 "sesiju vadības protokolu (XSMP)."
 
 #: main.cpp:115

@@ -503,7 +503,7 @@ msgstr "Azzurro tiepido"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "Blu plasma"
 
 #: src/ui/PicturesSheet.qml:39

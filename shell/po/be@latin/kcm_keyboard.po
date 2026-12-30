@@ -34,7 +34,7 @@ msgstr "ihar.hrachyshka@gmail.com"
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Keyboard Layout Switcher"
-msgstr "Pieraklučnik klavijaturnych vykładaŭ KDE"
+msgstr "Pieraklučnik klavijaturnych vykładaŭ ChoutesOS"
 
 #: bindings.cpp:26
 #, kde-format
@@ -77,7 +77,7 @@ msgstr "Paŭtor klavišaŭ"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "Pieraklučnik klavijaturnych vykładaŭ KDE"
+msgstr "Pieraklučnik klavijaturnych vykładaŭ ChoutesOS"
 
 #: tastenbrett/main.cpp:139
 #, kde-format
@@ -228,7 +228,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "Klaviša „NumLock” pry ŭklučeńni „KDE”"
+msgstr "Klaviša „NumLock” pry ŭklučeńni „ChoutesOS”"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

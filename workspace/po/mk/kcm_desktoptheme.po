@@ -23,7 +23,7 @@ msgstr ""
 #: desktopthemesettings.kcfg:9
 #, fuzzy, kde-format
 #| msgid "Get New Theme..."
-msgid "Name of the current Plasma Style"
+msgid "Name of the current ChoutesOS Style"
 msgstr "Земи нова тема..."
 
 #: kcm.cpp:111
@@ -54,7 +54,7 @@ msgstr ""
 #: plasma-apply-desktoptheme.cpp:33
 #, kde-format
 msgid ""
-"This tool allows you to set the theme of the current Plasma session, without "
+"This tool allows you to set the theme of the current ChoutesOS session, without "
 "accidentally setting it to one that is either not available, or which is "
 "already set."
 msgstr ""
@@ -62,7 +62,7 @@ msgstr ""
 #: plasma-apply-desktoptheme.cpp:37
 #, kde-format
 msgid ""
-"The name of the theme you wish to set for your current Plasma session "
+"The name of the theme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
 
@@ -76,12 +76,12 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
 
 #: plasma-apply-desktoptheme.cpp:76
 #, kde-format
-msgid "The current Plasma session's theme has been set to %1"
+msgid "The current ChoutesOS session's theme has been set to %1"
 msgstr ""
 
 #: plasma-apply-desktoptheme.cpp:78
@@ -93,7 +93,7 @@ msgstr ""
 
 #: plasma-apply-desktoptheme.cpp:86
 #, kde-format
-msgid "You have the following Plasma themes on your system:"
+msgid "You have the following ChoutesOS themes on your system:"
 msgstr ""
 
 #: ui/main.qml:101
@@ -149,26 +149,26 @@ msgstr "Елемент од тема"
 #, fuzzy, kde-format
 #| msgid "Get New Theme..."
 msgctxt "@info:tooltip"
-msgid "Remove Plasma style"
+msgid "Remove ChoutesOS style"
 msgstr "Земи нова тема..."
 
 #: ui/main.qml:160
 #, fuzzy, kde-format
 #| msgid "Get New Theme..."
 msgctxt "@info:tooltip"
-msgid "Cannot delete the active Plasma style"
+msgid "Cannot delete the active ChoutesOS style"
 msgstr "Земи нова тема..."
 
 #: ui/main.qml:162
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete system-installed Plasma styles"
+msgid "Cannot delete system-installed ChoutesOS styles"
 msgstr ""
 
 #: ui/main.qml:170
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Don’t delete this Plasma style"
+msgid "Don’t delete this ChoutesOS style"
 msgstr ""
 
 #: ui/main.qml:189

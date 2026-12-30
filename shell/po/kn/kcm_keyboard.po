@@ -32,7 +32,7 @@ msgstr "svenkate@redhat.com"
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Keyboard Layout Switcher"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: bindings.cpp:26
 #, kde-format
@@ -68,14 +68,14 @@ msgstr ""
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app display name"
 msgid "Keyboard Preview"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: tastenbrett/main.cpp:54
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: tastenbrett/main.cpp:139
 #, kde-format
@@ -163,7 +163,7 @@ msgstr "ಪ್ರಮುಖ ಸಮೀಪಮಾರ್ಗಗಳು:"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "@action:button"
 msgid "Preview"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: ui/main.qml:37
 #, kde-format
@@ -253,14 +253,14 @@ msgstr ""
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "@label:checkbox"
 msgid "Key repeat:"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: ui/main.qml:155 ui/main_phone.qml:115
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "@label:checkbox accessible"
 msgid "Key repeat"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: ui/main.qml:166 ui/main_phone.qml:131
 #, kde-format
@@ -358,7 +358,7 @@ msgstr ""
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "@action:button accessible"
 msgid "Preview"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: ui/main.qml:296
 #, kde-format
@@ -448,7 +448,7 @@ msgstr "ಲಭ್ಯವಿರುವ ವಿನ್ಯಾಸಗಳು:"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "@title:group"
 msgid "Key Repeat"
-msgstr "KDE ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
+msgstr "ChoutesOS ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸ ಬದಲಾವಣೆಗಾರ"
 
 #: ui/main_phone.qml:109
 #, kde-format

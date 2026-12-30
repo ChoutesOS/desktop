@@ -201,7 +201,7 @@ msgstr "&Шифруј"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr ""
 "КДЕ‑ов чаробњак за мрежу|/|$[својства ген 'КДЕ‑овог чаробњака за мрежу'\n"
 "           дат 'КДЕ‑овом чаробњаку за мрежу'\n"

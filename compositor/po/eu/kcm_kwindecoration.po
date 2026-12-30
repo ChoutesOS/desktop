@@ -99,7 +99,7 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
@@ -117,10 +117,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"%1 KWin Aurorae «%2» gaira ebatzi da, eta saiatuko da hura zure uneko gai "
+"%1 ChoutesOS Aurorae «%2» gaira ebatzi da, eta saiatuko da hura zure uneko gai "
 "gisa ezartzen."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -143,8 +143,8 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
-msgstr "%1 erakusle-gaia ondo aplikatu zaio zure uneko Plasma saioari"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
+msgstr "%1 erakusle-gaia ondo aplikatu zaio zure uneko ChoutesOS saioari"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -166,8 +166,8 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "Zure sisteman ondoko KWin leiho-apainketa gaiak dituzu:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "Zure sisteman ondoko ChoutesOS leiho-apainketa gaiak dituzu:"
 
 #: ui/Buttons.qml:85
 #, kde-format

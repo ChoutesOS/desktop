@@ -19,7 +19,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr ""
 
 #: kcmaccess.cpp:126
@@ -860,7 +860,7 @@ msgstr ""
 msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
-"KDE's systeemnotifikaasje brûke as de tastân fan in modifikaasje- of "
+"ChoutesOS's systeemnotifikaasje brûke as de tastân fan in modifikaasje- of "
 "skoatteltoets wizige wurdt"
 
 #: ui/ModifierKeys.qml:126

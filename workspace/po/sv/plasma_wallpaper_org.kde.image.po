@@ -79,7 +79,7 @@ msgstr "Byt dynamiska skrivbordsunderlägg:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
+msgid "Based on whether the ChoutesOS style is light or dark "
 msgstr "Baserat på om Plasmas stil är mörk eller ljus"
 
 #: imagepackage/contents/ui/config.qml:209
@@ -202,7 +202,7 @@ msgstr "Ta bort skrivbordsunderlägg"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Verktyget låter dig ange en bild som skrivbordsunderlägg för Plasma-"
 "sessionen."
@@ -211,7 +211,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "En bildfil eller ett installerat skrivbordsunderläggspaket som du vill "
 "använda som skrivbordsunderlägg för Plasma-sessionen"
@@ -239,7 +239,7 @@ msgstr "Ogiltig fyllmetod angiven: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr ""
 "Ett fel uppstod vid försök att ställa in Plasma-skrivbordsunderlägget:\n"
 
@@ -411,7 +411,7 @@ msgstr "Båda"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr ""
 "Ett fel uppstod vid försök att ställa in Plasmas skrivbordsunderlägg:<nl/>%1"
 

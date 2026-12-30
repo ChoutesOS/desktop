@@ -46,8 +46,8 @@ msgstr "Gestioneu les finestres"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Espai de treball Plasma"
+msgid "ChoutesOS Workspace"
+msgstr "Espai de treball ChoutesOS"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

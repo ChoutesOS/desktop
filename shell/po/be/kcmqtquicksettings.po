@@ -39,11 +39,11 @@ msgstr "nashtlumach@gmail.com"
 #| "These settings adjust the QtQuick settings used by Plasma. Only adjust if "
 #| "you know what you are doing."
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
-"Гэта налады QtQuick, якія выкарыстоўвае Plasma. Змяняйце іх толькі, калі "
+"Гэта налады QtQuick, якія выкарыстоўвае ChoutesOS. Змяняйце іх толькі, калі "
 "ведаеце, што робіце."
 
 #. i18n: ectx: property (text), widget (QLabel, label)

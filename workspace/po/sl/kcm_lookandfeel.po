@@ -129,8 +129,8 @@ msgstr "Prepreči, da bi --apply onemogočil samodejni način"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Ponastavi razpored namizja Plasma"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Ponastavi razpored namizja ChoutesOS"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -250,7 +250,7 @@ msgstr "Shrani trenutno temo"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 "Trenutni videz in nastavitve teme Plasme bodo shranjene v novi globalni temi."
@@ -374,7 +374,7 @@ msgstr "Ikone"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "Slog Plasme"
 
 #: ui/MoreOptions.qml:75

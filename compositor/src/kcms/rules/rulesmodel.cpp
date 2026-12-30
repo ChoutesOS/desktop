@@ -622,7 +622,7 @@ void RulesModel::populateRuleList()
                                          RulePolicy::ForceRule, RuleItem::Option,
                                          i18n("Focus stealing prevention"), i18n("Appearance & Fixes"),
                                          QIcon::fromTheme("preferences-system-windows-effect-glide"),
-                                         xi18nc("@info:tooltip", "KWin tries to prevent windows that were opened without direct user action from raising "
+                                         xi18nc("@info:tooltip", "ChoutesOS tries to prevent windows that were opened without direct user action from raising "
                                                                  "themselves and taking focus while you're currently interacting with another window. This "
                                                                  "property can be used to change the level of focus stealing prevention applied to "
                                                                  "individual windows and apps."
@@ -633,10 +633,10 @@ void RulesModel::populateRuleList()
                                                                  "<list>"
                                                                  "<item><emphasis strong='true'>None:</emphasis> The window will be raised and focused.</item>"
                                                                  "<item><emphasis strong='true'>Low:</emphasis> Focus stealing prevention will be applied, "
-                                                                 "but in the case of a situation KWin considers ambiguous, the window will be raised and "
+                                                                 "but in the case of a situation ChoutesOS considers ambiguous, the window will be raised and "
                                                                  "focused.</item>"
                                                                  "<item><emphasis strong='true'>Normal:</emphasis> Focus stealing prevention will be "
-                                                                 "applied, but  in the case of a situation KWin considers ambiguous, the window will "
+                                                                 "applied, but  in the case of a situation ChoutesOS considers ambiguous, the window will "
                                                                  "<emphasis>not</emphasis> be raised and focused.</item>"
                                                                  "<item><emphasis strong='true'>High:</emphasis> The window will only be raised and focused "
                                                                  "if it belongs to the same app as the currently-focused window.</item>"
@@ -660,10 +660,10 @@ void RulesModel::populateRuleList()
                                                                  "<item><emphasis strong='true'>None</emphasis>: Newly-opened windows always raise "
                                                                  "themselves and take focus.</item>"
                                                                  "<item><emphasis strong='true'>Low:</emphasis> Focus stealing prevention will be applied "
-                                                                 "to the newly-opened window, but in the case of a situation KWin considers ambiguous, the "
+                                                                 "to the newly-opened window, but in the case of a situation ChoutesOS considers ambiguous, the "
                                                                  "window will be raised and focused.</item>"
                                                                  "<item><emphasis strong='true'>Normal:</emphasis> Focus stealing prevention will be applied "
-                                                                 "to the newly-opened window, but in the case of a situation KWin considers ambiguous, the "
+                                                                 "to the newly-opened window, but in the case of a situation ChoutesOS considers ambiguous, the "
                                                                  "window will <emphasis>not</emphasis> be raised and focused.</item>"
                                                                  "<item><emphasis strong='true'>High:</emphasis> Newly-opened windows will only raise "
                                                                  "themselves and take focus if they belongs to the same app as the currently-focused "
@@ -962,7 +962,7 @@ void RulesModel::selectX11Window()
         if (!reply.isValid()) {
             if (reply.error().name() == QLatin1StringView("org.kde.KWin.Error.InvalidWindow")) {
                 Q_EMIT showErrorMessage(i18n("Unmanaged window"),
-                                        i18n("Could not detect window properties. The window is not managed by KWin."));
+                                        i18n("Could not detect window properties. The window is not managed by ChoutesOS."));
             }
             return;
         }

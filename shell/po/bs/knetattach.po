@@ -204,8 +204,8 @@ msgstr "&Koristi enkripciju"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE mrežni čarobnjak"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS mrežni čarobnjak"
 
 #: main.cpp:25
 #, kde-format

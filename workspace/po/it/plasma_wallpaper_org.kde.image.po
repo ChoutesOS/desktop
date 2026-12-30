@@ -80,8 +80,8 @@ msgstr "Cambia gli sfondi dinamici:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "A seconda che lo stile di Plasma sia chiaro o scuro "
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "A seconda che lo stile di ChoutesOS sia chiaro o scuro "
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -203,19 +203,19 @@ msgstr "Rimuovi sfondo"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Questo strumento ti permette di impostare un'immagine come sfondo per la "
-"sessione di Plasma."
+"sessione di ChoutesOS."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Un file immagine o un kpackage di sfondo installato che desideri impostare "
-"come sfondo per la tua sessione di Plasma"
+"come sfondo per la tua sessione di ChoutesOS"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -242,10 +242,10 @@ msgstr "È stata specificata una modalità di riempimento non valida: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr ""
 "Si è verificato un errore durante il tentativo di impostare lo sfondo di "
-"Plasma:\n"
+"ChoutesOS:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -413,10 +413,10 @@ msgstr "Entrambi"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr ""
 "Si è verificato un errore durante il tentativo di impostare lo sfondo di "
-"Plasma:<nl/>%1"
+"ChoutesOS:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, kde-format

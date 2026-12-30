@@ -181,5 +181,5 @@ msgstr "Žádná otevřená okna"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Pracovní plocha Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Pracovní plocha ChoutesOS"

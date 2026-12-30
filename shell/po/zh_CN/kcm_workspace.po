@@ -34,14 +34,14 @@ msgstr "重新启动"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "允许 Plasma 显示："
+msgid "Allow ChoutesOS to show:"
+msgstr "允许 ChoutesOS 显示："
 
 #: ui/main.qml:52
 #, kde-format
@@ -53,12 +53,12 @@ msgstr "面板和小部件悬停信息"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"允许所有 Plasma 面板和桌面小部件在指针悬停时显示描述性工具提示。此设置对悬停"
+"允许所有 ChoutesOS 面板和桌面小部件在指针悬停时显示描述性工具提示。此设置对悬停"
 "在单个按钮和其他用户界面元素上时显示的悬停信息没有影响。"
 
 #: ui/main.qml:70
@@ -72,10 +72,10 @@ msgstr "反映状态更改的屏显弹窗"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"允许所有 Plasma 小部件在音量、亮度发生更改或音频设备发生切换时显示屏显 (OSD) "
+"允许所有 ChoutesOS 小部件在音量、亮度发生更改或音频设备发生切换时显示屏显 (OSD) "
 "弹窗。"
 
 #: ui/main.qml:88
@@ -370,8 +370,8 @@ msgstr "显示大面板和小部件的悬停信息"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
-msgstr "允许 Plasma 小部件在光标悬停时显示大面板和小部件悬停信息"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
+msgstr "允许 ChoutesOS 小部件在光标悬停时显示大面板和小部件悬停信息"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
 #: workspaceoptions_plasmasettings.kcfg:16
@@ -383,9 +383,9 @@ msgstr "显示反映状态变化的小弹窗"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
-msgstr "允许 Plasma 小部件在亮度或音量等发生变化时显示小弹窗"
+msgstr "允许 ChoutesOS 小部件在亮度或音量等发生变化时显示小弹窗"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)
 #: workspaceoptions_plasmasettings.kcfg:21

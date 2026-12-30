@@ -81,7 +81,7 @@ msgstr "Dynamische Hintergrundbilder wechseln:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
+msgid "Based on whether the ChoutesOS style is light or dark "
 msgstr "Basierend darauf, ob der Plasma-Stil hell oder dunkel ist"
 
 #: imagepackage/contents/ui/config.qml:209
@@ -204,7 +204,7 @@ msgstr "Hintergrundbild entfernen"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Dieses Werkzeug ermöglicht es Ihnen, ein Bild als Hintergrundbild für Ihre "
 "Plasma-Sitzung festzulegen."
@@ -213,7 +213,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Eine Bilddatei oder ein installiertes Hintergrundbild-KPackage zur "
 "Verwendung als Hintergrundbild für Ihre Plasma-Sitzung"
@@ -244,7 +244,7 @@ msgstr "Ungültiger Füllmodus angegeben: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr ""
 "Beim Versuch das Plasma-Hintergrundbildes festzulegen ist ein Fehler "
 "aufgetreten:\n"
@@ -416,7 +416,7 @@ msgstr "Beide"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr ""
 "Beim Versuch, das Plasma-Hintergrundbild festzulegen, ist ein Fehler "
 "aufgetreten:<nl/>%1"

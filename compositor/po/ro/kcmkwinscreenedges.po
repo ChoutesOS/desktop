@@ -275,14 +275,14 @@ msgid ""
 "Here you can set size of the edge barrier between different screens. The "
 "barrier adds additional distance you have to move your pointer before it "
 "crosses the edge onto the other screen. This makes it easier to access user "
-"interface elements like Plasma Panels that are located on an edge between "
+"interface elements like ChoutesOS Panels that are located on an edge between "
 "screens."
 msgstr ""
 "Aici puteți stabili mărimea barierei de la margine între diferite ecrane. "
 "Bariera adaugă distanță suplimentară pe care trebuie să deplasați "
 "indicatorul înainte ca acesta să treacă de margine spre celălalt ecran. "
 "Aceasta ușurează accesarea elementelor de interfață cu utilizatorul ca "
-"panourile Plasma ce sunt amplasate pe o margine dintre ecrane."
+"panourile ChoutesOS ce sunt amplasate pe o margine dintre ecrane."
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_EdgeBarrier)
 #: main.ui:303

@@ -208,8 +208,8 @@ msgstr "&Utiliser le chiffrement"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Assistant de réseau KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Assistant de réseau ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

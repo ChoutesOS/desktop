@@ -19,7 +19,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr ""
 
 #: kcmaccess.cpp:126
@@ -860,7 +860,7 @@ msgstr ""
 msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
-"වෙනස් කිරීමක් හෝ යතුරු අගුළු දැමීමක් එහි තත්වය වෙනස් කරන සැමවිටම KDE හී පද්ධති දැන්වීම් යාන්ත්‍රණය "
+"වෙනස් කිරීමක් හෝ යතුරු අගුළු දැමීමක් එහි තත්වය වෙනස් කරන සැමවිටම ChoutesOS හී පද්ධති දැන්වීම් යාන්ත්‍රණය "
 "භාවිත කරන්න"
 
 #: ui/ModifierKeys.qml:126

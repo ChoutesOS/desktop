@@ -203,22 +203,22 @@ QString DesktopView::previewBannerTitle() const
     if constexpr (PROJECT_VERSION_MAJOR == 5 && PROJECT_VERSION_MINOR >= 80) {
         if constexpr (PROJECT_VERSION_PATCH == 80) {
             // Development
-            return i18nc("@label %1 is the Plasma version", "KDE Plasma 6.0 Dev");
+            return i18nc("@label %1 is the Plasma version", "ChoutesOS 6.0 Dev");
         } else if constexpr (PROJECT_VERSION_MINOR == 80) {
             // Alpha, 5.80.0
-            return i18nc("@label %1 is the Plasma version", "KDE Plasma 6.0 Alpha");
+            return i18nc("@label %1 is the Plasma version", "ChoutesOS 6.0 Alpha");
         } else if constexpr (PROJECT_VERSION_MINOR == 90) {
             // Beta 1, 5.90.0
-            return i18nc("@label %1 is the Plasma version", "KDE Plasma 6.0 Beta 1");
+            return i18nc("@label %1 is the Plasma version", "ChoutesOS 6.0 Beta 1");
         } else if constexpr (PROJECT_VERSION_MINOR == 91) {
             // Beta 2, 5.91.0
-            return i18nc("@label %1 is the Plasma version", "KDE Plasma 6.0 Beta 2");
+            return i18nc("@label %1 is the Plasma version", "ChoutesOS 6.0 Beta 2");
         } else if constexpr (PROJECT_VERSION_MINOR == 92) {
             // RC1, 5.92.0
-            return i18nc("@label %1 is the Plasma version, RC meaning Release Candidate", "KDE Plasma 6.0 RC1");
+            return i18nc("@label %1 is the Plasma version, RC meaning Release Candidate", "ChoutesOS 6.0 RC1");
         } else if constexpr (PROJECT_VERSION_MINOR == 93) {
             // RC2, 5.93.0
-            return i18nc("@label %1 is the Plasma version, RC meaning Release Candidate", "KDE Plasma 6.0 RC2");
+            return i18nc("@label %1 is the Plasma version, RC meaning Release Candidate", "ChoutesOS 6.0 RC2");
         }
     }
 
@@ -244,18 +244,18 @@ QString DesktopView::previewBannerTitle() const
 
     if constexpr (PROJECT_VERSION_PATCH == 80) {
         // Development version
-        return i18nc("@label %1 is the Plasma version", "KDE Plasma %1 Dev", version);
+        return i18nc("@label %1 is the Plasma version", "ChoutesOS %1 Dev", version);
     } else if constexpr (PROJECT_VERSION_PATCH >= 90) {
         // Beta version
         if constexpr (PROJECT_VERSION_PATCH == 90) {
-            return i18nc("@label %1 is the Plasma version", "KDE Plasma %1 Beta", version);
+            return i18nc("@label %1 is the Plasma version", "ChoutesOS %1 Beta", version);
         } else {
             constexpr int betaNumber = PROJECT_VERSION_PATCH - 89;
-            return i18nc("@label %1 is the Plasma version, %2 is the beta release number", "KDE Plasma %1 Beta %2", version, betaNumber);
+            return i18nc("@label %1 is the Plasma version, %2 is the beta release number", "ChoutesOS %1 Beta %2", version, betaNumber);
         }
     } else {
         // Unrecognised version
-        return i18nc("@label %1 is the Plasma version", "KDE Plasma %1", WORKSPACE_VERSION_STRING);
+        return i18nc("@label %1 is the Plasma version", "ChoutesOS %1", WORKSPACE_VERSION_STRING);
     }
 }
 
@@ -269,7 +269,7 @@ void DesktopView::showPreviewBannerMenu(const QPoint &pos)
     auto menu = new QMenu();
     menu->setAttribute(Qt::WA_DeleteOnClose);
 
-    auto *copyVersionAction = new QAction(QIcon::fromTheme(u"edit-copy-symbolic"_s), i18nc("@action:button", "Copy Plasma Version"));
+    auto *copyVersionAction = new QAction(QIcon::fromTheme(u"edit-copy-symbolic"_s), i18nc("@action:button", "Copy ChoutesOS Version"));
     connect(copyVersionAction, &QAction::triggered, [] {
         QGuiApplication::clipboard()->setText(QStringLiteral(WORKSPACE_VERSION_STRING));
     });

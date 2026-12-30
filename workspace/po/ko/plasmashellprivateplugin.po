@@ -189,39 +189,39 @@ msgstr "필터"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"이 위젯은 알 수 없는 과거 Plasma 버전을 위해서 작성되었으며 Plasma %1 버전과 "
+"이 위젯은 알 수 없는 과거 ChoutesOS 버전을 위해서 작성되었으며 ChoutesOS %1 버전과 "
 "호환되지 않습니다. 위젯 개발자에게 업데이트된 버전에 대해서 문의하십시오."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"이 위젯은 Plasma %1 버전을 위해서 작성되었으며 Plasma %2 버전과 호환되지 않습"
+"이 위젯은 ChoutesOS %1 버전을 위해서 작성되었으며 ChoutesOS %2 버전과 호환되지 않습"
 "니다. 위젯 개발자에게 업데이트된 버전에 대해서 문의하십시오."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"이 위젯은 Plasma %1 버전을 위해서 작성되었으며 Plasma %2 버전과 호환되지 않습"
+"이 위젯은 ChoutesOS %1 버전을 위해서 작성되었으며 ChoutesOS %2 버전과 호환되지 않습"
 "니다. 위젯을 사용하려면 Plasma를 업데이트하십시오."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"이 위젯은 Plasma %1 버전을 위해서 작성되었으며 이 시스템에 설치된 Plasma의 이"
+"이 위젯은 ChoutesOS %1 버전을 위해서 작성되었으며 이 시스템에 설치된 Plasma의 이"
 "전 버전과 호환되지 않습니다. 위젯을 사용하려면 Plasma를 업데이트하십시오."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -373,8 +373,8 @@ msgstr "분류:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "새 Plasma 위젯 다운로드"
+msgid "Download New ChoutesOS Widgets"
+msgstr "새 ChoutesOS 위젯 다운로드"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

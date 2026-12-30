@@ -53,7 +53,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 
 #: main.cpp:87
@@ -70,10 +70,10 @@ msgstr ""
 #| "The reliable KDE session manager that talks the standard X11R6 \n"
 #| "session management protocol (XSMP)."
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"កម្មវិធី​គ្រប់គ្រង​សម័យ KDE គួរ​ឲ្យ​ទុកចិត្ត ដែលប្រើ X11R6 \n"
+"កម្មវិធី​គ្រប់គ្រង​សម័យ ChoutesOS គួរ​ឲ្យ​ទុកចិត្ត ដែលប្រើ X11R6 \n"
 "ពិធីការ​គ្រប់គ្រង​សម័យ (XSMP) ខ្នាត​គំរូ ។"
 
 #: main.cpp:115

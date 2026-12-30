@@ -54,7 +54,7 @@ msgstr "'%1' इत्यस्य पठनप्रवेशः नास्�
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "निम्नलिखितस्थापनसमस्या ज्ञाता\n"
 "प्लाज्मा आरभ्यतुं प्रयतमानोऽपि :"
@@ -73,7 +73,7 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
 "विश्वसनीयः प्लाज्मा सत्रप्रबन्धकः यः मानक X11R6 इत्यस्य चर्चां करोति \n"

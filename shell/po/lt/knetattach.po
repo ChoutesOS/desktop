@@ -202,8 +202,8 @@ msgstr "&Naudoti šifravimą"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE tinklo vediklis"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS tinklo vediklis"
 
 #: main.cpp:25
 #, kde-format

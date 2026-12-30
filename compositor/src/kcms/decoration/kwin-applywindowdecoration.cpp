@@ -32,7 +32,7 @@ int main(int argc, char **argv)
     QCommandLineParser *parser = new QCommandLineParser;
     parser->addHelpOption();
     parser->setApplicationDescription(i18n("This tool allows you to set the window decoration theme for the currently active session, without accidentally setting it to one that is either not available, or which is already set."));
-    parser->addPositionalArgument(QStringLiteral("theme"), i18n("The name of the window decoration theme you wish to set for KWin. Passing a full path will attempt to find a theme in that directory, and then apply that if one can be deduced."));
+    parser->addPositionalArgument(QStringLiteral("theme"), i18n("The name of the window decoration theme you wish to set for ChoutesOS. Passing a full path will attempt to find a theme in that directory, and then apply that if one can be deduced."));
     parser->addOption(QCommandLineOption(QStringLiteral("list-themes"), i18n("Show all the themes available on the system (and which is the current theme)")));
     parser->process(app);
 
@@ -64,7 +64,7 @@ int main(int argc, char **argv)
                     if (!path.isEmpty() && path == QStringLiteral("%1/metadata.desktop").arg(requestedTheme)) {
                         requestedTheme = QString("__aurorae__svg__").append(splitTheme.last());
                         themeResolved = true;
-                        ts << i18n("Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that as your current theme.")
+                        ts << i18n("Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that as your current theme.")
                                   .arg(parser->positionalArguments().first(), requestedTheme)
                            << Qt::endl;
                     }
@@ -98,7 +98,7 @@ int main(int argc, char **argv)
                                                                       QStringLiteral("org.kde.KWin"),
                                                                       QStringLiteral("reloadConfig"));
                     QDBusConnection::sessionBus().send(message);
-                    ts << i18n("Successfully applied the pointer theme %1 to your current Plasma session",
+                    ts << i18n("Successfully applied the pointer theme %1 to your current ChoutesOS session",
                                model->data(model->index(index), KDecoration3::Configuration::DecorationsModel::ThemeNameRole).toString())
                        << Qt::endl;
                 } else {
@@ -111,7 +111,7 @@ int main(int argc, char **argv)
             }
         }
     } else if (parser->isSet(QStringLiteral("list-themes"))) {
-        ts << i18n("You have the following KWin window decoration themes on your system:") << Qt::endl;
+        ts << i18n("You have the following ChoutesOS window decoration themes on your system:") << Qt::endl;
         for (int i = 0; i < model->rowCount(); ++i) {
             const QString displayName = model->data(model->index(i), Qt::DisplayRole).toString();
             const QString themeName = model->data(model->index(i), KDecoration3::Configuration::DecorationsModel::ThemeNameRole).toString();

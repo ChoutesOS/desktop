@@ -112,12 +112,12 @@ msgstr ""
 #: ui/main.qml:107
 #, kde-format
 msgctxt "Vendor and product name"
-msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
-msgstr "현재 Plasma 대신 '%1 %2'에서 알림을 표시하고 있습니다."
+msgid "Notifications are currently provided by '%1 %2' instead of ChoutesOS."
+msgstr "현재 ChoutesOS 대신 '%1 %2'에서 알림을 표시하고 있습니다."
 
 #: ui/main.qml:111
 #, kde-format
-msgid "Notifications are currently not provided by Plasma."
+msgid "Notifications are currently not provided by ChoutesOS."
 msgstr "현재 Plasma에서 알림을 표시하지 않고 있습니다."
 
 #: ui/main.qml:126

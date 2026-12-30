@@ -130,8 +130,8 @@ msgstr "Impedir que «--apply» desactive el modo automático"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Reiniciar la distribución del escritorio Plasma"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Reiniciar la distribución del escritorio ChoutesOS"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -251,10 +251,10 @@ msgstr "Guardar el tema actual"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Los ajustes actuales de aspecto y tema de Plasma se guardarán en un nuevo "
+"Los ajustes actuales de aspecto y tema de ChoutesOS se guardarán en un nuevo "
 "tema global."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -375,8 +375,8 @@ msgstr "Iconos"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Estilo de Plasma"
+msgid "ChoutesOS Style"
+msgstr "Estilo de ChoutesOS"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

@@ -35,10 +35,10 @@ msgstr "konsol desktop"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
-"Buka konsol interaktif desktop Plasma dengan laluan fail ke skrip pada "
+"Buka konsol interaktif desktop ChoutesOS dengan laluan fail ke skrip pada "
 "cakera."
 
 #: plasma-desktop-runner.cpp:29
@@ -53,9 +53,9 @@ msgstr "konsol desktop :q:"
 #| "Opens the Plasma desktop interactive console with a file path to a script "
 #| "on disk."
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
-"Buka konsol interaktif desktop Plasma dengan laluan fail ke skrip pada "
+"Buka konsol interaktif desktop ChoutesOS dengan laluan fail ke skrip pada "
 "cakera."
 
 #: plasma-desktop-runner.cpp:32
@@ -68,11 +68,11 @@ msgstr "konsol desktop :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Buka konsol interaktif desktop Plasma"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "Buka konsol interaktif desktop ChoutesOS"
 
 #: plasma-desktop-runner.cpp:51
 #, fuzzy, kde-format
 #| msgid "Open Plasma desktop interactive console"
-msgid "Open KWin interactive console"
-msgstr "Buka konsol interaktif desktop Plasma"
+msgid "Open ChoutesOS interactive console"
+msgstr "Buka konsol interaktif desktop ChoutesOS"

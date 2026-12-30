@@ -26,8 +26,8 @@ msgstr ""
 #. i18n: ectx: label, entry (name), group (Theme)
 #: desktopthemesettings.kcfg:9
 #, kde-format
-msgid "Name of the current Plasma Style"
-msgstr "Aktīvā „Plasma“ stila nosaukums"
+msgid "Name of the current ChoutesOS Style"
+msgstr "Aktīvā „ChoutesOS“ stila nosaukums"
 
 #: kcm.cpp:111
 #, kde-format
@@ -57,20 +57,20 @@ msgstr "Motīva noņemšana neizdevās: %1"
 #: plasma-apply-desktoptheme.cpp:33
 #, kde-format
 msgid ""
-"This tool allows you to set the theme of the current Plasma session, without "
+"This tool allows you to set the theme of the current ChoutesOS session, without "
 "accidentally setting it to one that is either not available, or which is "
 "already set."
 msgstr ""
-"Šis rīks ļauj iestatīt šīs „Plasma“ sesijas motīvu, to nejaušo neiestatot uz "
+"Šis rīks ļauj iestatīt šīs „ChoutesOS“ sesijas motīvu, to nejaušo neiestatot uz "
 "nepieejamu vai jau iestatītu motīvu."
 
 #: plasma-apply-desktoptheme.cpp:37
 #, kde-format
 msgid ""
-"The name of the theme you wish to set for your current Plasma session "
+"The name of the theme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"Tēmas, kuru vēlaties pielietot šai „Plasma“ sesijai, nosaukums (norādot "
+"Tēmas, kuru vēlaties pielietot šai „ChoutesOS“ sesijai, nosaukums (norādot "
 "pilnu ceļu, vērā tiks ņemt tikai šī ceļa beigu daļa)"
 
 #: plasma-apply-desktoptheme.cpp:38
@@ -83,14 +83,14 @@ msgstr "Parādīt visus sistēmā pieejamos motīvus (un šobrīd aktīvo motīv
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"Pieprasītais motīvs „%1“ jau ir iestatīts kā motīvs šai „Plasma“ sesijai."
+"Pieprasītais motīvs „%1“ jau ir iestatīts kā motīvs šai „ChoutesOS“ sesijai."
 
 #: plasma-apply-desktoptheme.cpp:76
 #, kde-format
-msgid "The current Plasma session's theme has been set to %1"
-msgstr "Šīs „Plasma“ sesijas motīvs ir iestatīts uz „%1“"
+msgid "The current ChoutesOS session's theme has been set to %1"
+msgstr "Šīs „ChoutesOS“ sesijas motīvs ir iestatīts uz „%1“"
 
 #: plasma-apply-desktoptheme.cpp:78
 #, kde-format
@@ -101,8 +101,8 @@ msgstr "Nevar atrast motīvu „%1“. Motīvam ir jābūt kādam no šiem: %2"
 
 #: plasma-apply-desktoptheme.cpp:86
 #, kde-format
-msgid "You have the following Plasma themes on your system:"
-msgstr "Sistēmā ir instalēti šie „Plasma“ motīvi:"
+msgid "You have the following ChoutesOS themes on your system:"
+msgstr "Sistēmā ir instalēti šie „ChoutesOS“ motīvi:"
 
 #: ui/main.qml:101
 #, kde-format
@@ -151,26 +151,26 @@ msgstr "Rediģēt motīvu…"
 #: ui/main.qml:158
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Remove Plasma style"
-msgstr "Noņemt „Plasma“ stilu"
+msgid "Remove ChoutesOS style"
+msgstr "Noņemt „ChoutesOS“ stilu"
 
 #: ui/main.qml:160
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete the active Plasma style"
-msgstr "Nevar dzēst aktīvu „Plasma“ stilu"
+msgid "Cannot delete the active ChoutesOS style"
+msgstr "Nevar dzēst aktīvu „ChoutesOS“ stilu"
 
 #: ui/main.qml:162
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete system-installed Plasma styles"
-msgstr "Nevar dzēst sistēmas līmenī instalētus „Plasma“ stilus"
+msgid "Cannot delete system-installed ChoutesOS styles"
+msgstr "Nevar dzēst sistēmas līmenī instalētus „ChoutesOS“ stilus"
 
 #: ui/main.qml:170
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Don’t delete this Plasma style"
-msgstr "Nedzēst šo „Plasma“ stilu"
+msgid "Don’t delete this ChoutesOS style"
+msgstr "Nedzēst šo „ChoutesOS“ stilu"
 
 #: ui/main.qml:189
 #, kde-format

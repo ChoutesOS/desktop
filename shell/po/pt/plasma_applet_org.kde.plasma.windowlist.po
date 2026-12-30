@@ -178,8 +178,8 @@ msgstr "Sem janelas abertas"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Ambiente de trabalho Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Ambiente de trabalho ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Mostrar o nome da aplicação activa no botão do Painel"

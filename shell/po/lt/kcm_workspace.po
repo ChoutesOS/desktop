@@ -39,14 +39,14 @@ msgstr "Paleisti iš naujo"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Leisti, kad Plasma būtų rodomi:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Leisti, kad ChoutesOS būtų rodomi:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -58,12 +58,12 @@ msgstr "Skydelių ir valdiklių paaiškinimai"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Leidžia visiems Plasma skydelio ir darbalaukio valdikliams, užvedus ant jų "
+"Leidžia visiems ChoutesOS skydelio ir darbalaukio valdikliams, užvedus ant jų "
 "pelę, rodyti aprašomuosius paaiškinimus. Ši nuostata negalioja mažiems "
 "paaiškinimams, kurie rodomi, kai pelė užvedama ant atskirų mygtukų ar kitų "
 "naudotojo sąsajos elementų."
@@ -79,10 +79,10 @@ msgstr "Iškylančiuosius pranešimus ekrane apie būsenos pokyčius"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Leidžia visiems Plasma valdikliams rodyti ekraninius iškylančiuosius "
+"Leidžia visiems ChoutesOS valdikliams rodyti ekraninius iškylančiuosius "
 "pranešimus, susijusius su garsumo ar ryškumo pokyčiais ar garso įrenginio "
 "perjungimu."
 
@@ -393,9 +393,9 @@ msgstr "Rodyti didelius skydelių ir valdiklių paaiškinimus"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Leisti Plasma, užvedus pelę, rodyti didelius skydelių ir valdiklių "
+"Leisti ChoutesOS, užvedus pelę, rodyti didelius skydelių ir valdiklių "
 "paaiškinimus"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -408,10 +408,10 @@ msgstr "Rodyti mažus iškylančiuosius langus, susijusius su būsenos pokyčiai
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Leisti Plasma valdikliams rodyti mažus iškylančiuosius langus susijusius su "
+"Leisti ChoutesOS valdikliams rodyti mažus iškylančiuosius langus susijusius su "
 "būsenos pokyčiais, tokiais kaip ryškumo ar garsumo keitimas"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

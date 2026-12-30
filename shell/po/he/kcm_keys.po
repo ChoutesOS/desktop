@@ -21,7 +21,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "צוות התרגום של KDE ישראל"
+msgstr "צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -43,7 +43,7 @@ msgstr "ניהול חלונות"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "סביבת עבודה פלזמה"
 
 #: globalaccelmodel.cpp:281

@@ -31,7 +31,7 @@ msgstr "ak78@sci.kz, sairan@computer.org"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "KDE арнайы мүмкіндіктер құралы"
+msgstr "ChoutesOS арнайы мүмкіндіктер құралы"
 
 #: main.cpp:44
 #, kde-format

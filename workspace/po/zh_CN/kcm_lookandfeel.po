@@ -20,7 +20,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE 中国, Guo Yunhe, Tyson Tan"
+msgstr "ChoutesOS 中国, Guo Yunhe, Tyson Tan"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -120,8 +120,8 @@ msgstr "阻止——通过禁用自动模式应用"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "重置 Plasma 桌面布局"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "重置 ChoutesOS 桌面布局"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -238,9 +238,9 @@ msgstr "保存当前主题"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
-msgstr "Plasma 的当前外观和主题设置将保存在新的全局主题中。"
+msgstr "ChoutesOS 的当前外观和主题设置将保存在新的全局主题中。"
 
 #: ui/LookAndFeelSnapshot.qml:69
 #, kde-format
@@ -360,8 +360,8 @@ msgstr "图标"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Plasma 外观样式"
+msgid "ChoutesOS Style"
+msgstr "ChoutesOS 外观样式"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

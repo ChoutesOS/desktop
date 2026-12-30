@@ -507,8 +507,8 @@ msgstr "Χλιαρό Teal"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
-msgstr "Μπλε Plasma"
+msgid "ChoutesOS Blue"
+msgstr "Μπλε ChoutesOS"
 
 #: src/ui/PicturesSheet.qml:39
 #, kde-format

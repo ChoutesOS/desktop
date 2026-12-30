@@ -194,41 +194,41 @@ msgstr "Filtres"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Este giny s'ha escrit per a una versió antiga desconeguda de Plasma i no és "
-"compatible amb Plasma %1. Poseu-vos en contacte amb el seu autor per a una "
+"Este giny s'ha escrit per a una versió antiga desconeguda de ChoutesOS i no és "
+"compatible amb ChoutesOS %1. Poseu-vos en contacte amb el seu autor per a una "
 "versió actualitzada."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Este giny s'ha escrit per a Plasma %1 i no és compatible amb Plasma %2. "
+"Este giny s'ha escrit per a ChoutesOS %1 i no és compatible amb ChoutesOS %2. "
 "Poseu-vos en contacte amb el seu autor per a una versió actualitzada."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Este giny s'ha escrit per a Plasma %1 i no és compatible amb Plasma %2. "
-"Actualitzeu Plasma per tal d'emprar-lo."
+"Este giny s'ha escrit per a ChoutesOS %1 i no és compatible amb ChoutesOS %2. "
+"Actualitzeu ChoutesOS per tal d'emprar-lo."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Este giny s'ha escrit per a Plasma %1 i no és compatible amb la versió "
-"antiga de Plasma instal·lada en este sistema. Actualitzeu Plasma per tal "
+"Este giny s'ha escrit per a ChoutesOS %1 i no és compatible amb la versió "
+"antiga de ChoutesOS instal·lada en este sistema. Actualitzeu ChoutesOS per tal "
 "d'emprar-lo."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -380,8 +380,8 @@ msgstr "Categories:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Baixa ginys nous de Plasma"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Baixa ginys nous de ChoutesOS"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

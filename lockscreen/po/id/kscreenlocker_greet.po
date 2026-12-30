@@ -54,8 +54,8 @@ msgstr ""
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Greeter untuk pengunci Layar Workspaces Plasma KDE"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Greeter untuk pengunci Layar Workspaces ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

@@ -35,7 +35,7 @@ msgstr "kònsola pùltu"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
 "Òtmëkô interaktiwną kònsolã pùltu plasmë ze stegną lopka do skriptu na diskù."
@@ -52,7 +52,7 @@ msgstr "kònsola pùltu :q:"
 #| "Opens the Plasma desktop interactive console with a file path to a script "
 #| "on disk."
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
 "Òtmëkô interaktiwną kònsolã pùltu plasmë ze stegną lopka do skriptu na diskù."
 
@@ -66,11 +66,11 @@ msgstr "kònsola pùltu :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
+msgid "Open ChoutesOS desktop interactive console"
 msgstr "Òtmëkô interaktiwną kònsolã pùltu plasmë"
 
 #: plasma-desktop-runner.cpp:51
 #, fuzzy, kde-format
 #| msgid "Open Plasma desktop interactive console"
-msgid "Open KWin interactive console"
+msgid "Open ChoutesOS interactive console"
 msgstr "Òtmëkô interaktiwną kònsolã pùltu plasmë"

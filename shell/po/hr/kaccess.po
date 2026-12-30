@@ -30,7 +30,7 @@ msgstr "renato@translator-shop.org"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "KDE alat za olakšavanje pristupačnosti"
+msgstr "ChoutesOS alat za olakšavanje pristupačnosti"
 
 #: main.cpp:44
 #, kde-format

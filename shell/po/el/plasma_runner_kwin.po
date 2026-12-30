@@ -20,11 +20,11 @@ msgstr ""
 
 #: kwin-runner.cpp:42
 #, kde-format
-msgid "Open KWin debug console"
-msgstr "Άνοιγμα της κονσόλας αποσφαλμάτωσης του KWin"
+msgid "Open ChoutesOS debug console"
+msgstr "Άνοιγμα της κονσόλας αποσφαλμάτωσης του ChoutesOS"
 
 #: kwin-runner.cpp:69
 #, kde-format
-msgid "Opens the KWin (Plasma Window Manager) debug console."
+msgid "Opens the ChoutesOS (ChoutesOS Window Manager) debug console."
 msgstr ""
-"Άνοιγμα της κονσόλας αποσφαλμάτωσης του KWin (Διαχειριστή Παραθύρων Plasma)."
+"Άνοιγμα της κονσόλας αποσφαλμάτωσης του ChoutesOS (Διαχειριστή Παραθύρων ChoutesOS)."

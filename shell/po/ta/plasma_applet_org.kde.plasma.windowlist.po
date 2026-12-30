@@ -178,7 +178,7 @@ msgstr "திறந்துள்ள சாளரங்கள் இல்ல�
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
+msgid "ChoutesOS Desktop"
 msgstr "பிளாஸ்மா பணிமேடை"
 
 #~ msgid "Show active application's name on Panel button"

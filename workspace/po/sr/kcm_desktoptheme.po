@@ -24,7 +24,7 @@ msgstr ""
 #. i18n: ectx: label, entry (name), group (Theme)
 #: desktopthemesettings.kcfg:9
 #, kde-format
-msgid "Name of the current Plasma Style"
+msgid "Name of the current ChoutesOS Style"
 msgstr "Име текућег стила Плазме"
 
 #: kcm.cpp:111
@@ -55,7 +55,7 @@ msgstr "Уклањање теме пропало: %1"
 #: plasma-apply-desktoptheme.cpp:33
 #, kde-format
 msgid ""
-"This tool allows you to set the theme of the current Plasma session, without "
+"This tool allows you to set the theme of the current ChoutesOS session, without "
 "accidentally setting it to one that is either not available, or which is "
 "already set."
 msgstr ""
@@ -65,7 +65,7 @@ msgstr ""
 #: plasma-apply-desktoptheme.cpp:37
 #, kde-format
 msgid ""
-"The name of the theme you wish to set for your current Plasma session "
+"The name of the theme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
 "Име теме коју желите да поставите за текућу сесију Плазме (ако задате пуну "
@@ -81,12 +81,12 @@ msgstr "Прикажи све теме доступне на систему (и 
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr "Тражена тема „%1“ је већ постављена као тема текуће сесије Плазме."
 
 #: plasma-apply-desktoptheme.cpp:76
 #, kde-format
-msgid "The current Plasma session's theme has been set to %1"
+msgid "The current ChoutesOS session's theme has been set to %1"
 msgstr "Тема текуће сесије Плазме постављена је на %1"
 
 #: plasma-apply-desktoptheme.cpp:78
@@ -98,7 +98,7 @@ msgstr "Не могу да нађем тему „%1“. Тема треба д�
 
 #: plasma-apply-desktoptheme.cpp:86
 #, kde-format
-msgid "You have the following Plasma themes on your system:"
+msgid "You have the following ChoutesOS themes on your system:"
 msgstr "На систему имате следеће плазма теме:"
 
 #: ui/main.qml:101
@@ -148,25 +148,25 @@ msgstr "Уреди тему…"
 #: ui/main.qml:158
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Remove Plasma style"
+msgid "Remove ChoutesOS style"
 msgstr "Уклони стил Плазме"
 
 #: ui/main.qml:160
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete the active Plasma style"
+msgid "Cannot delete the active ChoutesOS style"
 msgstr "Не могу да обришем активни стил Плазме"
 
 #: ui/main.qml:162
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete system-installed Plasma styles"
+msgid "Cannot delete system-installed ChoutesOS styles"
 msgstr "Не могу да обришем системски инсталиране стилове Плазме"
 
 #: ui/main.qml:170
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Don’t delete this Plasma style"
+msgid "Don’t delete this ChoutesOS style"
 msgstr "Не бриши овај стил Плазме"
 
 # >> @title:window

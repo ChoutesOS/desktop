@@ -87,7 +87,7 @@ msgstr "Lấy phông nền mới…"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
+msgid "Based on whether the ChoutesOS style is light or dark "
 msgstr ""
 
 #: imagepackage/contents/ui/config.qml:209
@@ -214,17 +214,17 @@ msgstr "Xoá phông nền"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
-msgstr "Công cụ này cho phép bạn đặt một ảnh làm phông nền cho phiên Plasma."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
+msgstr "Công cụ này cho phép bạn đặt một ảnh làm phông nền cho phiên ChoutesOS."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Một tệp ảnh hoặc một gói kpackage phông nền đã cài mà bạn muốn đặt làm phông "
-"nền cho phiên Plasma"
+"nền cho phiên ChoutesOS"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -248,8 +248,8 @@ msgstr ""
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "Một lỗi xảy ra khi đang đặt phông nền Plasma:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
+msgstr "Một lỗi xảy ra khi đang đặt phông nền ChoutesOS:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -415,14 +415,14 @@ msgstr ""
 #, fuzzy, kde-kuit-format
 #| msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
-msgstr "Một lỗi xảy ra khi đang đặt phông nền Plasma:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
+msgstr "Một lỗi xảy ra khi đang đặt phông nền ChoutesOS:\n"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, fuzzy, kde-format
 #| msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
 msgid "An error occurred while attempting to open kscreenlockerrc config file."
-msgstr "Một lỗi xảy ra khi đang đặt phông nền Plasma:\n"
+msgstr "Một lỗi xảy ra khi đang đặt phông nền ChoutesOS:\n"
 
 #, fuzzy
 #~| msgid "Tiled"

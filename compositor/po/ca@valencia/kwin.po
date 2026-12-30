@@ -48,8 +48,8 @@ msgstr "Premeu la tecla «Ctrl» dret per a agafar el punter"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "Compositor de Wayland de KDE %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "Compositor de Wayland de ChoutesOS %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -73,8 +73,8 @@ msgstr "Premeu la tecla «Ctrl» dret per a agafar l'entrada"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "Compositor de Wayland de KDE"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "Compositor de Wayland de ChoutesOS"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1293,8 +1293,8 @@ msgstr "El missatge a mostrar (pantalla completa, sense vores)"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "Utilitat d'ajuda de KWin"
+msgid "ChoutesOS helper utility"
+msgstr "Utilitat d'ajuda de ChoutesOS"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1523,13 +1523,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "El gestor de finestres de KDE"
+msgid "ChoutesOS window manager"
+msgstr "El gestor de finestres de ChoutesOS"
 
 #: main.cpp:182
 #, kde-format
@@ -1700,8 +1700,8 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Mètode d'entrada que inicia KWin."
+msgid "Input method that ChoutesOS starts."
+msgstr "Mètode d'entrada que inicia ChoutesOS."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1725,10 +1725,10 @@ msgstr "Desactiva la integració de les «KActivities»."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr ""
 "Ix després de tancar l'aplicació de sessió, la qual ha sigut iniciada per "
-"KWin."
+"ChoutesOS."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4436,7 +4436,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4446,7 +4446,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"Informació d'ajuda de KWin:\n"
+"Informació d'ajuda de ChoutesOS:\n"
 "S'hauria d'utilitzar la informació següent quan se sol·licite ajuda, p. ex., "
 "en https://discuss.kde.org.\n"
 "Proporciona informació sobre la instància actual en execució, amb les "

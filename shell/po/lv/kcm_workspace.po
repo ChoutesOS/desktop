@@ -37,14 +37,14 @@ msgstr "Pārstartēt"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Ļaut „Plasma“ parādīt:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Ļaut „ChoutesOS“ parādīt:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -56,12 +56,12 @@ msgstr "Paneļu un logdaļu paskaidres"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Atļauj „Plasma“ paneļiem un darbvirsmas logdaļām, pārliekot peles rādītāju, "
+"Atļauj „ChoutesOS“ paneļiem un darbvirsmas logdaļām, pārliekot peles rādītāju, "
 "parādīt aprakstošas paskaidres. Šis iestatījums neietekmē mazās paskaidres, "
 "kas redzamas, pārliekot peles rādītāju pāri atsevišķām pogām un citiem "
 "saskarnes elementiem."
@@ -77,10 +77,10 @@ msgstr "Mainot statusu, rādīt virsekrāna paziņojumus (OSD)"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Ļaut „Plasma“ logdaļai parādīt virsekrāna paziņojumus, kad maināt skaļumu, "
+"Ļaut „ChoutesOS“ logdaļai parādīt virsekrāna paziņojumus, kad maināt skaļumu, "
 "ekrāna gaišumu, pārslēdzat audio ierīci u.c."
 
 #: ui/main.qml:88
@@ -387,9 +387,9 @@ msgstr "Rādīt lielas paneļu un logdaļu paskaidres"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Pārliekot peles rādītāju, ļaut „Plasma“ logdaļām parādīt lielas paneļu un "
+"Pārliekot peles rādītāju, ļaut „ChoutesOS“ logdaļām parādīt lielas paneļu un "
 "logdaļu paskaidres"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -402,10 +402,10 @@ msgstr "Mainot statusu, rādīt mazas paskaidres"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Atļaut „Plasma“ logdaļām statusa izmaiņu gadījumā, piemēram, mainot ekrāna "
+"Atļaut „ChoutesOS“ logdaļām statusa izmaiņu gadījumā, piemēram, mainot ekrāna "
 "gaišumu vai skaļumu, parādīt mazas paskaidres."
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

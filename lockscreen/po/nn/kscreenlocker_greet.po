@@ -57,8 +57,8 @@ msgstr "Klarte ikkje låsa opp"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Velkomstbilete for skjermlåsar for KDE Plasma-arbeidsområde"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Velkomstbilete for skjermlåsar for ChoutesOS Plasma-arbeidsområde"
 
 #: main.cpp:106
 #, kde-format

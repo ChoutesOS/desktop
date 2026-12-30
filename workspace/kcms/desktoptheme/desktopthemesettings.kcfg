@@ -6,7 +6,7 @@
   <kcfgfile name="plasmarc" />
   <group name="Theme">
     <entry name="name" type="String">
-      <label>Name of the current Plasma Style</label>
+      <label>Name of the current ChoutesOS Style</label>
       <default>default</default>
     </entry>
   </group>

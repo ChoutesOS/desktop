@@ -95,11 +95,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"A KWin számára beállítani kívánt ablakdekorációs téma neve. Teljes elérési "
+"A ChoutesOS számára beállítani kívánt ablakdekorációs téma neve. Teljes elérési "
 "útvonal megkísérli megtalálni a témát az adott mappában, majd alkalmazza, ha "
 "van ilyen."
 
@@ -114,10 +114,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"%1 feloldva, mint a(z) „%2” KWin Aurorae téma, és a beállításának "
+"%1 feloldva, mint a(z) „%2” ChoutesOS Aurorae téma, és a beállításának "
 "megkísérlése, mint jelenlegi téma."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -138,9 +138,9 @@ msgstr "A kért „%1” téma már be van állítva, mint ablakdekorációs té
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr ""
-"A(z) %1 mutatótéma sikeresen beállítva a jelenlegi Plasma munkamenethez"
+"A(z) %1 mutatótéma sikeresen beállítva a jelenlegi ChoutesOS munkamenethez"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -162,8 +162,8 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "A következő KWin ablakdekorációs témák találhatók meg a rendszeren:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "A következő ChoutesOS ablakdekorációs témák találhatók meg a rendszeren:"
 
 #: ui/Buttons.qml:85
 #, kde-format

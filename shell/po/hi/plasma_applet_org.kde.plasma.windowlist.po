@@ -180,7 +180,7 @@ msgstr "खुली हुई खिड़कियों की सूची �
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
+msgid "ChoutesOS Desktop"
 msgstr ""
 
 #~ msgid "On all desktops"

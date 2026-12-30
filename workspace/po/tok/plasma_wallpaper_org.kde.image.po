@@ -86,7 +86,7 @@ msgstr ""
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
+msgid "Based on whether the ChoutesOS style is light or dark "
 msgstr ""
 
 #: imagepackage/contents/ui/config.qml:209
@@ -211,14 +211,14 @@ msgstr "o weka e sitelen monsi"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
-msgstr "ilo ni li ken e ni: sina pana e sitelen lon monsi pi ilo Plasma sina."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
+msgstr "ilo ni li ken e ni: sina pana e sitelen lon monsi pi ilo ChoutesOS sina."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 
 #: plasma-apply-wallpaperimage.cpp:33
@@ -241,8 +241,8 @@ msgstr ""
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "mi ken ala ante e monsi pi ilo Plasma tan ni:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
+msgstr "mi ken ala ante e monsi pi ilo ChoutesOS tan ni:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -410,7 +410,7 @@ msgstr ""
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr ""
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108

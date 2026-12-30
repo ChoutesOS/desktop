@@ -202,8 +202,8 @@ msgstr "&Lietot šifrēšanu"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE tīkla konfigurēšanas palīgs"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS tīkla konfigurēšanas palīgs"
 
 #: main.cpp:25
 #, kde-format

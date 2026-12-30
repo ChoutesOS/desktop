@@ -45,7 +45,7 @@ msgstr "சுட்டிக்குறியை கைபற்ற வலத�
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
+msgid "ChoutesOS Wayland Compositor %1"
 msgstr "கே.டீ.யீ. Wayland சாளரநிரல் %1"
 
 #: backends/wayland/wayland_output.cpp:495
@@ -70,7 +70,7 @@ msgstr "உள்ளீட்டை கைபற்ற வலது Ctrl வி�
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
+msgid "ChoutesOS Wayland Compositor"
 msgstr "கே.டீ.யீ. Wayland சாளரநிரல்"
 
 #: core/gpumanager.cpp:278
@@ -1305,7 +1305,7 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
+msgid "ChoutesOS helper utility"
 msgstr "கேவின் உதவி செயலி"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
@@ -1533,12 +1533,12 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr "கேவின்"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
+msgid "ChoutesOS window manager"
 msgstr "கேடியி சாளர மேலாளர்"
 
 #: main.cpp:182
@@ -1702,7 +1702,7 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
+msgid "Input method that ChoutesOS starts."
 msgstr "கேவின் துவக்கும் உள்ளீட்டு முறை."
 
 #: main_wayland.cpp:449
@@ -1727,7 +1727,7 @@ msgstr "KActivities ஒருங்கிணைப்பை முடக்க�
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr "அமர்வு நிரல் (கேவின்னால் துவக்கப்படுவது) வெளியேறும்போது வெளியேறு."
 
 #: main_wayland.cpp:471
@@ -4426,7 +4426,7 @@ msgstr ""
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "

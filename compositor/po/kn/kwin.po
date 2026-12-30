@@ -46,7 +46,7 @@ msgstr ""
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
+msgid "ChoutesOS Wayland Compositor %1"
 msgstr ""
 
 #: backends/wayland/wayland_output.cpp:495
@@ -71,7 +71,7 @@ msgstr ""
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
+msgid "ChoutesOS Wayland Compositor"
 msgstr ""
 
 #: core/gpumanager.cpp:278
@@ -1270,7 +1270,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "KDE window manager"
 msgid "Window Manager"
-msgstr "KDE ಕಿಟಕಿ ನಿರ್ವಾಹಕ"
+msgstr "ChoutesOS ಕಿಟಕಿ ನಿರ್ವಾಹಕ"
 
 #: helpers/dialoghelper/dialoghelper.cpp:43 helpers/killer/killer.cpp:142
 #, kde-format
@@ -1299,8 +1299,8 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin ಸಹಾಯ ಸೌಲಭ್ಯ"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS ಸಹಾಯ ಸೌಲಭ್ಯ"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1557,13 +1557,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE ಕಿಟಕಿ ನಿರ್ವಾಹಕ"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS ಕಿಟಕಿ ನಿರ್ವಾಹಕ"
 
 #: main.cpp:182
 #, fuzzy, kde-format
@@ -1721,7 +1721,7 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
+msgid "Input method that ChoutesOS starts."
 msgstr ""
 
 #: main_wayland.cpp:449
@@ -1746,7 +1746,7 @@ msgstr ""
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr ""
 
 #: main_wayland.cpp:471
@@ -3319,7 +3319,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "KDE window manager"
 msgid "Window tag"
-msgstr "KDE ಕಿಟಕಿ ನಿರ್ವಾಹಕ"
+msgstr "ChoutesOS ಕಿಟಕಿ ನಿರ್ವಾಹಕ"
 
 #. i18n: ectx: label, entry (tagmatch), group ($(ruleDescriptionOrNumber))
 #: rulesettings.kcfg:71
@@ -4586,7 +4586,7 @@ msgstr ""
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "

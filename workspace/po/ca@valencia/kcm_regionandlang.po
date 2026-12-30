@@ -541,10 +541,10 @@ msgstr "Este sistema no inclou «%1»"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
-"Apreneu com ajudar a <link url='%1'>traduir el programari KDE en el vostre "
+"Apreneu com ajudar a <link url='%1'>traduir el programari ChoutesOS en el vostre "
 "idioma</link>."
 
 #: ui/AdvancedLanguageSelectPage.qml:246

@@ -193,38 +193,38 @@ msgstr "過濾器"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"這個元件是供某個未知的舊版 Plasma 用的，與 Plasma %1 不相容。請與元件作者聯"
+"這個元件是供某個未知的舊版 ChoutesOS 用的，與 ChoutesOS %1 不相容。請與元件作者聯"
 "絡，待其發佈更新版本。"
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"這個元件是供 Plasma %1 用的，與 Plasma %2 不相容。請與元件作者聯絡，待其發佈"
+"這個元件是供 ChoutesOS %1 用的，與 ChoutesOS %2 不相容。請與元件作者聯絡，待其發佈"
 "更新版本。"
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"這個元件是供 Plasma %1 用的，與 Plasma %2 不相容。請更新 Plasma 來使用它。"
+"這個元件是供 ChoutesOS %1 用的，與 ChoutesOS %2 不相容。請更新 ChoutesOS 來使用它。"
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"這個元件是供 Plasma %1 用的，與此系統安裝的舊版 Plasma 不相容。請更新 Plasma "
+"這個元件是供 ChoutesOS %1 用的，與此系統安裝的舊版 ChoutesOS 不相容。請更新 ChoutesOS "
 "來使用它。"
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -376,8 +376,8 @@ msgstr "類別："
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "下載新的 Plasma 元件"
+msgid "Download New ChoutesOS Widgets"
+msgstr "下載新的 ChoutesOS 元件"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

@@ -61,8 +61,8 @@ msgstr "Το ξεκλείδωμα απέτυχε"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Πρόγραμμα χαιρετισμού για το κλείδωμα της οθόνης KDE Plasma Workspaces"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Πρόγραμμα χαιρετισμού για το κλείδωμα της οθόνης ChoutesOS Workspaces"
 
 #: main.cpp:106
 #, kde-format

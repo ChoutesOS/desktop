@@ -205,8 +205,8 @@ msgstr "&Выкарыстоўваць шыфраванне"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Памагаты па сетцы для KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Памагаты па сетцы для ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

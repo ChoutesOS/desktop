@@ -553,8 +553,8 @@ msgstr "Priehľadnosť"
 #: contents/configuration/PanelConfiguration.qml:465
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "The current Plasma style does not support opacity options."
-msgstr "Aktuálny štýl Plasma nepodporuje možnosti priehľadnosti."
+msgid "The current ChoutesOS style does not support opacity options."
+msgstr "Aktuálny štýl ChoutesOS nepodporuje možnosti priehľadnosti."
 
 #: contents/configuration/PanelConfiguration.qml:487
 #, kde-format

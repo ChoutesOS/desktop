@@ -55,8 +55,8 @@ msgstr "解锁失败"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma 工作空间屏幕锁定程序"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS 工作空间屏幕锁定程序"
 
 #: main.cpp:106
 #, kde-format

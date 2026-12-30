@@ -43,8 +43,8 @@ msgstr "Gluggastjórnun"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Plasma vinnusvæði"
+msgid "ChoutesOS Workspace"
+msgstr "ChoutesOS vinnusvæði"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

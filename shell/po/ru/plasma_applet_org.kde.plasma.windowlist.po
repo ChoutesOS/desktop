@@ -188,8 +188,8 @@ msgstr "Не открыто ни одно окно"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Рабочий стол KDE Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Рабочий стол ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Показывать название активного приложения на кнопке на панели"

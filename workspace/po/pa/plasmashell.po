@@ -35,62 +35,62 @@ msgstr "ਮਾਊਸ ਕਾਰਵਾਈਆਂ ਦੀ ਸੰਰਚਨਾ ਲਈ �
 #: desktopview.cpp:206
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "KDE ਪਲਾਜ਼ਮਾ 6.0 ਡਿਵ"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ 6.0 ਡਿਵ"
 
 #: desktopview.cpp:209
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "KDE ਪਲਾਜ਼ਮਾ 6.0 ਬੀਟਾ"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ 6.0 ਬੀਟਾ"
 
 #: desktopview.cpp:212
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "KDE ਪਲਾਜ਼ਮਾ 6.0 ਬੀਟਾ 1"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ 6.0 ਬੀਟਾ 1"
 
 #: desktopview.cpp:215
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "KDE ਪਲਾਜ਼ਮਾ 6.0 ਬੀਟਾ 2"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ 6.0 ਬੀਟਾ 2"
 
 #: desktopview.cpp:218
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "KDE ਪਲਾਜ਼ਮਾ 6.0 RC1"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ 6.0 RC1"
 
 #: desktopview.cpp:221
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "KDE ਪਲਾਜ਼ਮਾ 6.0 RC2"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ 6.0 RC2"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "KDE ਪਲਾਜ਼ਮਾ %1 ਡਿਵ"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ %1 ਡਿਵ"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "KDE ਪਲਾਜ਼ਮਾ %1 ਬੀਟਾ"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ %1 ਬੀਟਾ"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
-msgstr "KDE ਪਲਾਜ਼ਮਾ %1 ਬੀਟਾ %2"
+msgid "ChoutesOS %1 Beta %2"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ %1 ਬੀਟਾ %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "KDE ਪਲਾਜ਼ਮਾ %1"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS ਪਲਾਜ਼ਮਾ %1"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -101,7 +101,7 @@ msgstr "ਮਸਲੇ ਬਾਰੇ ਰਿਪੋਰਟ ਦੇਣ ਲਈ bugs.kde.o
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
+msgid "Copy ChoutesOS Version"
 msgstr "ਪਲਾਜ਼ਮਾ ਵਰਜ਼ਨ ਨੂੰ ਕਾਪੀ ਕਰੋ"
 
 #: desktopview.cpp:278
@@ -156,7 +156,7 @@ msgstr "ਸੋਧ ਢੰਗ ਵਿੱਚੋਂ ਬਾਹਰ"
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
+msgid "ChoutesOS Shell"
 msgstr "ਪਲਾਜ਼ਮਾ ਸ਼ੈਲ"
 
 #: main.cpp:139
@@ -186,13 +186,13 @@ msgstr ""
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
+msgid "ChoutesOS Failed To Start"
 msgstr "ਪਲਾਜ਼ਮਾ ਸ਼ੁਰੂ ਹੋਣ ਲਈ ਫੇਲ੍ਹ ਹੈ"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""

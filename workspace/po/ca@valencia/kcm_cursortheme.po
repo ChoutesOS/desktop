@@ -89,21 +89,21 @@ msgstr "Temps d'espera en segons"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
 "Esta eina permet definir el tema de punter de ratolí per a la sessió actual "
-"de Plasma, sense posar-ne accidentalment un que no estiga disponible, o que "
+"de ChoutesOS, sense posar-ne accidentalment un que no estiga disponible, o que "
 "ja estiga definit."
 
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
-"El nom del tema de punter que voleu definir a la sessió actual de Plasma (en "
+"El nom del tema de punter que voleu definir a la sessió actual de ChoutesOS (en "
 "passar un camí complet només s'utilitzarà l'última part del camí)"
 
 #: plasma-apply-cursortheme.cpp:43
@@ -122,28 +122,28 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
 "El tema sol·licitat «%1» ja està establit com a tema de la sessió actual de "
-"Plasma."
+"ChoutesOS."
 
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
 "El tema de punter de ratolí %1 s'ha aplicat correctament a la sessió actual "
-"de Plasma"
+"de ChoutesOS"
 
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"Cal tornar a iniciar la sessió de Plasma perquè s'aplique correctament el "
+"Cal tornar a iniciar la sessió de ChoutesOS perquè s'aplique correctament el "
 "tema nou de punter de ratolí."
 
 #: plasma-apply-cursortheme.cpp:89
@@ -162,8 +162,8 @@ msgstr "En el sistema hi ha els temes següents de punter de ratolí:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(Tema actual d'esta sessió de Plasma)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(Tema actual d'esta sessió de ChoutesOS)"
 
 #: ui/Delegate.qml:48
 #, kde-format

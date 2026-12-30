@@ -1150,20 +1150,20 @@ msgstr "nhắm"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
-"Công cụ này cho phép bạn đặt quy hoạch màu cho phiên Plasma hiện tại, mà "
+"Công cụ này cho phép bạn đặt quy hoạch màu cho phiên ChoutesOS hiện tại, mà "
 "không bị lỡ đặt nó thành một cái hiện không có hoặc đã được đặt rồi."
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"Tên của quy hoạch màu mà bạn muốn đặt cho phiên Plasma hiện tại (truyền vào "
+"Tên của quy hoạch màu mà bạn muốn đặt cho phiên ChoutesOS hiện tại (truyền vào "
 "một đường dẫn đầy đủ sẽ chỉ dùng phần cuối của đường dẫn)"
 
 #: plasma-apply-colorscheme.cpp:47
@@ -1190,15 +1190,15 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"Chủ đề được yêu cầu \"%1\" đã được đặt làm chủ đề cho phiên Plasma hiện tại "
+"Chủ đề được yêu cầu \"%1\" đã được đặt làm chủ đề cho phiên ChoutesOS hiện tại "
 "rồi."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
-msgstr "Áp dụng quy hoạch màu %1 cho phiên Plasma hiện tại thành công"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
+msgstr "Áp dụng quy hoạch màu %1 cho phiên ChoutesOS hiện tại thành công"
 
 #: plasma-apply-colorscheme.cpp:114
 #, kde-format

@@ -231,7 +231,7 @@ msgstr ""
 #| msgid "NumLock on Plasma Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "NumLock al inicie de Plasma"
+msgstr "NumLock al inicie de ChoutesOS"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

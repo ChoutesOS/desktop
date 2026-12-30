@@ -229,38 +229,38 @@ msgstr "Неизвестный виджет"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Этот виджет предназначен для устаревшей версии Plasma и не может работать в "
-"Plasma %1. Напомните автору виджета о необходимости подготовить обновлённую "
+"Этот виджет предназначен для устаревшей версии ChoutesOS и не может работать в "
+"ChoutesOS %1. Напомните автору виджета о необходимости подготовить обновлённую "
 "версию виджета."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "Виджет «%1» не совместим с Plasma версии %2."
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "Виджет «%1» не совместим с ChoutesOS версии %2."
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Этот виджет предназначен для Plasma версии %1 и не может работать в Plasma "
+"Этот виджет предназначен для ChoutesOS версии %1 и не может работать в ChoutesOS "
 "%2. Напомните автору виджета о необходимости подготовить обновлённую версию "
 "виджета."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Этот виджет предназначен для Plasma версии %1 и не может работать в Plasma "
-"%2. Обновите используемую версию Plasma для использования этого виджета."
+"Этот виджет предназначен для ChoutesOS версии %1 и не может работать в ChoutesOS "
+"%2. Обновите используемую версию ChoutesOS для использования этого виджета."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -306,13 +306,13 @@ msgstr "При загрузке %1 возникла проблема. Прове
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "Ошибка запуска Plasma"
+msgid "Error Starting ChoutesOS"
+msgstr "Ошибка запуска ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Пакет Plasma"
+msgid "ChoutesOS Package"
+msgstr "Пакет ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

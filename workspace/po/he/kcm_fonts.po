@@ -176,7 +176,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
-"Plasma is not designed to be usable with fonts smaller than 4pt. Size has "
+"ChoutesOS is not designed to be usable with fonts smaller than 4pt. Size has "
 "been reset to 4pt."
 msgstr "פלזמה לא תוכננה לתת מענה עם גופנים קטנים מ־4 נק׳. הגודל התאפס ל־4 נק׳."
 

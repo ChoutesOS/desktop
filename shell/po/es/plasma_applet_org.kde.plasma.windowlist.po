@@ -180,5 +180,5 @@ msgstr "No hay ventanas abiertas"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Escritorio Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Escritorio ChoutesOS"

@@ -557,7 +557,7 @@ msgstr "Neprosojnost"
 #: contents/configuration/PanelConfiguration.qml:465
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "The current Plasma style does not support opacity options."
+msgid "The current ChoutesOS style does not support opacity options."
 msgstr "Trenutni slog Plasme ne podpira možnosti neprosojnosti."
 
 #: contents/configuration/PanelConfiguration.qml:487

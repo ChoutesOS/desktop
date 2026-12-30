@@ -42,7 +42,7 @@ msgstr "Қаерга ўрнатиш"
 #: apps/Installer.cpp:113
 #, fuzzy, kde-format
 msgid "Font Installer"
-msgstr "KDE шрифт ўрнатгич"
+msgstr "ChoutesOS шрифт ўрнатгич"
 
 #: apps/Installer.cpp:115
 #, fuzzy, kde-format

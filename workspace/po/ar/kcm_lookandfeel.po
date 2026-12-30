@@ -125,7 +125,7 @@ msgstr "امنع --apply من تعطيل الوضع الآليّ"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "صفّر تخطيط سطح مكتب بلازما"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -250,7 +250,7 @@ msgstr "احفظ السمة الحالية"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr "سيُحفظ المظهر الحالي لبلازما وإعدادات السمة في سمة عامة جديدة."
 
@@ -372,7 +372,7 @@ msgstr "الأيقونات"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "نمط بلازما"
 
 #: ui/MoreOptions.qml:75

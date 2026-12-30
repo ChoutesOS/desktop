@@ -98,11 +98,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"Navnet på vinduedekorationstemaet, du ønsker at sætte for KWin. Hvis du "
+"Navnet på vinduedekorationstemaet, du ønsker at sætte for ChoutesOS. Hvis du "
 "indsætter en fuld sti, vil der blive prøvet at finde et tema i den mappe, og "
 "derefter anvende den, hvis et tema kan findes."
 
@@ -117,10 +117,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Løste %1 til KWin Aurorae tema, \"%2\", og vil prøve at sætte den som dit "
+"Løste %1 til ChoutesOS Aurorae tema, \"%2\", og vil prøve at sætte den som dit "
 "nuværende tema."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -144,7 +144,7 @@ msgstr ""
 #| msgid ""
 #| "Successfully applied the cursor theme %1 to your current Plasma session"
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr "Anvendte markørtemaet, %1, til din nuværende Plasma-session"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -166,8 +166,8 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "Du har følgende KWin vinduedekorationstemaer på dit system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "Du har følgende ChoutesOS vinduedekorationstemaer på dit system:"
 
 #: ui/Buttons.qml:85
 #, kde-format

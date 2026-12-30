@@ -202,7 +202,7 @@ msgstr "ಗೂಢ (&ಲ)ಲಿಪೀಕರಣವನ್ನುಪಯೋಗಿಸ�
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "ಕೆಡಿಇ ಜಾಲ ನಿಪುಣ ತಂತ್ರಾಂಶ"
 
 #: main.cpp:25

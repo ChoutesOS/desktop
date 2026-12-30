@@ -192,42 +192,42 @@ msgstr "Filtri"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Šī logdaļa ir izveidota nezināmai vecākai „Plasma“ versijai un nav "
-"savietojama ar „Plasma“ %1. Sazinieties ar logdaļas autoru saistībā ar jaunu "
+"Šī logdaļa ir izveidota nezināmai vecākai „ChoutesOS“ versijai un nav "
+"savietojama ar „ChoutesOS“ %1. Sazinieties ar logdaļas autoru saistībā ar jaunu "
 "versiju."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Šī logdaļa ir izveidota „Plasma“ %1 un nav savietojama ar „Plasma“ %2. "
+"Šī logdaļa ir izveidota „ChoutesOS“ %1 un nav savietojama ar „ChoutesOS“ %2. "
 "Sazinieties ar logdaļas autoru saistībā ar jaunu versiju."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Šī logdaļa ir izveidota „Plasma“ %1 un nav savietojama ar „Plasma“ %2. Lai "
-"to izmantotu, atjauniniet „Plasma“."
+"Šī logdaļa ir izveidota „ChoutesOS“ %1 un nav savietojama ar „ChoutesOS“ %2. Lai "
+"to izmantotu, atjauniniet „ChoutesOS“."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Šī logdaļa ir izveidota „Plasma“ %1 un nav savietojama ar vecāku „Plasma“ "
+"Šī logdaļa ir izveidota „ChoutesOS“ %1 un nav savietojama ar vecāku „ChoutesOS“ "
 "versiju, kāda ir instalēta šajā ierīcē. Lai to izmantotu, atjauniniet "
-"„Plasma“."
+"„ChoutesOS“."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -378,8 +378,8 @@ msgstr "Kategorijas:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Lejupielādēt jaunas „Plasma“ logdaļas"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Lejupielādēt jaunas „ChoutesOS“ logdaļas"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

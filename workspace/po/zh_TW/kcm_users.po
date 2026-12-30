@@ -451,8 +451,8 @@ msgstr "溫和藍綠"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
-msgstr "Plasma 藍"
+msgid "ChoutesOS Blue"
+msgstr "ChoutesOS 藍"
 
 #: src/ui/PicturesSheet.qml:39
 #, kde-format

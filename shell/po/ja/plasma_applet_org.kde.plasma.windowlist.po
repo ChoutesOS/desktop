@@ -181,8 +181,8 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "Plasma Desktop"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma デスクトップ"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS デスクトップ"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "アクティブなアプリケーションの名前をパネルボタンに表示"

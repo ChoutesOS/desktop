@@ -22,18 +22,18 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
-msgstr "Nauja išimtis – Breeze nuostatos"
+msgid "New Exception - ChoutesOS Classic Settings"
+msgstr "Nauja išimtis – ChoutesOS Classic nuostatos"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
-msgstr "Taisyti išimtį – Breeze nuostatos"
+msgid "Edit Exception - ChoutesOS Classic Settings"
+msgstr "Taisyti išimtį – ChoutesOS Classic nuostatos"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
-msgstr "Klausimas – Breeze nuostatos"
+msgid "Question - ChoutesOS Classic Settings"
+msgstr "Klausimas – ChoutesOS Classic nuostatos"
 
 #: config/breezeexceptionlistwidget.cpp:168
 #, kde-format
@@ -49,8 +49,8 @@ msgstr "Šalinti"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
-msgstr "Įspėjimas – Breeze nuostatos"
+msgid "Warning - ChoutesOS Classic Settings"
+msgstr "Įspėjimas – ChoutesOS Classic nuostatos"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format

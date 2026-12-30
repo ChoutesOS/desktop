@@ -37,7 +37,7 @@ msgstr "Caslav.ilic@gmx.net,samir.ribic@etf.unsa.ba"
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Keyboard Layout Switcher"
-msgstr "KDE prebacivač rasporeds tastature"
+msgstr "ChoutesOS prebacivač rasporeds tastature"
 
 #: bindings.cpp:26
 #, kde-format
@@ -80,7 +80,7 @@ msgstr "Ponavljanje tastera"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "KDE prebacivač rasporeds tastature"
+msgstr "ChoutesOS prebacivač rasporeds tastature"
 
 #: tastenbrett/main.cpp:139
 #, kde-format

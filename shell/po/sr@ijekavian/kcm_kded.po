@@ -43,7 +43,7 @@ msgstr "Не могу да покренем сервис."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
 "Не могу да обавијестим КДЕ менаџер сервиса (kded6) о сачуваним измјенама: %1"
 

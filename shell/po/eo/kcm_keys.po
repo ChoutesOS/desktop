@@ -43,7 +43,7 @@ msgstr ""
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr ""
 
 #: globalaccelmodel.cpp:281

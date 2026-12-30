@@ -63,7 +63,7 @@ PlasmoidItem {
                 }
                 Kirigami.Heading {
                     level: 3
-                    text: i18n("So you found something wrong in Plasma…")
+                    text: i18n("So you found something wrong in ChoutesOS…")
                     wrapMode: Text.Wrap
                     Layout.fillWidth: true
                     Layout.rightMargin: icon.width

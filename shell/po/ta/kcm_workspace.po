@@ -34,13 +34,13 @@ msgstr "மீள்துவக்கு"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
+msgid "ChoutesOS"
 msgstr "பிளாஸ்மா"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr "இவற்றை பிளாஸ்மா காட்டலாம்:"
 
 #: ui/main.qml:52
@@ -53,7 +53,7 @@ msgstr "பலகைகளிலும் பிளாஸ்மாய்டு�
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -72,7 +72,7 @@ msgstr "நிலைமாறும்போது திரையின் ந�
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "ஒலியளவு, திரையின் பிரகாசம், ஒலிச்சாதன நிலை போன்றவை மாறும்போது திரையின் நடுவில் ஓர் "
@@ -377,7 +377,7 @@ msgstr "பலகைகளிலும் பிளாஸ்மாய்டு�
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
 "சுட்டியை மேல்வைக்கும்போது பலகைகளிலும் பிளாஸ்மாய்டுகளிலும் பெரிய கருவித்துப்புகளைக் காட்டு"
 
@@ -391,7 +391,7 @@ msgstr "நிலைமாரும்போது அறிவிப்பு�
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "பிரகாசம் மற்றும் ஒலி அளவு போன்றவற்றின் நிலை மாறும்போது திரையில் அறிவிப்பைக் காட்டு"

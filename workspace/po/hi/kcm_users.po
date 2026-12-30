@@ -479,7 +479,7 @@ msgstr "टीपिड टील"
 #, fuzzy, kde-format
 #| msgid "Plasma Blue"
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "प्लाज़्मा नीला"
 
 #: src/ui/PicturesSheet.qml:39

@@ -42,8 +42,8 @@ msgstr "Správa oken"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Pracovní plocha Plasma"
+msgid "ChoutesOS Workspace"
+msgstr "Pracovní plocha ChoutesOS"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

@@ -33,7 +33,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "צוות התרגום של KDE ישראל"
+msgstr "צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -54,8 +54,8 @@ msgstr "לחיצה על ה־Ctrl הימני תאחוז את הסמן"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "מנהל חלונאי KDE Wayland %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "מנהל חלונאי ChoutesOS Wayland %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -79,8 +79,8 @@ msgstr "לחיצה על ה־Ctrl הימני לאחיזת קלט"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "מנהל חלונאי KDE Wayland"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "מנהל חלונאי ChoutesOS Wayland"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1289,8 +1289,8 @@ msgstr "ההודעה להצגה (מסך מלא, בלי מסגרת)"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "כלי עזר של KWin"
+msgid "ChoutesOS helper utility"
+msgstr "כלי עזר של ChoutesOS"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1514,13 +1514,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "מנהל החלונות של KDE"
+msgid "ChoutesOS window manager"
+msgstr "מנהל החלונות של ChoutesOS"
 
 #: main.cpp:182
 #, kde-format
@@ -1682,8 +1682,8 @@ msgstr "חילוץ פרטי הגדרות אזוריות מ־locale1 במקום �
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "שיטת הקלט בה KWin יתחיל."
+msgid "Input method that ChoutesOS starts."
+msgstr "שיטת הקלט בה ChoutesOS יתחיל."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1707,8 +1707,8 @@ msgstr "השבתת שילוב מול KActivities."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
-msgstr "לצאת לאחר יציאת יישום ההפעלה, שהופעל על ידי KWin."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
+msgstr "לצאת לאחר יציאת יישום ההפעלה, שהופעל על ידי ChoutesOS."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4393,7 +4393,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4403,7 +4403,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"מפרט התמיכה ב־KWin:\n"
+"מפרט התמיכה ב־ChoutesOS:\n"
 "יש להשתמש במידע הבא בעת בקשת תמיכה, למשל דרך: https://discuss.kde.org.\n"
 "מספק מידע על העותק הפעיל הנוכחי, אילו אפשרויות בשימוש,\n"
 "מה מנהל ההתקן של OpenGL ואילו אפקטים פעילים.\n"

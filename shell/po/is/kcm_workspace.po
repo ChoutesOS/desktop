@@ -37,14 +37,14 @@ msgstr "Endurræsa"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Leyfa Plasma að sýna:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Leyfa ChoutesOS að sýna:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -56,7 +56,7 @@ msgstr "Vísbendingar fyrir skjáborðsstiku og græjur"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -77,7 +77,7 @@ msgstr "Skjátilkynning við stöðubreytingu"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "Leyfir öllum Plasma-græjum að birta stjórntexta á skjá (OSD) við breytingar "
@@ -384,7 +384,7 @@ msgstr "Birta stórar vísbendingar fyrir skjáborðsstiku og græjur"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
 "Leyfa Plasma-græjum að birta stórar vísbendingar fyrir skjáborðsstiku og "
 "græjur undir bendli"
@@ -399,7 +399,7 @@ msgstr "Birta litla sprettiglugga við stöðubreytingar"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "Leyfa Plasma-græjum að birta litla sprettiglugga við stöðubreytingar eins og "

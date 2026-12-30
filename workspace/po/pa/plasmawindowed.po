@@ -19,7 +19,7 @@ msgstr ""
 
 #: main.cpp:60 plasmawindowedcorona.cpp:106
 #, kde-format
-msgid "Plasma Windowed"
+msgid "ChoutesOS Windowed"
 msgstr "ਪਲਾਜ਼ਮਾ ਵਿੰਡੋ ਦੇ ਰੂਪ ਵਿੱਚ"
 
 #: main.cpp:62

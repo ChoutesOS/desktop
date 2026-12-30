@@ -35,9 +35,9 @@ msgstr "색인 도구 다시 시작"
 msgctxt "@info inlinemessage"
 msgid ""
 "This will disable file searching in KRunner and launcher menus, and remove "
-"extended metadata display from all KDE applications."
+"extended metadata display from all ChoutesOS applications."
 msgstr ""
-"KRunner와 실행기 메뉴에서 파일 검색을 비활성화하고, 모든 KDE 앱에서 확장된 메"
+"KRunner와 실행기 메뉴에서 파일 검색을 비활성화하고, 모든 ChoutesOS 앱에서 확장된 메"
 "타데이터를 표시하지 않습니다."
 
 #: ui/main.qml:71

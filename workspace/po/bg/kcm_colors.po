@@ -1153,22 +1153,22 @@ msgstr "фокус"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
 "Този инструмент ви позволява да зададете цветовата схема за текущата сесия "
-"на Plasma, без случайно да го зададете на този, който или не е на "
+"на ChoutesOS, без случайно да го зададете на този, който или не е на "
 "разположение, или който вече е зададен."
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
 "Името на цветовата схема, която искате да зададете за текущата си сесия на "
-"Plasma (посочването на пълен път, ще използва само последната част на пътя)"
+"ChoutesOS (посочването на пълен път, ще използва само последната част на пътя)"
 
 #: plasma-apply-colorscheme.cpp:47
 #, kde-format
@@ -1193,14 +1193,14 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"Заявената тема „%1“ вече е зададена като тема за текущата сесия на Plasma."
+"Заявената тема „%1“ вече е зададена като тема за текущата сесия на ChoutesOS."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
-msgstr "Успешно прилагане на цветна схема %1 към текущата сесия на Plasma"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
+msgstr "Успешно прилагане на цветна схема %1 към текущата сесия на ChoutesOS"
 
 #: plasma-apply-colorscheme.cpp:114
 #, kde-format

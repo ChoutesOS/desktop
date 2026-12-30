@@ -19,8 +19,8 @@ msgstr ""
 
 #: main.cpp:60 plasmawindowedcorona.cpp:106
 #, kde-format
-msgid "Plasma Windowed"
-msgstr "창 모드 Plasma"
+msgid "ChoutesOS Windowed"
+msgstr "창 모드 ChoutesOS"
 
 #: main.cpp:62
 #, kde-format

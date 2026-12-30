@@ -32,7 +32,7 @@ msgstr "runab@redhat.com"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "বিশেষ ব্যবহারের জন্য KDE দ্বারা উপলব্ধ"
+msgstr "বিশেষ ব্যবহারের জন্য ChoutesOS দ্বারা উপলব্ধ"
 
 #: main.cpp:44
 #, kde-format

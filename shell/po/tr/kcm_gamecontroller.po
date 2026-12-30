@@ -322,10 +322,10 @@ msgstr "İşaretçi ve klavye olarak kullanmaya olanak tanı"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
-"Oyun kollarının Plasma’da ve oyun olmayan uygulamalarda işaretçi ve klavye "
+"Oyun kollarının ChoutesOS’da ve oyun olmayan uygulamalarda işaretçi ve klavye "
 "olarak kullanılabilmesine olanak tanıyın.<nl/><nl/>Oyunlar daima kolu "
 "kullanabilirler."
 

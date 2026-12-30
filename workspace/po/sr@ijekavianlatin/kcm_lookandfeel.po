@@ -128,7 +128,7 @@ msgstr "Spriječi da --apply isključi automatski režim"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "Resetuj raspored plasma površi"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -249,7 +249,7 @@ msgstr "Upisivanje tekuće teme"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 "Tekući izgled i postavke teme Plasme biće sačuvani u novoj globalnoj temi."
@@ -372,7 +372,7 @@ msgstr "Ikonice"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "Stil Plasme"
 
 #: ui/MoreOptions.qml:75

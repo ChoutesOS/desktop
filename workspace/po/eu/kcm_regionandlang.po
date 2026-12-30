@@ -547,10 +547,10 @@ msgstr "Sistema honek ez du «%1» barne hartzen"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
-"<link url='%1'>KDE softwarea zure hizkuntzara itzultzen nola</link> lagundu "
+"<link url='%1'>ChoutesOS softwarea zure hizkuntzara itzultzen nola</link> lagundu "
 "ikasi."
 
 #: ui/AdvancedLanguageSelectPage.qml:246

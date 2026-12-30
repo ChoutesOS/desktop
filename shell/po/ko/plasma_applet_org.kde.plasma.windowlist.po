@@ -176,8 +176,8 @@ msgstr "열린 창 없음"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma 데스크톱"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS 데스크톱"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "패널 단추에 활성 앱 이름 표시"

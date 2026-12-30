@@ -219,19 +219,19 @@ msgstr "Trebello descoñecido"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"O trebello escribiuse para unha versión anterior e descoñecida de Plasma e "
-"non é compatíbel con Plasma %1. Solicite a quen fixo o trebello unha versión "
+"O trebello escribiuse para unha versión anterior e descoñecida de ChoutesOS e "
+"non é compatíbel con ChoutesOS %1. Solicite a quen fixo o trebello unha versión "
 "actualizada."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 non é compatíbel con Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 non é compatíbel con ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, fuzzy, kde-format
@@ -239,10 +239,10 @@ msgstr "%1 non é compatíbel con Plasma %2"
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"O trebello escribiuse para Plasma %1 e non é compatíbel con Plasma %2. "
+"O trebello escribiuse para ChoutesOS %1 e non é compatíbel con ChoutesOS %2. "
 "Solicite a quen fixo o trebello unha versión actualizada."
 
 #: plasmaquick/appletquickitem.cpp:588
@@ -251,11 +251,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"O trebello escribiuse para Plasma %1 e non é compatíbel con Plasma %2. "
-"Actualice Plasma para usar o trebello."
+"O trebello escribiuse para ChoutesOS %1 e non é compatíbel con ChoutesOS %2. "
+"Actualice ChoutesOS para usar o trebello."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -301,13 +301,13 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr ""
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Paquete de Plasma"
+msgid "ChoutesOS Package"
+msgstr "Paquete de ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

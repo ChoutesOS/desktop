@@ -195,8 +195,8 @@ msgstr "Шифрлашдан &фойдаланиш"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE тармоқ ёрдамчиси"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS тармоқ ёрдамчиси"
 
 #: main.cpp:25
 #, kde-format

@@ -82,7 +82,7 @@ msgstr "காலாவதியாகும் நேரம், நொடிக
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
@@ -92,7 +92,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
 "தற்போதைய பிளாஸ்மா அமர்வில் நீங்கள் பயன்படுத்த விரும்பும் தோற்றத்திட்டத்தின் பெயர் (ஒரு பாதையை "
@@ -114,7 +114,7 @@ msgstr "தோற்றத்திட்டத்தின் இயல்ப�
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
 "கோரப்பட்ட '%1' என்ற தோற்றத்திட்டம், தற்போதைய பிளாஸ்மா அமர்வில் ஏற்கனவே செயலில் உள்ளது."
@@ -122,7 +122,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
 "%1 எனும் தோற்றத்திட்டம் வெற்றிகரமாக தற்போதைய பிளாஸ்மா அமர்வுக்கானதாக அமைக்கப்பட்டுள்ளது"
@@ -130,7 +130,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
 "சுட்டிக்குறி திட்டத்தை நீங்கள் மாற்றியது சரியாக செயல்பட, நீங்கள் பிளாஸ்மாவை மீள்துவக்க "
@@ -152,7 +152,7 @@ msgstr "உங்கள் கணினியில் கீழ்காணு�
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
+msgid "(Current theme for this ChoutesOS session)"
 msgstr "(தற்போதைய அமர்வுக்கான தோற்றத்திட்டம்)"
 
 #: ui/Delegate.qml:48

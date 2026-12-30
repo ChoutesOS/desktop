@@ -19,18 +19,18 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
-msgstr "Ново изключение - настройки за Breeze"
+msgid "New Exception - ChoutesOS Classic Settings"
+msgstr "Ново изключение - настройки за ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
-msgstr "Редактиране на изключение - настройки за Breeze"
+msgid "Edit Exception - ChoutesOS Classic Settings"
+msgstr "Редактиране на изключение - настройки за ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
-msgstr "Въпрос - Настройки за Breeze"
+msgid "Question - ChoutesOS Classic Settings"
+msgstr "Въпрос - Настройки за ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:168
 #, kde-format
@@ -46,8 +46,8 @@ msgstr "Премахване"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
-msgstr "Предупреждение - Настройки за Breeze"
+msgid "Warning - ChoutesOS Classic Settings"
+msgstr "Предупреждение - Настройки за ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format

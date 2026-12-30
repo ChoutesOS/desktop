@@ -55,7 +55,7 @@ msgstr "திறப்பது தோல்வியடைந்தது"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
 msgstr "கே.டீ.யீ. பிளாஸ்மா பணிமேடையின் திரைப்பூட்டிக்கான வரவேற்பு திரை"
 
 #: main.cpp:106

@@ -214,8 +214,8 @@ msgstr "Непознат аплет"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
 "Овај виџет је написан за непознато старије издање Плазме и није сагласан са "
@@ -224,13 +224,13 @@ msgstr ""
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
 msgstr "Виџет %1 није сагласан са Плазмом %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
 "Овај виџет је написан за Плазму %1 и није сагласан са Плазмом %2. Затражите "
@@ -239,8 +239,8 @@ msgstr ""
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
 "Овај виџет је написан за Плазму %1 и није сагласан са Плазмом %2. Ажурирајте "
 "Плазму да бисте користили виџет."
@@ -290,13 +290,13 @@ msgstr "Дошло је до проблема при учитавању %1. Пр
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr "Грешка при покретању Плазме"
 
 # >> @title
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
+msgid "ChoutesOS Package"
 msgstr "Плазма пакет"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578

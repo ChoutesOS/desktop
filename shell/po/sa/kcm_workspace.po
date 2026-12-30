@@ -42,13 +42,13 @@ msgstr "पुनः आरभत"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
+msgid "ChoutesOS"
 msgstr ""
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr ""
 
 #: ui/main.qml:52
@@ -61,7 +61,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -82,7 +82,7 @@ msgstr "विन्यासपरिवर्तनेषु एकं पॉ�
 #| "or volume"
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr "कान्तिः अथवा मात्रा इत्यादीनां स्थितिपरिवर्तनानि सूचयितुं पर्दायां प्रदर्शनं दर्शयतु"
 
@@ -410,7 +410,7 @@ msgstr ""
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -427,7 +427,7 @@ msgstr "स्थितिपरिवर्तनार्थं दृश्�
 #| "Show an on-screen display to indicate status changes such as brightness "
 #| "or volume"
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr "कान्तिः अथवा मात्रा इत्यादीनां स्थितिपरिवर्तनानि सूचयितुं पर्दायां प्रदर्शनं दर्शयतु"
 

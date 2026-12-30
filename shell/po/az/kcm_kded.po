@@ -40,9 +40,9 @@ msgstr "Xidməti başlatmaq mümkün olmadı."
 #: kcmkded.cpp:226
 #, fuzzy, kde-format
 #| msgid "Failed to notify KDE Service Manager (kded5) of saved changed: %1"
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"KDE Xidmət Menecerinə (kded5) saxlanılan dəyişikliyə dair məlumat verilmədi:"
+"ChoutesOS Xidmət Menecerinə (kded5) saxlanılan dəyişikliyə dair məlumat verilmədi:"
 "%1"
 
 #: ui/main.qml:48

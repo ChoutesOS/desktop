@@ -37,11 +37,11 @@ int main(int argc, char **argv)
     auto *parser = new QCommandLineParser;
     parser->addHelpOption();
     parser->setApplicationDescription(
-        i18n("This tool allows you to set the color scheme for the current Plasma session, without accidentally setting it to one that is either not "
+        i18n("This tool allows you to set the color scheme for the current ChoutesOS session, without accidentally setting it to one that is either not "
              "available, or which is already set."));
     parser->addPositionalArgument(
         QStringLiteral("colorscheme"),
-        i18n("The name of the color scheme you wish to set for your current Plasma session (passing a full path will only use the last part of the path)"));
+        i18n("The name of the color scheme you wish to set for your current ChoutesOS session (passing a full path will only use the last part of the path)"));
 
     const auto listSchemes = QStringList({QStringLiteral("list-schemes"), QStringLiteral("l")});
     parser->addOption(QCommandLineOption(listSchemes, i18n("Show all the color schemes available on the system (and which is the current theme)")));
@@ -76,7 +76,7 @@ int main(int argc, char **argv)
 
         if (exitCode == 0) {
             if (settings->colorScheme() == requestedScheme) {
-                ts << i18n("The requested theme \"%1\" is already set as the theme for the current Plasma session.", requestedScheme) << Qt::endl;
+                ts << i18n("The requested theme \"%1\" is already set as the theme for the current ChoutesOS session.", requestedScheme) << Qt::endl;
                 // Not an error condition, no reason to set the theme, but basically this is fine
             } else if (!requestedScheme.isEmpty()) {
                 int newSchemeIndex{-1};
@@ -109,7 +109,7 @@ int main(int argc, char **argv)
                     applyScheme(path, settings->config());
                     settings->save();
                     notifyKcmChange(GlobalChangeType::PaletteChanged);
-                    ts << i18n("Successfully applied the color scheme %1 to your current Plasma session", requestedScheme) << Qt::endl;
+                    ts << i18n("Successfully applied the color scheme %1 to your current ChoutesOS session", requestedScheme) << Qt::endl;
                 } else {
                     ts << i18n("Could not find theme \"%1\". The theme should be one of the following options: %2",
                                requestedScheme,

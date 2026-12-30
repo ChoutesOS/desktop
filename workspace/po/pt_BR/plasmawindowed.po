@@ -20,7 +20,7 @@ msgstr ""
 
 #: main.cpp:60 plasmawindowedcorona.cpp:106
 #, kde-format
-msgid "Plasma Windowed"
+msgid "ChoutesOS Windowed"
 msgstr "Janela do plasma"
 
 #: main.cpp:62

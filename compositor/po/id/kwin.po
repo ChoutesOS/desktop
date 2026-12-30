@@ -45,7 +45,7 @@ msgstr "Tekan tombol Ctrl kanan untuk melepaskan penunjuk"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
+msgid "ChoutesOS Wayland Compositor %1"
 msgstr ""
 
 #: backends/wayland/wayland_output.cpp:495
@@ -70,8 +70,8 @@ msgstr "Tekan tombol Ctrl kanan untuk melepaskan masukan"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "Kompositor Wayland KDE"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "Kompositor Wayland ChoutesOS"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1302,8 +1302,8 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "Utilitas penunjang KWin"
+msgid "ChoutesOS helper utility"
+msgstr "Utilitas penunjang ChoutesOS"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1587,13 +1587,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "Pengelola jendela KDE"
+msgid "ChoutesOS window manager"
+msgstr "Pengelola jendela ChoutesOS"
 
 #: main.cpp:182
 #, kde-format
@@ -1769,8 +1769,8 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Metode input yang menjalankan KWin."
+msgid "Input method that ChoutesOS starts."
+msgstr "Metode input yang menjalankan ChoutesOS."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1794,9 +1794,9 @@ msgstr "Nonfungsikan integrasi KActivities."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr ""
-"Keluarkan sesudah aplikasi sesi, yang dijalankan oleh KWin, yang ditutup."
+"Keluarkan sesudah aplikasi sesi, yang dijalankan oleh ChoutesOS, yang ditutup."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4694,7 +4694,7 @@ msgstr ""
 #| "like https://paste.kde.org instead of pasting into support threads.\n"
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4704,7 +4704,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"Informasi Dukungan KWin:\n"
+"Informasi Dukungan ChoutesOS:\n"
 "Informasi berikut harus digunakan ketika meminta dukungan misalnya di "
 "https://forum.kde.org.\n"
 "Hal itu memberikan informasi tentang instansi yang saat ini berjalan, opsi "

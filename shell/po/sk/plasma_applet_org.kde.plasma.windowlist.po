@@ -180,8 +180,8 @@ msgstr "Žiadne otvorené okná"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Pracovná plocha Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Pracovná plocha ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Zobrazenie názvu aktívnej aplikácie na tlačidle panelu"

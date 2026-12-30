@@ -212,8 +212,8 @@ msgstr "Nieznany aplet"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
 "Ten element interfejsu został napisany dla nieznanej, starszej wersji Plazmy "
@@ -223,13 +223,13 @@ msgstr ""
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
 msgstr "%1 jest niezgodny z Plazmą %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
 "Ten element interfejsu został napisany dla Plazmy %1 i nie jest on zgodny z "
@@ -239,8 +239,8 @@ msgstr ""
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
 "Ten element interfejsu został napisany dla Plazmy %1 i nie jest on zgodny z "
 "Plazmą %2. Uaktualnij swoją Plazmę, aby móc go używać."
@@ -288,12 +288,12 @@ msgstr "Napotkano kłopot z wczytaniem %1. Sprawdź swoją instalację."
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr "Nie udało się uruchomić Plazmy"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
+msgid "ChoutesOS Package"
 msgstr "Pakiet Plazmy"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578

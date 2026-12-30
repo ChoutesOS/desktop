@@ -40,7 +40,7 @@ KCM.SimpleKCM {
                 }
 
                 Kirigami.ContextualHelpButton {
-                    toolTipText: xi18nc("@info:tooltip", "Allow game controllers to act like pointer and keyboard devices in Plasma and non-game applications.<nl/><nl/>Games can always use the controller.")
+                    toolTipText: xi18nc("@info:tooltip", "Allow game controllers to act like pointer and keyboard devices in ChoutesOS and non-game applications.<nl/><nl/>Games can always use the controller.")
                 }
             }
         }

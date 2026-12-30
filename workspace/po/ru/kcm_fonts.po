@@ -172,10 +172,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
-"Plasma is not designed to be usable with fonts smaller than 4pt. Size has "
+"ChoutesOS is not designed to be usable with fonts smaller than 4pt. Size has "
 "been reset to 4pt."
 msgstr ""
-"Plasma не рассчитана на использование шрифтов размером меньше 4 пт. Размер "
+"ChoutesOS не рассчитана на использование шрифтов размером меньше 4 пт. Размер "
 "шрифта был сброшен до 4 пт."
 
 #: ui/main.qml:111

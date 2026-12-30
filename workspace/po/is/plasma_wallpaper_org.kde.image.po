@@ -84,8 +84,8 @@ msgstr "Skipta um breytilegar bakgrunnsmyndir:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "Byggt á hvort stíll Plasma sé ljós eða dökkur "
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "Byggt á hvort stíll ChoutesOS sé ljós eða dökkur "
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -207,7 +207,7 @@ msgstr "Fjarlægja bakgrunnsmynd"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Með þessu verkfæri getur þú valið mynd sem bakgrunn fyrir Plasma-setuna."
 
@@ -215,7 +215,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Myndskrá eða uppsettur kpackage-bakgrunnsmyndapakki sem þú vilt velja sem "
 "bakgrunn fyrir Plasma-setuna"
@@ -243,7 +243,7 @@ msgstr "Ógilt fyllisnið tilgreint: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr "Villa kom upp þegar reynt var að velja Plasma-bakgrunn:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
@@ -406,7 +406,7 @@ msgstr "Bæði"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr "Villa kom upp þegar reynt var að velja Plasma-bakgrunn:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108

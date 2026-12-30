@@ -19,7 +19,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr ""
 
 #: kcmaccess.cpp:126
@@ -860,7 +860,7 @@ msgstr ""
 msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
-"KDE ৰ ব্যৱস্থাপ্ৰণালীৰ সূচনাৰ ব্যৱস্থা ব্যৱহাৰ কৰক যেতিয়াই এটা modifier বা locking "
+"ChoutesOS ৰ ব্যৱস্থাপ্ৰণালীৰ সূচনাৰ ব্যৱস্থা ব্যৱহাৰ কৰক যেতিয়াই এটা modifier বা locking "
 "key য়ে নিজৰ অৱস্থা সলনি কৰে"
 
 #: ui/ModifierKeys.qml:126

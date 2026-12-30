@@ -183,8 +183,8 @@ msgstr "Ez dago irekitako leihorik"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma Mahaigaina"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS Mahaigaina"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Erakutsi aplikazioaren izena paneleko botoian"

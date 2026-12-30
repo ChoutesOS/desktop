@@ -559,8 +559,8 @@ msgstr "Opacidade"
 #: contents/configuration/PanelConfiguration.qml:465
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "The current Plasma style does not support opacity options."
-msgstr "O estilo Plasma atual não suporta opções de opacidade."
+msgid "The current ChoutesOS style does not support opacity options."
+msgstr "O estilo ChoutesOS atual não suporta opções de opacidade."
 
 #: contents/configuration/PanelConfiguration.qml:487
 #, kde-format

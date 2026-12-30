@@ -108,11 +108,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"Название оформления для использования в KWin. При передаче полного пути в "
+"Название оформления для использования в ChoutesOS. При передаче полного пути в "
 "указанном каталоге будет выполнена попытка поиска оформления, его проверка и "
 "активация."
 
@@ -125,10 +125,10 @@ msgstr "Просмотр используемого оформления и сп
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Файл «%1» определён как оформление KWin Aurorae «%2», будет выполнена "
+"Файл «%1» определён как оформление ChoutesOS Aurorae «%2», будет выполнена "
 "попытка установить его в качестве текущего."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -144,13 +144,13 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the window decoration theme."
-msgstr "Оформление окон «%1» уже используется в Plasma."
+msgstr "Оформление окон «%1» уже используется в ChoutesOS."
 
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
-msgstr "Набор курсоров «%1» успешно применён в текущем сеансе Plasma."
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
+msgstr "Набор курсоров «%1» успешно применён в текущем сеансе ChoutesOS."
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -173,7 +173,7 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
 msgstr "В системе установлены следующие оформления окон:"
 
 #: ui/Buttons.qml:85

@@ -36,7 +36,7 @@ msgstr "bobibobi@freemail.com.mk"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "Алатка за пристапливост во KDE "
+msgstr "Алатка за пристапливост во ChoutesOS "
 
 #: main.cpp:44
 #, kde-format

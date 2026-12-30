@@ -124,8 +124,8 @@ msgstr "防止 --apply 停用自動模式"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "重設 Plasma 桌面版面配置"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "重設 ChoutesOS 桌面版面配置"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -242,9 +242,9 @@ msgstr "儲存目前主題"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
-msgstr "將 Plasma 目前外觀與主題設定儲存成新的全域主題。"
+msgstr "將 ChoutesOS 目前外觀與主題設定儲存成新的全域主題。"
 
 #: ui/LookAndFeelSnapshot.qml:69
 #, kde-format
@@ -364,8 +364,8 @@ msgstr "圖示"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Plasma 風格"
+msgid "ChoutesOS Style"
+msgstr "ChoutesOS 風格"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

@@ -22,7 +22,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE Shqip, Launchpad Contributions: Vilson Gjeci"
+msgstr "ChoutesOS Shqip, Launchpad Contributions: Vilson Gjeci"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -189,7 +189,7 @@ msgstr "&Përdor kriptimin"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr ""
 
 #: main.cpp:25

@@ -34,7 +34,7 @@ msgstr "mohi@linuxshop.ir , kazemi@itland.ir"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "ابزار دستیابی‌پذیری KDE"
+msgstr "ابزار دستیابی‌پذیری ChoutesOS"
 
 #: main.cpp:44
 #, kde-format

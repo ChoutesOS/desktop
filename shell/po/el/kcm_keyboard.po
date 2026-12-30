@@ -231,7 +231,7 @@ msgstr "Μοντέλο:"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "NumLock στην εκκίνηση του Plasma"
+msgstr "NumLock στην εκκίνηση του ChoutesOS"
 
 #: ui/main.qml:112
 #, kde-format

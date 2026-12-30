@@ -535,9 +535,9 @@ msgstr "這個系統不包含「%1」語言"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
-msgstr "您可以參閱如何<link url='%1'>將 KDE 軟體翻譯為您的語言</link>。"
+msgstr "您可以參閱如何<link url='%1'>將 ChoutesOS 軟體翻譯為您的語言</link>。"
 
 #: ui/AdvancedLanguageSelectPage.qml:246
 #, kde-format

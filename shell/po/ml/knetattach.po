@@ -201,7 +201,7 @@ msgstr "എന്‍ക്രിപ്ഷന്‍ &ഉപയോഗിക്ക�
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "കെഡിഇ ശൃംഖലാ മാന്ത്രികന്‍"
 
 #: main.cpp:25

@@ -56,9 +56,9 @@ msgstr "Sblocco non riuscito"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
 msgstr ""
-"Schermata di benvenuto per il blocca schermo dello spazio di lavoro di Plasma"
+"Schermata di benvenuto per il blocca schermo dello spazio di lavoro di ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

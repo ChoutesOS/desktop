@@ -1156,21 +1156,21 @@ msgstr "fokus"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
 "Bu alət, mövcud olmayan,və ya artıq quraşdırılmış təsadüfi seçilmiş rəng "
-"sxemini seçmədən cari Plasma sesiyası üçün rəng sxemini quraşdırmağa imkan "
+"sxemini seçmədən cari ChoutesOS sesiyası üçün rəng sxemini quraşdırmağa imkan "
 "verir."
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"Cari Plasma sesiyanız üçün quraşdırmaq istədiyiniz rəng sxeminin adı (tam "
+"Cari ChoutesOS sesiyanız üçün quraşdırmaq istədiyiniz rəng sxeminin adı (tam "
 "yolu keçərkən, yalnız yolun son hissəsini istifadə edəcək)"
 
 #: plasma-apply-colorscheme.cpp:47
@@ -1197,15 +1197,15 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"Tələb olunan \"%1\" mövzusu, artıq cari Plasma sesiyası üçün mövzu kimi "
+"Tələb olunan \"%1\" mövzusu, artıq cari ChoutesOS sesiyası üçün mövzu kimi "
 "quraşdırılıb."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
-msgstr "%1 rəng sxemi cari Plasma sesiyasına uğurla tətbiq edildi"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
+msgstr "%1 rəng sxemi cari ChoutesOS sesiyasına uğurla tətbiq edildi"
 
 #: plasma-apply-colorscheme.cpp:114
 #, kde-format

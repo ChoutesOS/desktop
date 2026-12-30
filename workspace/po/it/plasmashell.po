@@ -35,62 +35,62 @@ msgstr "Configura estensione delle azioni del mouse"
 #: desktopview.cpp:206
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "KDE Plasma 6.0 Dev"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS 6.0 Dev"
 
 #: desktopview.cpp:209
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "KDE Plasma 6.0 Alfa"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS 6.0 Alfa"
 
 #: desktopview.cpp:212
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "KDE Plasma 6.0 Beta 1"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS 6.0 Beta 1"
 
 #: desktopview.cpp:215
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "KDE Plasma 6.0 Beta 2"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS 6.0 Beta 2"
 
 #: desktopview.cpp:218
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "KDE Plasma 6.0 RC1"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS 6.0 RC1"
 
 #: desktopview.cpp:221
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "KDE Plasma 6.0 RC2"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS 6.0 RC2"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "KDE Plasma %1 Dev"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS %1 Dev"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "KDE Plasma %1 Beta"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS %1 Beta"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
-msgstr "KDE Plasma %1 Beta %2"
+msgid "ChoutesOS %1 Beta %2"
+msgstr "ChoutesOS %1 Beta %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "KDE Plasma %1"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS %1"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -101,8 +101,8 @@ msgstr "Visita https://bugs.kde.org per segnalare errori"
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
-msgstr "Copia la versione di Plasma"
+msgid "Copy ChoutesOS Version"
+msgstr "Copia la versione di ChoutesOS"
 
 #: desktopview.cpp:278
 #, kde-format
@@ -160,8 +160,8 @@ msgstr "Esci dalla modalità di modifica"
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
-msgstr "Plasma Shell"
+msgid "ChoutesOS Shell"
+msgstr "ChoutesOS Shell"
 
 #: main.cpp:139
 #, kde-format
@@ -190,17 +190,17 @@ msgstr "Elenca le opzioni disponibili per le segnalazioni degli utenti"
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
-msgstr "Plasma non può essere avviato"
+msgid "ChoutesOS Failed To Start"
+msgstr "ChoutesOS non può essere avviato"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
-"Plasma non è in grado di avviarsi poiché non può utilizzare correttamente "
+"ChoutesOS non è in grado di avviarsi poiché non può utilizzare correttamente "
 "OpenGL 2 o il ripiego software.\n"
 "Controlla che i driver grafici siano installati correttamente."
 

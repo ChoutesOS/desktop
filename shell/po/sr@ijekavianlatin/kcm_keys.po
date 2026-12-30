@@ -42,7 +42,7 @@ msgstr "Upravljanje prozorima"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "Radni prostor Plasme"
 
 #: globalaccelmodel.cpp:281

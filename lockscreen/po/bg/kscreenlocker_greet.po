@@ -55,8 +55,8 @@ msgstr "Отключването е неуспешно"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Приветствен прозорец при заключване на екрана на KDE Plasma"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Приветствен прозорец при заключване на екрана на ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

@@ -37,14 +37,14 @@ msgstr "Reiniciar"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Permitir que Plasma muestre:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Permitir que ChoutesOS muestre:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -56,12 +56,12 @@ msgstr "Ayudas emergentes del panel y de los elementos gráficos"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Permite que todos los paneles de Plasma y los elementos del escritorio "
+"Permite que todos los paneles de ChoutesOS y los elementos del escritorio "
 "puedan mostrar ayudas emergentes descriptiva cuando se pasa el cursor sobre "
 "ellos. Este ajuste no tiene efecto sobre las ayudas menores que se muestran "
 "al pasar el cursor sobre botones individuales y otros elementos de la "
@@ -78,10 +78,10 @@ msgstr "Ventanas emergentes de cambios de estado"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Permite que todos los elementos de Plasma puedan mostrar mensajes sobre la "
+"Permite que todos los elementos de ChoutesOS puedan mostrar mensajes sobre la "
 "pantalla (OSD) para los cambios, como los de volumen y los de brillo, o del "
 "cambio del dispositivo de sonido."
 
@@ -387,9 +387,9 @@ msgstr "Mostrar ayudas emergentes largas del panel y de elementos gráficos"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Permitir que los elementos de Plasma muestren ayudas emergentes grandes al "
+"Permitir que los elementos de ChoutesOS muestren ayudas emergentes grandes al "
 "pasar el cursor sobre el panel o sobre ellos"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -402,10 +402,10 @@ msgstr "Mostrar ayudas emergentes pequeñas de cambios de estado"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Permitir que los elementos de Plasma muestren ayudas menores para los "
+"Permitir que los elementos de ChoutesOS muestren ayudas menores para los "
 "cambios de estado, como los de brillo o los de volumen"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

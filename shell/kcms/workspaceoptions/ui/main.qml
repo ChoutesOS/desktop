@@ -43,10 +43,10 @@ KCM.SimpleKCM {
     Kirigami.Form {
         Layout.fillWidth: true
         Kirigami.FormGroup {
-            title: i18nc("@title:group", "Plasma")
+            title: i18nc("@title:group", "ChoutesOS")
             // Visual behavior settings
             Kirigami.FormEntry {
-                title: i18nc("Part of the sentence 'Allow Plasma to show panel and widget tooltips'", "Allow Plasma to show:")
+                title: i18nc("Part of the sentence 'Allow Plasma to show panel and widget tooltips'", "Allow ChoutesOS to show:")
                 contentItem: QQC2.CheckBox {
                     id: tooltipDisablerCheckbox
                     text: i18nc("Part of the sentence 'Allow Plasma to show panel and widget tooltips'", "Panel and widget tooltips")
@@ -60,7 +60,7 @@ KCM.SimpleKCM {
                 }
 
                 trailingItems: Kirigami.ContextualHelpButton {
-                    toolTipText: i18nc("@info:whatsthis contextualhelpbutton tooltip", "Allows all Plasma panel and desktop widgets to show descriptive tooltips when hovered with the pointer. This setting has no effect on the small tooltips displayed when hovering over individual buttons and other user interface elements.")
+                    toolTipText: i18nc("@info:whatsthis contextualhelpbutton tooltip", "Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips when hovered with the pointer. This setting has no effect on the small tooltips displayed when hovering over individual buttons and other user interface elements.")
                 }
             }
 
@@ -78,7 +78,7 @@ KCM.SimpleKCM {
                 }
                 trailingItems: Kirigami.ContextualHelpButton {
                     Layout.alignment: Qt.AlignRight
-                    toolTipText: i18nc("@info:whatsthis contextualhelpbutton tooltip", "Allows all Plasma widgets to show on-screen display (OSD) popups for changes like volume and brightness level, or audio device switching.")
+                    toolTipText: i18nc("@info:whatsthis contextualhelpbutton tooltip", "Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes like volume and brightness level, or audio device switching.")
                 }
             }
         }

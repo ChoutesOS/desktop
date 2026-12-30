@@ -22,19 +22,19 @@ msgstr ""
 #: config/breezeexceptionlistwidget.cpp:88
 #, fuzzy, kde-format
 #| msgid "New Exception - Oxygen Settings"
-msgid "New Exception - Breeze Settings"
+msgid "New Exception - ChoutesOS Classic Settings"
 msgstr "Novi izuzetak - Oxigen postavke"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, fuzzy, kde-format
 #| msgid "Edit Exception - Oxygen Settings"
-msgid "Edit Exception - Breeze Settings"
+msgid "Edit Exception - ChoutesOS Classic Settings"
 msgstr "Uredi izuzetak - Oxigen postavke"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, fuzzy, kde-format
 #| msgid "Question - Oxygen Settings"
-msgid "Question - Breeze Settings"
+msgid "Question - ChoutesOS Classic Settings"
 msgstr "Pitanje - Oxygen postavke"
 
 #: config/breezeexceptionlistwidget.cpp:168
@@ -52,7 +52,7 @@ msgstr "Ukloni"
 #: config/breezeexceptionlistwidget.cpp:300
 #, fuzzy, kde-format
 #| msgid "Warning - Oxygen Settings"
-msgid "Warning - Breeze Settings"
+msgid "Warning - ChoutesOS Classic Settings"
 msgstr "Upozorenje - Oxygen postavke"
 
 #: config/breezeexceptionlistwidget.cpp:300

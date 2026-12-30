@@ -184,8 +184,8 @@ msgstr "Καθόλου παράθυρα"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Επιφάνεια εργασίας Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Επιφάνεια εργασίας ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Εμφάνιση του ονόματος της ενεργής εφαρμογής στο κουμπί πίνακας"

@@ -25,14 +25,14 @@ msgstr ""
 #: interactiveconsole.cpp:66
 #, kde-format
 msgctxt "Toolbar Button to switch to Plasma Scripting Mode"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: interactiveconsole.cpp:67
 #, kde-format
 msgctxt "Toolbar Button to switch to KWin Scripting Mode"
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: interactiveconsole.cpp:68
 #, kde-format

@@ -217,35 +217,35 @@ msgstr "不明小程式"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"這個元件是供某個未知的舊版 Plasma 用的，與 Plasma %1 不相容。請與元件作者聯"
+"這個元件是供某個未知的舊版 ChoutesOS 用的，與 ChoutesOS %1 不相容。請與元件作者聯"
 "絡，待其發佈更新版本。"
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 與 Plasma %2 不相容"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 與 ChoutesOS %2 不相容"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"這個元件是供 Plasma %1 用的，與 Plasma %2 不相容。請與元件作者聯絡，待其發佈"
+"這個元件是供 ChoutesOS %1 用的，與 ChoutesOS %2 不相容。請與元件作者聯絡，待其發佈"
 "更新版本。"
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"這個元件是供 Plasma %1 用的，與 Plasma %2 不相容。請更新 Plasma 來使用它。"
+"這個元件是供 ChoutesOS %1 用的，與 ChoutesOS %2 不相容。請更新 ChoutesOS 來使用它。"
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -288,13 +288,13 @@ msgstr "載入 %1 時發生問題。請檢查您的安裝。"
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "啟動 Plasma 時發生錯誤"
+msgid "Error Starting ChoutesOS"
+msgstr "啟動 ChoutesOS 時發生錯誤"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Plasma 套件包"
+msgid "ChoutesOS Package"
+msgstr "ChoutesOS 套件包"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

@@ -211,37 +211,37 @@ msgstr "Okänt miniprogram"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Den här grafiska komponenten är skriven för en okänd äldre version av Plasma "
-"och är inte kompatibel med Plasma %1. Kontakta komponentens upphovsman för "
+"Den här grafiska komponenten är skriven för en okänd äldre version av ChoutesOS "
+"och är inte kompatibel med ChoutesOS %1. Kontakta komponentens upphovsman för "
 "en uppdaterad version."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 är  inte kompatibel med Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 är  inte kompatibel med ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Den här grafiska komponenten är skriven för Plasma %1 och är inte kompatibel "
-"med Plasma %2. Kontakta komponentens upphovsman för en uppdaterad version."
+"Den här grafiska komponenten är skriven för ChoutesOS %1 och är inte kompatibel "
+"med ChoutesOS %2. Kontakta komponentens upphovsman för en uppdaterad version."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Den här grafiska komponenten är skriven för Plasma %1 och är inte kompatibel "
-"med Plasma %2. Uppdatera Plasma för att kunna använda komponenten."
+"Den här grafiska komponenten är skriven för ChoutesOS %1 och är inte kompatibel "
+"med ChoutesOS %2. Uppdatera ChoutesOS för att kunna använda komponenten."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -286,12 +286,12 @@ msgstr "Ett problem uppstod vid inläsning av %1. Kontrollera installationen."
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "Fel vid start av Plasma"
+msgid "Error Starting ChoutesOS"
+msgstr "Fel vid start av ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
+msgid "ChoutesOS Package"
 msgstr "Plasma-paket"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578

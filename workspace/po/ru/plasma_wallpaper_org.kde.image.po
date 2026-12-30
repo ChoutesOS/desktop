@@ -90,7 +90,7 @@ msgstr "Смена динамических обоев:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
+msgid "Based on whether the ChoutesOS style is light or dark "
 msgstr "В зависимости от использования светлого или тёмного оформления "
 
 #: imagepackage/contents/ui/config.qml:209
@@ -213,7 +213,7 @@ msgstr "Удалить обои"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Этот инструмент позволяет использовать изображения в качестве обоев рабочего "
 "стола."
@@ -222,10 +222,10 @@ msgstr ""
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Файл изображения или пакет фона рабочего стола в формате kpackage для "
-"использования в качестве фона рабочего стола Plasma"
+"использования в качестве фона рабочего стола ChoutesOS"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -251,8 +251,8 @@ msgstr "Указан неверный режим заполнения: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "Не удалось задать обои рабочего стола Plasma:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
+msgstr "Не удалось задать обои рабочего стола ChoutesOS:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -426,9 +426,9 @@ msgstr "Рабочего стола и экрана блокировки"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr ""
-"Не удалось использовать изображение в качестве обоев рабочего стола Plasma:"
+"Не удалось использовать изображение в качестве обоев рабочего стола ChoutesOS:"
 "<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108

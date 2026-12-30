@@ -84,22 +84,22 @@ msgstr "Tempore limite in secundas"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
 "Iste instrumento te permitte fixar le thema de punctator de mus per le "
-"session currente de Plasma sin fixar lo accidentalmente a un que o non es "
+"session currente de ChoutesOS sin fixar lo accidentalmente a un que o non es "
 "disponibile, o qual es ja fixate."
 
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
 "Le nomine del thema de punctator que tu vole fixar per tu currente session "
-"de Plasma (passar un percurso plen solmente usara le ultime parte del "
+"de ChoutesOS (passar un percurso plen solmente usara le ultime parte del "
 "percurso)"
 
 #: plasma-apply-cursortheme.cpp:43
@@ -118,28 +118,28 @@ msgstr "Usa un grandor specific,plus tostoque le grandor de thema predefinite"
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
 "Le thema requirite \"%1\"  ja es fixate como le thema per le session "
-"currente de Plasma."
+"currente de ChoutesOS."
 
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
 "Applicate con successo le thema de punctator de mus %1  a tu session de "
-"Plasma currente"
+"ChoutesOS currente"
 
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"Tu debe re-initiar le session de Plasma pro applicar tu nove thema de "
+"Tu debe re-initiar le session de ChoutesOS pro applicar tu nove thema de "
 "punctator de mus pro monstrar correctemente."
 
 #: plasma-apply-cursortheme.cpp:89
@@ -158,8 +158,8 @@ msgstr "Tu ha le sequente themas de punctator de mus sur tu systema:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(Thema currente pro iste session de Plasma)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(Thema currente pro iste session de ChoutesOS)"
 
 #: ui/Delegate.qml:48
 #, kde-format

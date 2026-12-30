@@ -162,10 +162,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
-"Plasma is not designed to be usable with fonts smaller than 4pt. Size has "
+"ChoutesOS is not designed to be usable with fonts smaller than 4pt. Size has "
 "been reset to 4pt."
 msgstr ""
-"Plasma არა შექმნილი კარგად გამოიყურებოდეს, როცა ფონტის ზომა 4წერტილზე "
+"ChoutesOS არა შექმნილი კარგად გამოიყურებოდეს, როცა ფონტის ზომა 4წერტილზე "
 "მცირეა. ზომა 4 წერტილი იქნება."
 
 #: ui/main.qml:111

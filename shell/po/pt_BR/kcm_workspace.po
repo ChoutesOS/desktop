@@ -42,14 +42,14 @@ msgstr "Reiniciar"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Permitir que o Plasma mostre:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Permitir que o ChoutesOS mostre:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -61,7 +61,7 @@ msgstr "Dicas de ferramenta para painéis e widgets"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -82,10 +82,10 @@ msgstr "Indicador na tela para mudanças de status"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Permite que todos os widgets do Plasma exibam um indicador na tela (OSD) "
+"Permite que todos os widgets do ChoutesOS exibam um indicador na tela (OSD) "
 "para alterações como nível de volume e brilho, ou troca de dispositivo de "
 "áudio."
 
@@ -391,9 +391,9 @@ msgstr "Mostrar grandes dicas de ferramenta para painéis e widgets"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Permitir que widgets do Plasma exibam grandes dicas de ferramenta em painéis "
+"Permitir que widgets do ChoutesOS exibam grandes dicas de ferramenta em painéis "
 "e widgets ao passar o mouse"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -406,10 +406,10 @@ msgstr "Exibir pequenos pop-ups para alterações de status"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Permitir que widgets do Plasma exibam pequenos pop-ups para mudanças de "
+"Permitir que widgets do ChoutesOS exibam pequenos pop-ups para mudanças de "
 "status, como para mudanças no brilho ou volume"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

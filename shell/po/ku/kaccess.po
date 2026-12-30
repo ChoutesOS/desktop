@@ -33,7 +33,7 @@ msgstr "amedcj@gmail.com"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "Amûra Gihandinê a KDE'yê"
+msgstr "Amûra Gihandinê a ChoutesOS'yê"
 
 #: main.cpp:44
 #, kde-format

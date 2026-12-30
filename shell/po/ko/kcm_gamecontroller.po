@@ -322,7 +322,7 @@ msgstr "포인터와 키보드로 사용 허용"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "게임 컨트롤러를 Plasma와 비 게임 앱에서 포인터와 키보드 장치로 사용하도록 허"

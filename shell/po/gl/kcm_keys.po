@@ -42,8 +42,8 @@ msgstr "Xestión de xanelas"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Espazo de traballo de Plasma"
+msgid "ChoutesOS Workspace"
+msgstr "Espazo de traballo de ChoutesOS"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

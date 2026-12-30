@@ -191,41 +191,41 @@ msgstr "Filters"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Dit widget is geschreven voor een onbekende oudere versie van Plasma en is "
-"niet compatibel met Plasma %1. Neem contact op met de auteur van het widget "
+"Dit widget is geschreven voor een onbekende oudere versie van ChoutesOS en is "
+"niet compatibel met ChoutesOS %1. Neem contact op met de auteur van het widget "
 "voor een bijgewerkte versie."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Dit widget is geschreven voor Plasma %1 en is niet compatibel met Plasma %2. "
+"Dit widget is geschreven voor ChoutesOS %1 en is niet compatibel met ChoutesOS %2. "
 "Neem contact op met de auteur van het widget voor een bijgewerkte versie."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Dit widget is geschreven voor Plasma %1 en is niet compatibel met Plasma %2. "
-"Werk Plasma bij om het widget te kunnen gebruiken."
+"Dit widget is geschreven voor ChoutesOS %1 en is niet compatibel met ChoutesOS %2. "
+"Werk ChoutesOS bij om het widget te kunnen gebruiken."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Dit widget is geschreven voor Plasma %1 en is niet compatibel met de oudere "
-"versie van Plasma dat is geïnstalleerd op dit systeem. Werk Plasma bij om "
+"Dit widget is geschreven voor ChoutesOS %1 en is niet compatibel met de oudere "
+"versie van ChoutesOS dat is geïnstalleerd op dit systeem. Werk ChoutesOS bij om "
 "het widget te kunnen gebruiken."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -377,7 +377,7 @@ msgstr "Categorieën:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
+msgid "Download New ChoutesOS Widgets"
 msgstr "Nieuwe plasmawidgets downloaden"
 
 #: shellprivate/widgetexplorer.cpp:245

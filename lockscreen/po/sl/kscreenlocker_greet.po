@@ -58,8 +58,8 @@ msgstr "Odklepanje ni uspelo"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Pozdravni zaslon za zaklep zaslona delovnega prostora KDE Plasma"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Pozdravni zaslon za zaklep zaslona delovnega prostora ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

@@ -97,11 +97,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"Názov témy dekorácie okna, ktorú chcete pre KWin nastaviť. Úspešné "
+"Názov témy dekorácie okna, ktorú chcete pre ChoutesOS nastaviť. Úspešné "
 "absolvovanie úplnej cesty sa pokúsi nájsť tému v danom adresári a potom ju "
 "uplatniť, ak je možné ju odvodiť."
 
@@ -114,10 +114,10 @@ msgstr "Zobraziť všetky témy dostupné v systéme (a ktorá je aktuálna tém
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Rozpoznané %1 ako KWin Aurorae téma \"%2\" a pokúsime sa ju nastaviť ako "
+"Rozpoznané %1 ako ChoutesOS Aurorae téma \"%2\" a pokúsime sa ju nastaviť ako "
 "vašu aktuálnu tému."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -139,7 +139,7 @@ msgstr "Požadovaná téma „%1“ je už nastavená ako téma dekorácií okna
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr "Téma kurzora %1 bola úspešne použitá na vaše aktuálne sedenie Plasmy"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -163,8 +163,8 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "Vo vašom systéme máte nasledujúce motívy dekorácie okien KWin:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "Vo vašom systéme máte nasledujúce motívy dekorácie okien ChoutesOS:"
 
 #: ui/Buttons.qml:85
 #, kde-format

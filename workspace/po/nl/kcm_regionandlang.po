@@ -536,10 +536,10 @@ msgstr "Dit systeem omvat geen “%1”"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
-"Leer hoe te helpen met het <link url='%1'>vertalen van KDE software in uw "
+"Leer hoe te helpen met het <link url='%1'>vertalen van ChoutesOS software in uw "
 "taal</link>."
 
 #: ui/AdvancedLanguageSelectPage.qml:246

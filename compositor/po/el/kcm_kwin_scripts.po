@@ -21,14 +21,14 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
-msgstr "Εισαγωγή σεναρίου KWin"
+msgid "Import ChoutesOS Script"
+msgstr "Εισαγωγή σεναρίου ChoutesOS"
 
 #: module.cpp:53
 #, fuzzy, kde-format
 #| msgid "*.kwinscript|KWin scripts (*.kwinscript)"
-msgid "KWin Script (*.kwinscript)"
-msgstr "*.kwinscript|σενάρια KWin (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
+msgstr "*.kwinscript|σενάρια ChoutesOS (*.kwinscript)"
 
 #: module.cpp:65
 #, kde-format
@@ -48,8 +48,8 @@ msgstr "Το σενάριο \"%1\" εγκαταστάθηκε επιτυχώς."
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
-msgstr "Σφάλμα κατά την απεγκατάσταση του σεναρίου KWin: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
+msgstr "Σφάλμα κατά την απεγκατάσταση του σεναρίου ChoutesOS: %1"
 
 #: ui/main.qml:23
 #, kde-format

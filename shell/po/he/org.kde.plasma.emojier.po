@@ -32,7 +32,7 @@ msgstr "(C) 2019 אלש פול י גונזלז"
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "צוות התרגום של KDE ישראל"
+msgstr "צוות התרגום של ChoutesOS ישראל"
 
 #: app/emojier.cpp:49
 #, kde-format

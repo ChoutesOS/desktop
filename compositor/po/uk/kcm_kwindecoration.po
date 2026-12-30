@@ -98,11 +98,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"Назва теми обрамлення вікон, яку ви хочете встановити для KWin. Передавання "
+"Назва теми обрамлення вікон, яку ви хочете встановити для ChoutesOS. Передавання "
 "повного шляху призведе до спроби знайти тему у відповідному каталозі, а "
 "потім застосувати її, якщо вдасться визначити тему."
 
@@ -116,10 +116,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Визначено %1 як тему KWin Aurorae «%2». Спробуємо встановити її як вашу "
+"Визначено %1 як тему ChoutesOS Aurorae «%2». Спробуємо встановити її як вашу "
 "поточну тему."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -140,7 +140,7 @@ msgstr "Бажану тему, «%1», вже встановлено як тем
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr "Тему вказівника %1 вже застосовано до вашого поточного сеансу Плазми"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -162,8 +162,8 @@ msgstr "Не вдалося знайти тему «%1». Тему слід ви
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "У вашій системі виявлено такі теми обрамлення вікон KWin:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "У вашій системі виявлено такі теми обрамлення вікон ChoutesOS:"
 
 #: ui/Buttons.qml:85
 #, kde-format

@@ -22,7 +22,7 @@ msgstr ""
 
 #: main.cpp:25 main.cpp:29
 #, kde-format
-msgid "Breeze Settings"
+msgid "ChoutesOS Classic Settings"
 msgstr "Nastavitve Sapice"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)

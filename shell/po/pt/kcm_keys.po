@@ -40,8 +40,8 @@ msgstr "Gestão de Janelas"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Área de trabalho Plasma"
+msgid "ChoutesOS Workspace"
+msgstr "Área de trabalho ChoutesOS"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

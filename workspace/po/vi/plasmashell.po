@@ -36,70 +36,70 @@ msgstr "Cấu hình phần cài cắm \"Các hành động chuột\""
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:209
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:212
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:215
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:218
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:221
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "Plasma"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:247
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "Plasma"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:251
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "Plasma"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
+msgid "ChoutesOS %1 Beta %2"
 msgstr ""
 
 #: desktopview.cpp:258
 #, fuzzy, kde-format
 #| msgid "Plasma"
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "Plasma"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -110,7 +110,7 @@ msgstr ""
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
+msgid "Copy ChoutesOS Version"
 msgstr ""
 
 #: desktopview.cpp:278
@@ -165,8 +165,8 @@ msgstr ""
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
-msgstr "Hệ vỏ Plasma"
+msgid "ChoutesOS Shell"
+msgstr "Hệ vỏ ChoutesOS"
 
 #: main.cpp:139
 #, kde-format
@@ -195,17 +195,17 @@ msgstr "Liệt kê các lựa chọn khả dụng cho phản hồi của ngườ
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
-msgstr "Plasma khởi động thất bại"
+msgid "ChoutesOS Failed To Start"
+msgstr "ChoutesOS khởi động thất bại"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
-"Plasma không thể khởi động vì nó không dùng được OpenGL 2 hoặc trình thoái "
+"ChoutesOS không thể khởi động vì nó không dùng được OpenGL 2 hoặc trình thoái "
 "lui phần mềm một cách phù hợp\n"
 "Vui lòng kiểm tra xem các trình điều khiển đồ hoạ của bạn đã được cài đặt "
 "đúng chưa."

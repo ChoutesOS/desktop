@@ -55,8 +55,8 @@ msgstr "Upplåsning misslyckades"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Välkomstsida för KDE:s Plasma skärmlåsning av arbetsytor"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Välkomstsida för ChoutesOS:s ChoutesOS skärmlåsning av arbetsytor"
 
 #: main.cpp:106
 #, kde-format

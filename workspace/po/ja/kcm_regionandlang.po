@@ -533,10 +533,10 @@ msgstr "このシステムは \"%1\" に対応していません。"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
-"<link url='%1'>KDE ソフトウェアをお使いの言語に翻訳する</link> をご覧くださ"
+"<link url='%1'>ChoutesOS ソフトウェアをお使いの言語に翻訳する</link> をご覧くださ"
 "い。"
 
 #: ui/AdvancedLanguageSelectPage.qml:246

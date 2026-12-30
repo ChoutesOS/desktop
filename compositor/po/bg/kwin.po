@@ -43,8 +43,8 @@ msgstr "Натиснете десния клавиш за управление, 
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland Compositor %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland Compositor %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -70,8 +70,8 @@ msgstr ""
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland Compositor"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland Compositor"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1286,8 +1286,8 @@ msgstr "Съобщението, което да се покаже (на цял �
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin - помощна програма"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS - помощна програма"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1515,13 +1515,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "Мениджър на прозорци на KDE"
+msgid "ChoutesOS window manager"
+msgstr "Мениджър на прозорци на ChoutesOS"
 
 #: main.cpp:182
 #, kde-format
@@ -1687,8 +1687,8 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Метод на въвеждане, който KWin стартира."
+msgid "Input method that ChoutesOS starts."
+msgstr "Метод на въвеждане, който ChoutesOS стартира."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1712,9 +1712,9 @@ msgstr "Деактивиране на интеграцията на KActivities.
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr ""
-"Излизане след затваряне на приложението за сесия, което се стартира от KWin."
+"Излизане след затваряне на приложението за сесия, което се стартира от ChoutesOS."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4404,7 +4404,7 @@ msgstr "%1 %2```"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4414,7 +4414,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"Информация за поддръжка на KWin:\n"
+"Информация за поддръжка на ChoutesOS:\n"
 "Следващата информация трябва да се използва, когато се иска подкрепа от напр."
 "https://discuss.kde.org.\n"
 "Тя предоставя информация за текущия процес на програмата, кои опции се "

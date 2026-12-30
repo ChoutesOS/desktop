@@ -33,7 +33,7 @@ msgstr "runab@redhat.com"
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Keyboard Layout Switcher"
-msgstr "KDE Keyboard Layout Switcher"
+msgstr "ChoutesOS Keyboard Layout Switcher"
 
 #: bindings.cpp:26
 #, kde-format
@@ -76,7 +76,7 @@ msgstr "কি-বোর্ডের পুনরাবৃত্তি"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "KDE Keyboard Layout Switcher"
+msgstr "ChoutesOS Keyboard Layout Switcher"
 
 #: tastenbrett/main.cpp:139
 #, kde-format
@@ -227,7 +227,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "KDE আরম্ভকালে NumLock"
+msgstr "ChoutesOS আরম্ভকালে NumLock"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

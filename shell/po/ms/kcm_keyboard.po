@@ -33,25 +33,25 @@ msgstr "sharuzzaman@myrealbox.com"
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Keyboard Layout Switcher"
-msgstr "Penukar Susunatur Papan Kekunci KDE"
+msgstr "Penukar Susunatur Papan Kekunci ChoutesOS"
 
 #: bindings.cpp:26
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Switch to Next Keyboard Layout"
-msgstr "Penukar Susunatur Papan Kekunci KDE"
+msgstr "Penukar Susunatur Papan Kekunci ChoutesOS"
 
 #: bindings.cpp:30
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Switch to Last-Used Keyboard Layout"
-msgstr "Penukar Susunatur Papan Kekunci KDE"
+msgstr "Penukar Susunatur Papan Kekunci ChoutesOS"
 
 #: bindings.cpp:60
 #, fuzzy, kde-format
 #| msgid "KDE Keyboard Layout Switcher"
 msgid "Switch keyboard layout to %1"
-msgstr "Penukar Susunatur Papan Kekunci KDE"
+msgstr "Penukar Susunatur Papan Kekunci ChoutesOS"
 
 #: keyboardmodel.cpp:35
 #, kde-format
@@ -77,7 +77,7 @@ msgstr "Ulangan Papan Kekunci"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "Penukar Susunatur Papan Kekunci KDE"
+msgstr "Penukar Susunatur Papan Kekunci ChoutesOS"
 
 #: tastenbrett/main.cpp:139
 #, kde-format
@@ -227,7 +227,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "NumLock ketika Permulaan KDE"
+msgstr "NumLock ketika Permulaan ChoutesOS"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format
@@ -529,7 +529,7 @@ msgstr "Hidupkan p&engulangan papan kekunci"
 #| msgid "KDE Keyboard Layout Switcher"
 msgctxt "@option:textbox"
 msgid "Switch to last used layout:"
-msgstr "Penukar Susunatur Papan Kekunci KDE"
+msgstr "Penukar Susunatur Papan Kekunci ChoutesOS"
 
 #: ui/Switching.qml:131
 #, fuzzy, kde-format

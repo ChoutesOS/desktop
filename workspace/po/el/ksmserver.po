@@ -62,10 +62,10 @@ msgstr "Αδυναμία πρόσβασης ανάγνωσης στο '%1'."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Εντοπίστηκε το ακόλουθο πρόβλημα εγκατάστασης\n"
-"κατά την προσπάθεια εκκίνησης του Plasma:"
+"κατά την προσπάθεια εκκίνησης του ChoutesOS:"
 
 #: main.cpp:87
 #, kde-format
@@ -76,15 +76,15 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"Το Plasma δεν μπορεί να ξεκινήσει.\n"
+"Το ChoutesOS δεν μπορεί να ξεκινήσει.\n"
 
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"Ο αξιόπιστος διαχειριστής συνεδρίας του Plasma που μιλάει με το πρότυπο "
+"Ο αξιόπιστος διαχειριστής συνεδρίας του ChoutesOS που μιλάει με το πρότυπο "
 "X11R6 \n"
 "πρωτόκολλο διαχείρισης συνεδριών (XSMP)."
 

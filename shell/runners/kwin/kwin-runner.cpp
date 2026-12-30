@@ -39,7 +39,7 @@ void KWinRunner::match(RunnerContext &context)
             match.setCategoryRelevance(QueryMatch::CategoryRelevance::Highest);
         }
         match.setIconName(QStringLiteral("kwin"));
-        match.setText(i18n("Open KWin debug console"));
+        match.setText(i18n("Open ChoutesOS debug console"));
         match.setRelevance(1.0);
         context.addMatch(match);
     }
@@ -66,7 +66,7 @@ void KWinRunner::checkAvailability(const QString &name, const QString & /*oldOwn
         m_enabled = enabled;
 
         if (m_enabled) {
-            RunnerSyntax(s_keywords, i18n("Opens the KWin (Plasma Window Manager) debug console."));
+            RunnerSyntax(s_keywords, i18n("Opens the ChoutesOS (ChoutesOS Window Manager) debug console."));
         } else {
             setSyntaxes(QList<RunnerSyntax>());
         }

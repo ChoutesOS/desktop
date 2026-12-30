@@ -199,7 +199,7 @@ msgstr "कुटलिपी वापरा (&U)"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "केडीई संजाळ विजार्ड"
 
 #: main.cpp:25

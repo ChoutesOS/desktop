@@ -25,7 +25,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "צוות התרגום של KDE ישראל"
+msgstr "צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -84,7 +84,7 @@ msgstr "החלפת תמונות רקע דינמיות:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
+msgid "Based on whether the ChoutesOS style is light or dark "
 msgstr "תלוי אם הסגנון של פלזמה הוא בהיר או כהה "
 
 #: imagepackage/contents/ui/config.qml:209
@@ -207,14 +207,14 @@ msgstr "הסרת תמונת רקע"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr "כלי זה מאפשר לך להגדיר תמונה כתמונת הרקע להפעלת פלזמה."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "קובץ תמונה או חבילת kpackage של תמונת רקע להגדרה כתמונת רקע להפעלת הפלזמה שלך"
 
@@ -242,7 +242,7 @@ msgstr "מצב המילוי שצוין שגוי: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr "אירעה שגיאה בניסיון להגדיר את תמונת הרקע של פלזמה:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
@@ -415,7 +415,7 @@ msgstr "שניהם"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr "אירעה שגיאה בעת ניסיון להגדיר את תמונת הרקע של פלזמה:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108

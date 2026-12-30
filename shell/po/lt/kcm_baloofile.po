@@ -38,10 +38,10 @@ msgstr "Pratęsti indeksatorių"
 msgctxt "@info inlinemessage"
 msgid ""
 "This will disable file searching in KRunner and launcher menus, and remove "
-"extended metadata display from all KDE applications."
+"extended metadata display from all ChoutesOS applications."
 msgstr ""
 "Tai išjungs failų paiešką KRunner programoje bei paleidyklių meniu ir "
-"pašalins išplėstinių metaduomenų atvaizdavimą iš visų KDE programų."
+"pašalins išplėstinių metaduomenų atvaizdavimą iš visų ChoutesOS programų."
 
 #: ui/main.qml:71
 #, kde-format

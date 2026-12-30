@@ -21,18 +21,18 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
-msgstr "नवीनः अपवादः - Breeze Settings"
+msgid "New Exception - ChoutesOS Classic Settings"
+msgstr "नवीनः अपवादः - ChoutesOS Classic Settings"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
-msgstr "अपवाद सम्पादयतु - Breeze Settings"
+msgid "Edit Exception - ChoutesOS Classic Settings"
+msgstr "अपवाद सम्पादयतु - ChoutesOS Classic Settings"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
-msgstr "प्रश्न - Breeze Settings"
+msgid "Question - ChoutesOS Classic Settings"
+msgstr "प्रश्न - ChoutesOS Classic Settings"
 
 #: config/breezeexceptionlistwidget.cpp:168
 #, kde-format
@@ -48,7 +48,7 @@ msgstr "अपाकरोति"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
+msgid "Warning - ChoutesOS Classic Settings"
 msgstr "चेतावनी - वायु सेटिंग्स्"
 
 #: config/breezeexceptionlistwidget.cpp:300

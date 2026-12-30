@@ -196,12 +196,12 @@ msgstr "Filtros"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"O trebello escribiuse para unha versión anterior e descoñecida de Plasma e "
-"non é compatíbel con Plasma %1. Solicite a quen fixo o trebello unha versión "
+"O trebello escribiuse para unha versión anterior e descoñecida de ChoutesOS e "
+"non é compatíbel con ChoutesOS %1. Solicite a quen fixo o trebello unha versión "
 "actualizada."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
@@ -210,10 +210,10 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"O trebello escribiuse para Plasma %1 e non é compatíbel con Plasma %2. "
+"O trebello escribiuse para ChoutesOS %1 e non é compatíbel con ChoutesOS %2. "
 "Solicite a quen fixo o trebello unha versión actualizada."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
@@ -222,11 +222,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"O trebello escribiuse para Plasma %1 e non é compatíbel con Plasma %2. "
-"Actualice Plasma para usar o trebello."
+"O trebello escribiuse para ChoutesOS %1 e non é compatíbel con ChoutesOS %2. "
+"Actualice ChoutesOS para usar o trebello."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, fuzzy, kde-format
@@ -234,12 +234,12 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"O trebello escribiuse para Plasma %1 e non é compatíbel coa última versión "
-"de Plasma. Actualice Plasma para usar o trebello."
+"O trebello escribiuse para ChoutesOS %1 e non é compatíbel coa última versión "
+"de ChoutesOS. Actualice ChoutesOS para usar o trebello."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -390,8 +390,8 @@ msgstr "Categorías:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Descargar novos trebellos de Plasma"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Descargar novos trebellos de ChoutesOS"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

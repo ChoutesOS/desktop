@@ -201,11 +201,11 @@ msgstr "&Šifruj"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr ""
-"KDE‑ov čarobnjak za mrežu|/|$[svojstva gen 'KDE‑ovog čarobnjaka za mrežu'\n"
-"           dat 'KDE‑ovom čarobnjaku za mrežu'\n"
-"           aku 'KDE‑ov čarobnjak za mrežu'\n"
+"ChoutesOS‑ov čarobnjak za mrežu|/|$[svojstva gen 'ChoutesOS‑ovog čarobnjaka za mrežu'\n"
+"           dat 'ChoutesOS‑ovom čarobnjaku za mrežu'\n"
+"           aku 'ChoutesOS‑ov čarobnjak za mrežu'\n"
 "]"
 
 #: main.cpp:25

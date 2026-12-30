@@ -464,7 +464,7 @@ msgstr "तेपिड टील"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "प्लाज्मा ब्लू"
 
 #: src/ui/PicturesSheet.qml:39

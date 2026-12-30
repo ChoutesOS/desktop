@@ -22,7 +22,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE Shqip, Launchpad Contributions: Vilson Gjeci"
+msgstr "ChoutesOS Shqip, Launchpad Contributions: Vilson Gjeci"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -33,7 +33,7 @@ msgstr "kde-shqip@yahoogroups.com,vilsongjeci@gmail.com"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "Mjeti i Hyrjes së KDE"
+msgstr "Mjeti i Hyrjes së ChoutesOS"
 
 #: main.cpp:44
 #, kde-format

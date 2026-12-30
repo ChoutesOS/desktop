@@ -37,14 +37,14 @@ msgstr "Atosaigh"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Lig do Plasma a thaispeáint:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Lig do ChoutesOS a thaispeáint:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -56,12 +56,12 @@ msgstr "Leideanna uirlisí painéil agus giuirléidí"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Ceadaíonn sé seo do gach giuirléid painéil Plasma agus deisce leideanna "
+"Ceadaíonn sé seo do gach giuirléid painéil ChoutesOS agus deisce leideanna "
 "uirlisí tuairisciúla a thaispeáint nuair a bhíonn an pointeoir ag luí "
 "tharstu. Níl aon éifeacht ag an socrú seo ar na leideanna uirlisí beaga a "
 "thaispeántar nuair a bhíonn an luí thar chnaipí aonair agus eilimintí eile "
@@ -78,10 +78,10 @@ msgstr "Fuinneoga OSD le haghaidh athruithe stádais"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Ceadaíonn sé seo do gach giuirléid Plasma fuinneoga aníos ar an scáileán "
+"Ceadaíonn sé seo do gach giuirléid ChoutesOS fuinneoga aníos ar an scáileán "
 "(OSD) a thaispeáint le haghaidh athruithe cosúil le leibhéal toirte agus "
 "gile, nó athrú gléas fuaime."
 
@@ -416,9 +416,9 @@ msgstr "Taispeáin painéal mór agus leideanna uirlisí giuirléidí"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Ceadaigh giuirléidí Plasma painéal mór agus leideanna uirlisí giuirléidí a "
+"Ceadaigh giuirléidí ChoutesOS painéal mór agus leideanna uirlisí giuirléidí a "
 "thaispeáint nuair a bhíonn siad ag luí thar an líne"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -431,10 +431,10 @@ msgstr "Taispeáin fuinneoga beaga aníos le haghaidh athruithe stádais"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Ceadaigh giuirléidí Plasma fuinneoga beaga aníos a thaispeáint le haghaidh "
+"Ceadaigh giuirléidí ChoutesOS fuinneoga beaga aníos a thaispeáint le haghaidh "
 "athruithe stádais amhail gile nó toirt"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

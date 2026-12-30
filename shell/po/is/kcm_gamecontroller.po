@@ -323,10 +323,10 @@ msgstr "Leyfa að nota sem bendil og lyklaborð"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
-"Leyfa leikjastýringum að virka sem bendill og lyklaborðstæki í Plasma og "
+"Leyfa leikjastýringum að virka sem bendill og lyklaborðstæki í ChoutesOS og "
 "forritum sem ekki tengjast leikjum.<nl/><nl/>Leikir geta ávallt notað "
 "stýringuna."
 

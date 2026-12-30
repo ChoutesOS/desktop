@@ -55,8 +55,8 @@ msgstr "Kaappaa osoitin painamalla oikeaa Ctrl-näppäintä"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE:n Wayland-koostin %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS:n Wayland-koostin %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -81,8 +81,8 @@ msgstr "Kaappaa syöte painamalla oikeaa Ctrl-näppäintä"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE:n Wayland-koostin"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS:n Wayland-koostin"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1301,7 +1301,7 @@ msgstr "Näytettävä viesti (koko näyttö, ei reunoja)"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
+msgid "ChoutesOS helper utility"
 msgstr "KWinin apusovellus"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
@@ -1528,13 +1528,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE:n ikkunointiohjelma"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS:n ikkunointiohjelma"
 
 #: main.cpp:182
 #, kde-format
@@ -1699,8 +1699,8 @@ msgstr "Selvitä maa-asetusto käyttäjäasetusten sijaan locale1:stä"
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Syötemenetelmä, jonka KWin käynnistää."
+msgid "Input method that ChoutesOS starts."
+msgstr "Syötemenetelmä, jonka ChoutesOS käynnistää."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1724,7 +1724,7 @@ msgstr "Poista KActivities-integraatio käytöstä."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr "Lopeta, kun KWinin käynnistämä istuntosovellus sulkeutuu."
 
 #: main_wayland.cpp:471
@@ -4426,7 +4426,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "

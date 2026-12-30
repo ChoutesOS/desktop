@@ -337,11 +337,11 @@ msgstr "Να επιτρέπεται η χρήση ως δείκτη και πλ�
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Επιτρέπει στα χειριστήρια παιχνιδιών να λειτουργούν ως συσκευές κατάδειξης "
-"και πληκτρολόγια στο Plasma και σε εφαρμογές που δεν είναι παιχνίδια. <nl/"
+"και πληκτρολόγια στο ChoutesOS και σε εφαρμογές που δεν είναι παιχνίδια. <nl/"
 "><nl/>Τα παιχνίδια μπορούν πάντα να χρησιμοποιούν το χειριστήριο."
 
 #: ui/main.qml:51

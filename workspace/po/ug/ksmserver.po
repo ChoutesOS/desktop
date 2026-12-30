@@ -53,9 +53,9 @@ msgstr "«%1» نى ئوقۇش ئىجازىتى يوق."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
-"Plasma نى قوزغىتىشنى سىناۋاتقاندا تۆۋەندىكى ئورنىتىش مەسىلىسىنى بايقىدى:"
+"ChoutesOS نى قوزغىتىشنى سىناۋاتقاندا تۆۋەندىكى ئورنىتىش مەسىلىسىنى بايقىدى:"
 
 #: main.cpp:87
 #, kde-format
@@ -71,10 +71,10 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"ئىشەنچلىك Plasma جەريانچاق باشقۇرغۇچ ئۆلچەملىك X11R6 جەريانچاق باشقۇرۇش "
+"ئىشەنچلىك ChoutesOS جەريانچاق باشقۇرغۇچ ئۆلچەملىك X11R6 جەريانچاق باشقۇرۇش "
 "كېلىشىمى(XSMP)نى ئىشلىتىدۇ."
 
 #: main.cpp:115

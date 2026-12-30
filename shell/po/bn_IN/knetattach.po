@@ -200,8 +200,8 @@ msgstr "এনক্রিপশন ব্যবহার করা হবে (&
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE নেটওয়ার্ক উইজার্ড"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS নেটওয়ার্ক উইজার্ড"
 
 #: main.cpp:25
 #, kde-format

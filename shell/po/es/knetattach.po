@@ -208,8 +208,8 @@ msgstr "&Usar cifrado"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Asistente de red de KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Asistente de red de ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

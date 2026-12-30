@@ -39,13 +39,13 @@ msgstr "Поново покрени"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
+msgid "ChoutesOS"
 msgstr "Плазма"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr "Дозволи Плазми да приказује:"
 
 #: ui/main.qml:52
@@ -58,7 +58,7 @@ msgstr "Облачиће панела и виџета"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -79,7 +79,7 @@ msgstr "Екранске искакаче при променама стања"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "Дозвољава свим виџетима Плазме да приказују искакаче екранског приказа (ОСД) "
@@ -388,7 +388,7 @@ msgstr "Прикажи велике облачиће панела и виџет�
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
 "Дозволи виџетима Плазме да приказују велике облачиће панела и виџета при "
 "лебдењу"
@@ -403,7 +403,7 @@ msgstr "Прикажи мале искакаче при променама ст�
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "Дозволи виџетима Плазме да приказују мале искакаче при променама стања, као "

@@ -218,19 +218,19 @@ msgstr "Nekonata Apleto"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Ĉi Fenestraĵo estis skribita por nekonata pli malnova versio de Plasma kaj "
-"ne estas kongrua kun Plasma %1. Bonvolu kontakti la aŭtoron de la fenestraĵo "
+"Ĉi Fenestraĵo estis skribita por nekonata pli malnova versio de ChoutesOS kaj "
+"ne estas kongrua kun ChoutesOS %1. Bonvolu kontakti la aŭtoron de la fenestraĵo "
 "por ĝisdatigita versio."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 ne estas kongrua kun Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 ne estas kongrua kun ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, fuzzy, kde-format
@@ -238,10 +238,10 @@ msgstr "%1 ne estas kongrua kun Plasma %2"
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Ĉi Fenestraĵo estis skribita por Plasma %1 kaj ne estas kongrua kun Plasma "
+"Ĉi Fenestraĵo estis skribita por ChoutesOS %1 kaj ne estas kongrua kun ChoutesOS "
 "%2. Bonvolu kontakti la aŭtoron de la fenestraĵo por ĝisdatigita versio."
 
 #: plasmaquick/appletquickitem.cpp:588
@@ -250,11 +250,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Ĉi Fenestraĵo estis skribita por Plasma %1 kaj ne estas kongrua kun Plasma "
-"%2. Bonvolu ĝisdatigi Plasma por uzi la fenestraĵon."
+"Ĉi Fenestraĵo estis skribita por ChoutesOS %1 kaj ne estas kongrua kun ChoutesOS "
+"%2. Bonvolu ĝisdatigi ChoutesOS por uzi la fenestraĵon."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -298,13 +298,13 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr ""
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Plasma Pako"
+msgid "ChoutesOS Package"
+msgstr "ChoutesOS Pako"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

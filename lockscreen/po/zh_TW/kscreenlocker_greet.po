@@ -57,8 +57,8 @@ msgstr "解除鎖定失敗"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma 工作空間螢幕鎖定程式的招呼器"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS 工作空間螢幕鎖定程式的招呼器"
 
 #: main.cpp:106
 #, kde-format

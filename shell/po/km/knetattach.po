@@ -210,8 +210,8 @@ msgstr "ប្រើ​ការ​អ៊ីនគ្រីប"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "អ្នក​ជំនួយ​ការ​បណ្ដាញ KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "អ្នក​ជំនួយ​ការ​បណ្ដាញ ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

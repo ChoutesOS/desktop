@@ -243,7 +243,7 @@ msgstr ""
 #| msgid "NumLock on Plasma Startup:"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "Plasma başladıqda NumLock rejimi:"
+msgstr "ChoutesOS başladıqda NumLock rejimi:"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

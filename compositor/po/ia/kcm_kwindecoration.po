@@ -93,11 +93,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"Le nomine del thema de decoration de fenestra que tu vole assignar per KWin. "
+"Le nomine del thema de decoration de fenestra que tu vole assignar per ChoutesOS. "
 "Passar un percurso complete essayara a trovar un thema in ille directorio, e "
 "depoi applicar illo si un pote esser deducite."
 
@@ -112,10 +112,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Resolvite %1 al thema de KWin AUrorae \"%2\", e essayara a assignar illo "
+"Resolvite %1 al thema de ChoutesOS AUrorae \"%2\", e essayara a assignar illo "
 "como tu thema currente."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -138,9 +138,9 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr ""
-"Applicate con successo le thema de punctator %1  a tu session de Plasma "
+"Applicate con successo le thema de punctator %1  a tu session de ChoutesOS "
 "currente"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -164,9 +164,9 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
 msgstr ""
-"Tu ha le sequente themas de decoration de fenestra de KWin sur tu systema:"
+"Tu ha le sequente themas de decoration de fenestra de ChoutesOS sur tu systema:"
 
 #: ui/Buttons.qml:85
 #, kde-format

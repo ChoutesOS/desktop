@@ -36,7 +36,7 @@ msgstr "डब्लू एम कंसोल"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
 "डिस्क पर स्क्रिप्ट के फ़ाइल पथ के साथ प्लाज्मा डेस्कटॉप अन्योन्यक्रियात्मक कंसोल को खोलता है।"
@@ -50,7 +50,7 @@ msgstr "डेस्कटॉप कंसोल :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr "डिस्क पर स्क्रिप्ट के फ़ाइल पथ के साथ क्विन अन्योन्यक्रियात्मक कंसोल को खोलता है।"
 
 #: plasma-desktop-runner.cpp:32
@@ -61,10 +61,10 @@ msgstr "डब्लू एम कंसोल :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
+msgid "Open ChoutesOS desktop interactive console"
 msgstr "प्लाजमा डेस्कटॉप अन्योन्यक्रियात्मक कंसोल खोलें"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
+msgid "Open ChoutesOS interactive console"
 msgstr "क्विन अन्योन्यक्रियात्मक कंसोल खोलें"

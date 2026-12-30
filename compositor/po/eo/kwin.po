@@ -49,8 +49,8 @@ msgstr "Premu dekstran Ctrl-klavon por kapti montrilon"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland Komponilo %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland Komponilo %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, fuzzy, kde-format
@@ -76,8 +76,8 @@ msgstr "Premu dekstran Ctrl-klavon por kapti enigon"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland Komponisto"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland Komponisto"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1299,7 +1299,7 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
+msgid "ChoutesOS helper utility"
 msgstr "KWin-helpilo"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
@@ -1569,12 +1569,12 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
+msgid "ChoutesOS window manager"
 msgstr "KDEa fenestroadministrilo"
 
 #: main.cpp:182
@@ -1747,8 +1747,8 @@ msgstr "Eltiru lokajn informojn el locale1 prefere ol la agordo de la uzanto"
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Eniga metodo, kiun KWin komenciĝas."
+msgid "Input method that ChoutesOS starts."
+msgstr "Eniga metodo, kiun ChoutesOS komenciĝas."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1772,9 +1772,9 @@ msgstr "Malebligi KActivities-integriĝon."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr ""
-"Eliri post kiam la seanca aplikaĵo, kiu estas komencita de KWin, fermiĝis."
+"Eliri post kiam la seanca aplikaĵo, kiu estas komencita de ChoutesOS, fermiĝis."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4489,7 +4489,7 @@ msgstr ""
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "

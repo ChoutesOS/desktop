@@ -322,11 +322,11 @@ msgstr "Umožnit použití jako kurzor a klávesnice"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Umožnit herním ovladačům fungovat jako ukazovací a klávesnicová zařízení v "
-"Plasma a neherních aplikacích.<nl/><nl/>Hry mohou ovladač používat vždy."
+"ChoutesOS a neherních aplikacích.<nl/><nl/>Hry mohou ovladač používat vždy."
 
 #: ui/main.qml:51
 #, kde-format

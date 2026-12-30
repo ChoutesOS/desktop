@@ -32,7 +32,7 @@ msgstr "kmashrab@uni-bremen.de"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "KDE qulaylik vositasi"
+msgstr "ChoutesOS qulaylik vositasi"
 
 #: main.cpp:44
 #, kde-format

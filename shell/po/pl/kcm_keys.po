@@ -43,7 +43,7 @@ msgstr "Zarządzanie oknami"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "Przestrzeń pracy Plazmy"
 
 #: globalaccelmodel.cpp:281

@@ -43,7 +43,7 @@ msgstr "إدارة النّوافذ"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
+msgid "ChoutesOS Workspace"
 msgstr "مساحة عمل بلازما"
 
 #: globalaccelmodel.cpp:281

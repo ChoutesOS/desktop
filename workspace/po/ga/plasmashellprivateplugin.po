@@ -196,12 +196,12 @@ msgstr "Scagairí"
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Bhí an giuirléidí seo ag scríofa do Plasma %1 agus níl comhoiriúnach le an "
-"leagan is déanaí de Plasma. Nuashonraigh Plasma chun an giuirléidí a úsáid."
+"Bhí an giuirléidí seo ag scríofa do ChoutesOS %1 agus níl comhoiriúnach le an "
+"leagan is déanaí de ChoutesOS. Nuashonraigh ChoutesOS chun an giuirléidí a úsáid."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, fuzzy, kde-format
@@ -209,11 +209,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Bhí an giuirléidí seo ag scríofa do Plasma %1 agus níl comhoiriúnach le an "
-"leagan is déanaí de Plasma. Nuashonraigh Plasma chun an giuirléidí a úsáid."
+"Bhí an giuirléidí seo ag scríofa do ChoutesOS %1 agus níl comhoiriúnach le an "
+"leagan is déanaí de ChoutesOS. Nuashonraigh ChoutesOS chun an giuirléidí a úsáid."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, fuzzy, kde-format
@@ -221,11 +221,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Bhí an giuirléidí seo ag scríofa do Plasma %1 agus níl comhoiriúnach le an "
-"leagan is déanaí de Plasma. Nuashonraigh Plasma chun an giuirléidí a úsáid."
+"Bhí an giuirléidí seo ag scríofa do ChoutesOS %1 agus níl comhoiriúnach le an "
+"leagan is déanaí de ChoutesOS. Nuashonraigh ChoutesOS chun an giuirléidí a úsáid."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, fuzzy, kde-format
@@ -233,12 +233,12 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Bhí an giuirléidí seo ag scríofa do Plasma %1 agus níl comhoiriúnach le an "
-"leagan is déanaí de Plasma. Nuashonraigh Plasma chun an giuirléidí a úsáid."
+"Bhí an giuirléidí seo ag scríofa do ChoutesOS %1 agus níl comhoiriúnach le an "
+"leagan is déanaí de ChoutesOS. Nuashonraigh ChoutesOS chun an giuirléidí a úsáid."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -389,8 +389,8 @@ msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Íosluchtaigh Giuirléidí Plasma Nua"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Íosluchtaigh Giuirléidí ChoutesOS Nua"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

@@ -20,7 +20,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE China, CoelacanthusHex, Guo Yunhe, Tyson Tan"
+msgstr "ChoutesOS China, CoelacanthusHex, Guo Yunhe, Tyson Tan"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -36,62 +36,62 @@ msgstr "配置鼠标操作插件"
 #: desktopview.cpp:206
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "KDE Plasma 6.0 Dev"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS 6.0 Dev"
 
 #: desktopview.cpp:209
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "KDE Plasma 6.0 Alpha"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS 6.0 Alpha"
 
 #: desktopview.cpp:212
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "KDE Plasma 6.0 Beta 1"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS 6.0 Beta 1"
 
 #: desktopview.cpp:215
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "KDE Plasma 6.0 Beta 2"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS 6.0 Beta 2"
 
 #: desktopview.cpp:218
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "KDE Plasma 6.0 RC1"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS 6.0 RC1"
 
 #: desktopview.cpp:221
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "KDE Plasma 6.0 RC2"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS 6.0 RC2"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "KDE Plasma %1 Dev"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS %1 Dev"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "KDE Plasma %1 Beta"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS %1 Beta"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
-msgstr "KDE Plasma %1 Beta %2"
+msgid "ChoutesOS %1 Beta %2"
+msgstr "ChoutesOS %1 Beta %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "KDE Plasma %1"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS %1"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -102,8 +102,8 @@ msgstr "要报告程序缺陷，请访问 bugs.kde.org 网站"
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
-msgstr "复制 Plasma 版本"
+msgid "Copy ChoutesOS Version"
+msgstr "复制 ChoutesOS 版本"
 
 #: desktopview.cpp:278
 #, kde-format
@@ -160,8 +160,8 @@ msgstr "退出编辑模式"
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
-msgstr "Plasma 外壳"
+msgid "ChoutesOS Shell"
+msgstr "ChoutesOS 外壳"
 
 #: main.cpp:139
 #, kde-format
@@ -190,17 +190,17 @@ msgstr "列出用户反馈的可用选项"
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
-msgstr "Plasma 启动失败"
+msgid "ChoutesOS Failed To Start"
+msgstr "ChoutesOS 启动失败"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
-"Plasma 无法启动，因为无法正常调用 OpenGL 2 或备用的软件渲染器。\n"
+"ChoutesOS 无法启动，因为无法正常调用 OpenGL 2 或备用的软件渲染器。\n"
 "请检查是否本系统的显卡驱动程序是否已经正确安装。"
 
 #: osd.cpp:70

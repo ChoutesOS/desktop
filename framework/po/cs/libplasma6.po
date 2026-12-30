@@ -216,8 +216,8 @@ msgstr "Neznámý applet"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
 "Tento widget byl napsán pro neznámou starší verzi Plasmy a není kompatibilní "
@@ -226,28 +226,28 @@ msgstr ""
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 není kompatibilní s Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 není kompatibilní s ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Tento widget byl napsán pro prostředí Plasma verze %1 a není kompatibilní s "
-"prostředím Plasma verze %2. Pro aktualizovanou verzi kontaktujte autora "
+"Tento widget byl napsán pro prostředí ChoutesOS verze %1 a není kompatibilní s "
+"prostředím ChoutesOS verze %2. Pro aktualizovanou verzi kontaktujte autora "
 "widgetu."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Tento widget byl napsán pro prostředí Plasma verze %1 a není kompatibilní s "
-"prostředím Plasma verze %2. Pro použití widgetu aktualizujte prostředí "
-"Plasma."
+"Tento widget byl napsán pro prostředí ChoutesOS verze %1 a není kompatibilní s "
+"prostředím ChoutesOS verze %2. Pro použití widgetu aktualizujte prostředí "
+"ChoutesOS."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -292,13 +292,13 @@ msgstr "Při načítání %1 došlo k problému. Zkontrolujte prosím svou insta
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr "Chyba při spuštění Plasmy"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Balíček Plasma"
+msgid "ChoutesOS Package"
+msgstr "Balíček ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

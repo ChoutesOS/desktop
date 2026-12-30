@@ -191,40 +191,40 @@ msgstr "Síur"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Þessi græja var gerð fyrir óþekkta eldri útgáfu af Plasma og virkar ekki í "
-"Plasma %1. Hafðu samband við höfund græjunnar til að fá uppfærða útgáfu."
+"Þessi græja var gerð fyrir óþekkta eldri útgáfu af ChoutesOS og virkar ekki í "
+"ChoutesOS %1. Hafðu samband við höfund græjunnar til að fá uppfærða útgáfu."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Þessi græja var gerð fyrir %1 og virkar ekki í Plasma %2. Hafðu samband við "
+"Þessi græja var gerð fyrir %1 og virkar ekki í ChoutesOS %2. Hafðu samband við "
 "höfund græjunnar til að fá uppfærða útgáfu."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Þessi græja var gerð fyrir Plasma %1 og virkar ekki í Plasma %2. Uppfærðu "
-"Plasma til að geta notað græjuna."
+"Þessi græja var gerð fyrir ChoutesOS %1 og virkar ekki í ChoutesOS %2. Uppfærðu "
+"ChoutesOS til að geta notað græjuna."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Þessi græja var gerð fyrir Plasma %1 og virkar ekki í eldri útgáfunni af "
-"Plasma sem er uppsett á þessu kerfi. Uppfærðu Plasma til að geta notað "
+"Þessi græja var gerð fyrir ChoutesOS %1 og virkar ekki í eldri útgáfunni af "
+"ChoutesOS sem er uppsett á þessu kerfi. Uppfærðu ChoutesOS til að geta notað "
 "græjuna."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -376,7 +376,7 @@ msgstr "Flokkar:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
+msgid "Download New ChoutesOS Widgets"
 msgstr "Sækja nýjar Plasma-græjur"
 
 #: shellprivate/widgetexplorer.cpp:245

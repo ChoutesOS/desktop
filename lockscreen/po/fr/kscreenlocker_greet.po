@@ -63,10 +63,8 @@ msgstr "Échec du déverrouillage"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr ""
-"Écran d'accueil pour le verrouillage d'écran des espaces de travail Plasma "
-"de KDE"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Écran d'accueil pour le verrouillage d'écran des espaces de travail ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

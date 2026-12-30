@@ -199,8 +199,8 @@ msgstr "&استفاده از رمزبندی‌"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "جادوگر شبکه KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "جادوگر شبکه ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

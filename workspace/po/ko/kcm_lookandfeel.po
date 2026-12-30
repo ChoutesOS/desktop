@@ -122,8 +122,8 @@ msgstr "--apply가 자동 모드를 비활성화하는 것 방지"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Plasma 바탕 화면 레이아웃 초기화"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "ChoutesOS 바탕 화면 레이아웃 초기화"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -240,7 +240,7 @@ msgstr "현재 테마 저장"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr "Plasma의 현재 모습과 테마 설정을 새 전역 테마로 저장합니다."
 
@@ -362,8 +362,8 @@ msgstr "아이콘"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Plasma 스타일"
+msgid "ChoutesOS Style"
+msgstr "ChoutesOS 스타일"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

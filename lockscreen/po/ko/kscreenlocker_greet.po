@@ -55,8 +55,8 @@ msgstr "잠금 해제 실패"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma 작업 공간 잠금 화면 환영 도구"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS 작업 공간 잠금 화면 환영 도구"
 
 #: main.cpp:106
 #, kde-format

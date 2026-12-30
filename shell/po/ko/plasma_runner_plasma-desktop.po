@@ -31,10 +31,10 @@ msgstr "wm console"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
-"Plasma 데스크톱 대화형 콘솔을 열고 디스크 상의 스크립트 파일 경로를 지정합니"
+"ChoutesOS 데스크톱 대화형 콘솔을 열고 디스크 상의 스크립트 파일 경로를 지정합니"
 "다."
 
 #: plasma-desktop-runner.cpp:29
@@ -46,8 +46,8 @@ msgstr "데스크톱 콘솔 :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
-msgstr "KWin 대화형 콘솔을 열고 디스크 상의 스크립트 파일 경로를 지정합니다."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
+msgstr "ChoutesOS 대화형 콘솔을 열고 디스크 상의 스크립트 파일 경로를 지정합니다."
 
 #: plasma-desktop-runner.cpp:32
 #, kde-format
@@ -57,10 +57,10 @@ msgstr "wm console :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Plasma 데스크톱 대화형 콘솔 열기"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "ChoutesOS 데스크톱 대화형 콘솔 열기"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
-msgstr "KWin 인터랙티브 콘솔 열기"
+msgid "Open ChoutesOS interactive console"
+msgstr "ChoutesOS 인터랙티브 콘솔 열기"

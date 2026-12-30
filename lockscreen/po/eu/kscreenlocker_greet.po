@@ -59,8 +59,8 @@ msgstr "Giltzapetik askatzea huts egin du"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma Languneen pantaila giltzatzailearen harreragilea"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS Languneen pantaila giltzatzailearen harreragilea"
 
 #: main.cpp:106
 #, kde-format

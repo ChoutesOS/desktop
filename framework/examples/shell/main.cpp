@@ -24,7 +24,7 @@ int main(int argc, char **argv)
     KDBusService service(KDBusService::Unique);
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(i18n("Plasma Example shell"));
+    parser.setApplicationDescription(i18n("ChoutesOS Example shell"));
     parser.addVersionOption();
     parser.addHelpOption();
     parser.process(app);

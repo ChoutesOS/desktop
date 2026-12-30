@@ -43,8 +43,8 @@ msgstr "Vindueshåndtering"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Plasma Arbejdsområde"
+msgid "ChoutesOS Workspace"
+msgstr "ChoutesOS Arbejdsområde"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

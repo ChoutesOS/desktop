@@ -497,8 +497,8 @@ msgstr "Varma Kreko"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
-msgstr "Plasma Bluo"
+msgid "ChoutesOS Blue"
+msgstr "ChoutesOS Bluo"
 
 #: src/ui/PicturesSheet.qml:39
 #, kde-format

@@ -57,7 +57,7 @@ int main(int argc, char **argv)
     KDBusService service(KDBusService::Unique);
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(i18n("Plasma Windowed"));
+    parser.setApplicationDescription(i18n("ChoutesOS Windowed"));
 #if QT_CONFIG(qml_debug)
     parser.addOption(QCommandLineOption(QStringList{QStringLiteral("d"), QStringLiteral("qmljsdebugger"), i18n("Enable QML Javascript debugger")}));
 #endif

@@ -34,7 +34,7 @@ msgstr "คอนโซลพื้นที่ทำงาน"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr "เปิดคอนโซลปฏิสัมพันธ์ของพื้นที่ทำงานพลาสมา ด้วยพาธของแฟ้มไปยังสคริปต์บนดิสก์"
 
@@ -50,7 +50,7 @@ msgstr "คอนโซลพื้นที่ทำงาน :q:"
 #| "Opens the Plasma desktop interactive console with a file path to a script "
 #| "on disk."
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr "เปิดคอนโซลปฏิสัมพันธ์ของพื้นที่ทำงานพลาสมา ด้วยพาธของแฟ้มไปยังสคริปต์บนดิสก์"
 
 #: plasma-desktop-runner.cpp:32
@@ -63,11 +63,11 @@ msgstr "คอนโซลพื้นที่ทำงาน :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
+msgid "Open ChoutesOS desktop interactive console"
 msgstr "เปิดคอนโซลปฏิสัมพันธ์ของพื้นที่ทำงานพลาสมา"
 
 #: plasma-desktop-runner.cpp:51
 #, fuzzy, kde-format
 #| msgid "Open Plasma desktop interactive console"
-msgid "Open KWin interactive console"
+msgid "Open ChoutesOS interactive console"
 msgstr "เปิดคอนโซลปฏิสัมพันธ์ของพื้นที่ทำงานพลาสมา"

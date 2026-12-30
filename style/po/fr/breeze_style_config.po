@@ -26,8 +26,8 @@ msgstr ""
 
 #: main.cpp:25 main.cpp:29
 #, kde-format
-msgid "Breeze Settings"
-msgstr "Paramètres de Breeze"
+msgid "ChoutesOS Classic Settings"
+msgstr "Paramètres de ChoutesOS Classic"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: ui/breezestyleconfig.ui:39

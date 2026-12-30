@@ -204,7 +204,7 @@ msgstr "Era&bili zifratzea"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "KDEren sareko morroia"
 
 #: main.cpp:25

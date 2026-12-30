@@ -85,8 +85,8 @@ msgstr "Přepínání dynamických tapet:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "Závisí na tom, zda je styl Plasma světlý nebo tmavý "
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "Závisí na tom, zda je styl ChoutesOS světlý nebo tmavý "
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -208,17 +208,17 @@ msgstr "Odstranit tapetu"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
-msgstr "Tento nástroj vám umožní nastavit obrázek jako tapetu sezení Plasma."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
+msgstr "Tento nástroj vám umožní nastavit obrázek jako tapetu sezení ChoutesOS."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Obrázkový soubor nebo nainstalovaný balíček tapet kpackage, který chcete "
-"nastavit jako tapetu pro svou relaci Plasma."
+"nastavit jako tapetu pro svou relaci ChoutesOS."
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -245,8 +245,8 @@ msgstr "Byl zadán špatný režim vyplnění: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
-msgstr "Při pokusu o nastavení tapety Plasma došlo k chybě:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
+msgstr "Při pokusu o nastavení tapety ChoutesOS došlo k chybě:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -415,8 +415,8 @@ msgstr "Oboje"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
-msgstr "Při pokusu o nastavení tapety Plasma došlo k chybě:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
+msgstr "Při pokusu o nastavení tapety ChoutesOS došlo k chybě:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, kde-format

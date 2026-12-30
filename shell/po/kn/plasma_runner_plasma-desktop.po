@@ -35,7 +35,7 @@ msgstr "ಗಣಕತೆರೆಯ ಕನ್ಸೋಲ್"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
 "ಮುದ್ರಿಕೆಯಲ್ಲಿರುವ ಸ್ಕ್ರಿಪ್ಟಿಗೆ ಅನುಸಾರವಾಗಿ ಕಡತದ ಮಾರ್ಗದೊಂದಿಗೆ ಪ್ಲಾಸ್ಮಾ  ಗಣಕತೆರೆಯನ್ನು  "
@@ -53,7 +53,7 @@ msgstr "ಗಣಕತೆರೆ  ಕನ್ಸೋಲ್ :q:"
 #| "Opens the Plasma desktop interactive console with a file path to a script "
 #| "on disk."
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
 "ಮುದ್ರಿಕೆಯಲ್ಲಿರುವ ಸ್ಕ್ರಿಪ್ಟಿಗೆ ಅನುಸಾರವಾಗಿ ಕಡತದ ಮಾರ್ಗದೊಂದಿಗೆ ಪ್ಲಾಸ್ಮಾ  ಗಣಕತೆರೆಯನ್ನು  "
 "ತೆರೆಯುತ್ತದೆ."
@@ -68,11 +68,11 @@ msgstr "ಗಣಕತೆರೆ  ಕನ್ಸೋಲ್ :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
+msgid "Open ChoutesOS desktop interactive console"
 msgstr "ಪ್ಲಾಸ್ಮಾ ಗಣಕತೆರೆಯ ಸಂವಾದಾತ್ಮಕ ಕನ್ಸೋಲನ್ನು ತೆರೆ"
 
 #: plasma-desktop-runner.cpp:51
 #, fuzzy, kde-format
 #| msgid "Open Plasma desktop interactive console"
-msgid "Open KWin interactive console"
+msgid "Open ChoutesOS interactive console"
 msgstr "ಪ್ಲಾಸ್ಮಾ ಗಣಕತೆರೆಯ ಸಂವಾದಾತ್ಮಕ ಕನ್ಸೋಲನ್ನು ತೆರೆ"

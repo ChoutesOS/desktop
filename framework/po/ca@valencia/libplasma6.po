@@ -216,37 +216,37 @@ msgstr "Miniaplicació desconeguda"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Este giny s'ha escrit per a una versió antiga desconeguda de Plasma i no és "
-"compatible amb Plasma %1. Poseu-vos en contacte amb el seu autor per a una "
+"Este giny s'ha escrit per a una versió antiga desconeguda de ChoutesOS i no és "
+"compatible amb ChoutesOS %1. Poseu-vos en contacte amb el seu autor per a una "
 "versió actualitzada."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 no és compatible amb Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 no és compatible amb ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Este giny s'ha escrit per a Plasma %1 i no és compatible amb Plasma %2. "
+"Este giny s'ha escrit per a ChoutesOS %1 i no és compatible amb ChoutesOS %2. "
 "Poseu-vos en contacte amb el seu autor per a una versió actualitzada."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Este giny s'ha escrit per a Plasma %1 i no és compatible amb Plasma %2. "
-"Actualitzeu Plasma per tal d'emprar-lo."
+"Este giny s'ha escrit per a ChoutesOS %1 i no és compatible amb ChoutesOS %2. "
+"Actualitzeu ChoutesOS per tal d'emprar-lo."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -294,13 +294,13 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "S'ha produït un error mentre s'iniciava Plasma"
+msgid "Error Starting ChoutesOS"
+msgstr "S'ha produït un error mentre s'iniciava ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Paquet de Plasma"
+msgid "ChoutesOS Package"
+msgstr "Paquet de ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

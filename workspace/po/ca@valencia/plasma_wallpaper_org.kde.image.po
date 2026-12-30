@@ -85,8 +85,8 @@ msgstr "Canvia els fons de pantalla dinàmics:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "En funció de si l'estil de Plasma és clar o fosc "
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "En funció de si l'estil de ChoutesOS és clar o fosc "
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -208,19 +208,19 @@ msgstr "Elimina el fons de pantalla"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
 "Esta eina permet definir una imatge com a fons de pantalla per a la sessió "
-"de Plasma."
+"de ChoutesOS."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Un fitxer d'imatge o un «kpackage» instal·lat de fons de pantalla que "
-"vulgueu definir com a fons de pantalla per a la sessió de Plasma"
+"vulgueu definir com a fons de pantalla per a la sessió de ChoutesOS"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -247,10 +247,10 @@ msgstr "Mode de farciment especificat no vàlid: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr ""
 "S'ha produït un error mentre s'intentava establir el fons de pantalla de "
-"Plasma:\n"
+"ChoutesOS:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
@@ -420,10 +420,10 @@ msgstr "Ambdós"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr ""
 "S'ha produït un error mentre s'intentava establir el fons de pantalla de "
-"Plasma:<nl/>%1"
+"ChoutesOS:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, kde-format

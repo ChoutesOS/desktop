@@ -180,8 +180,8 @@ msgstr "Açık pencere yok"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma Masaüstü"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS Masaüstü"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Panel düğmesinde etkin uygulamanın adını göster"

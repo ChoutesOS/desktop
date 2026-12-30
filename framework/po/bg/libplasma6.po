@@ -208,37 +208,37 @@ msgstr "Неизвестна приставка"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Този уиджет е написан за неизвестна по-стара версия на Plasma и не е "
-"съвместим с Plasma %1. Моля, свържете се с автора на уиджета за по-"
+"Този уиджет е написан за неизвестна по-стара версия на ChoutesOS и не е "
+"съвместим с ChoutesOS %1. Моля, свържете се с автора на уиджета за по-"
 "актуализирана версия."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1 не е съвместим с Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 не е съвместим с ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Този уиджет е написан за Plasma %1 и не е съвместим с Plasma %2. Моля, "
+"Този уиджет е написан за ChoutesOS %1 и не е съвместим с ChoutesOS %2. Моля, "
 "свържете се с автора на уиджета за по-актуализирана версия."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Този уиджет е написан за Plasma %1 и не е съвместим с Plasma %2. Моля, "
-"актуализирайте Plasma, за да можете да го използвате."
+"Този уиджет е написан за ChoutesOS %1 и не е съвместим с ChoutesOS %2. Моля, "
+"актуализирайте ChoutesOS, за да можете да го използвате."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -284,13 +284,13 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "Грешка при стартиране на Plasma"
+msgid "Error Starting ChoutesOS"
+msgstr "Грешка при стартиране на ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Пакет на Plasma"
+msgid "ChoutesOS Package"
+msgstr "Пакет на ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

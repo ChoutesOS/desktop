@@ -96,7 +96,7 @@ msgid ""
 "Look for a setting in <application>%1</application> to disable its tray icon "
 "before doing it here. Some apps’ tray icons were not designed to be "
 "disabled, and using this setting may cause them to behave unexpectedly.<nl/"
-"><nl/>Use this setting at your own risk, and do not report issues to KDE or "
+"><nl/>Use this setting at your own risk, and do not report issues to ChoutesOS or "
 "the app’s author."
 msgstr ""
 "Перед использованием этого параметра рекомендуется найти в <application>%1</"
@@ -104,7 +104,7 @@ msgstr ""
 "приложения не предусматривают отключение своих значков в системном лотке, и "
 "применение этого параметра может вызвать непредсказуемое поведение.<nl/><nl/"
 ">Используйте эту возможность на свой страх и риск и не сообщайте о проблемах "
-"в KDE или автору приложения."
+"в ChoutesOS или автору приложения."
 
 #: qml/ConfigGeneral.qml:177
 #, kde-format

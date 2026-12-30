@@ -132,8 +132,8 @@ msgstr "Neleisti --apply išjungti automatinės veiksenos"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Atstatyti Plasma darbalaukio išdėstymą"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Atstatyti ChoutesOS darbalaukio išdėstymą"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -255,10 +255,10 @@ msgstr "Įrašyti dabartinį apipavidalinimą"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Dabartinė Plasma išvaizda ir apipavidalinimo nuostatos bus įrašytos naujame "
+"Dabartinė ChoutesOS išvaizda ir apipavidalinimo nuostatos bus įrašytos naujame "
 "visuotiniame apipavidalinime."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -380,8 +380,8 @@ msgstr "Piktogramos"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Plasma stilius"
+msgid "ChoutesOS Style"
+msgstr "ChoutesOS stilius"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

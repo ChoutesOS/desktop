@@ -30,7 +30,7 @@ msgstr "jmpeeringa@hetnet.nl,rinsedevries@kde.nl,berendy@bigfoot.com"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "KDE Tagonklikens Ark"
+msgstr "ChoutesOS Tagonklikens Ark"
 
 #: main.cpp:44
 #, kde-format

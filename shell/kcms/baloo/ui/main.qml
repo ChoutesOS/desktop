@@ -58,7 +58,7 @@ KCM.ScrollViewKCM {
             type: Kirigami.MessageType.Warning
             position: Kirigami.InlineMessage.Position.Header
             showCloseButton: true
-            text: i18nc("@info inlinemessage", "This will disable file searching in KRunner and launcher menus, and remove extended metadata display from all KDE applications.");
+            text: i18nc("@info inlinemessage", "This will disable file searching in KRunner and launcher menus, and remove extended metadata display from all ChoutesOS applications.");
         }
 
         Kirigami.InlineMessage {

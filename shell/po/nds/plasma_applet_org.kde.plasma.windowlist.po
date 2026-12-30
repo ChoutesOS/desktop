@@ -182,7 +182,7 @@ msgstr "All opmaakt Finstern oplisten"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
+msgid "ChoutesOS Desktop"
 msgstr ""
 
 #~ msgid "On all desktops"

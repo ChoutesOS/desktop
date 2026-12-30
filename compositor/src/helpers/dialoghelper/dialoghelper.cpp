@@ -45,7 +45,7 @@ int main(int argc, char *argv[])
                                        i18n("Time of user action causing termination"), i18n("time"));
     QCommandLineOption messageOption(QStringLiteral("message"), i18n("The message to show (fullscreen, noborder)"), QStringLiteral("message"));
     QCommandLineParser parser;
-    parser.setApplicationDescription(i18n("KWin helper utility"));
+    parser.setApplicationDescription(i18n("ChoutesOS helper utility"));
     parser.addHelpOption();
     parser.addVersionOption();
 

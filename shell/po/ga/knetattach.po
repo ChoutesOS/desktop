@@ -203,8 +203,8 @@ msgstr "&Criptigh"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Treoraí Líonra KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Treoraí Líonra ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

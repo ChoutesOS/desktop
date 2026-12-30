@@ -88,21 +88,21 @@ msgstr "Laiko limitas, sekundėmis"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
-"Šis įrankis jums leidžia nustatyti dabartiniam Plasma seansui pelės rodyklės "
+"Šis įrankis jums leidžia nustatyti dabartiniam ChoutesOS seansui pelės rodyklės "
 "apipavidalinimą ir padeda išvengti ir nenustatyti neprieinamo ar jau "
 "nustatyto pelės rodyklės apipavidalinimo."
 
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
-"Pelės rodyklės apipavidalinimo, kurį norite nustatyti dabartiniam Plasma "
+"Pelės rodyklės apipavidalinimo, kurį norite nustatyti dabartiniam ChoutesOS "
 "seansui, pavadinimas (perduodant visą kelią, bus naudojama tik paskutinė "
 "kelio dalis)"
 
@@ -122,29 +122,29 @@ msgstr "Naudoti konkretų dydį, o ne numatytąjį apipavidalinimo dydį"
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
-"Užklaustas apipavidalinimas „%1“ jau yra nustatytas kaip dabartinio Plasma "
+"Užklaustas apipavidalinimas „%1“ jau yra nustatytas kaip dabartinio ChoutesOS "
 "seanso apipavidalinimas."
 
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
-"Dabartiniam Plasma seansui sėkmingai pritaikytas pelės rodyklės "
+"Dabartiniam ChoutesOS seansui sėkmingai pritaikytas pelės rodyklės "
 "apipavidalinimas %1"
 
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
 "Tam, kad būtų tinkamai atvaizduojamas naujai pritaikytas pelės rodyklės "
-"apipavidalinimas, reikia paleisti Plasma seansą iš naujo."
+"apipavidalinimas, reikia paleisti ChoutesOS seansą iš naujo."
 
 #: plasma-apply-cursortheme.cpp:89
 #, kde-format
@@ -162,8 +162,8 @@ msgstr "Savo sistemoje turite šiuos pelės rodyklės apipavidalinimus:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(Dabartinis šio Plasma seanso apipavidalinimas)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(Dabartinis šio ChoutesOS seanso apipavidalinimas)"
 
 #: ui/Delegate.qml:48
 #, kde-format

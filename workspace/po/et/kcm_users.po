@@ -467,8 +467,8 @@ msgstr "Helesinine meri"
 #, fuzzy, kde-format
 #| msgid "Plasma Blue"
 msgctxt "@item:intable"
-msgid "Plasma Blue"
-msgstr "Plasma sinine"
+msgid "ChoutesOS Blue"
+msgstr "ChoutesOS sinine"
 
 #: src/ui/PicturesSheet.qml:39
 #, fuzzy, kde-format

@@ -39,62 +39,62 @@ msgstr "Configura el connector d'accions del ratolí"
 #: desktopview.cpp:206
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "Plasma de KDE 6.0 Dev"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "ChoutesOS 6.0 Dev"
 
 #: desktopview.cpp:209
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "Plasma de KDE 6.0 Alpha"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "ChoutesOS 6.0 Alpha"
 
 #: desktopview.cpp:212
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "Plasma de KDE 6.0 Beta 1"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "ChoutesOS 6.0 Beta 1"
 
 #: desktopview.cpp:215
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "Plasma de KDE 6.0 Beta 2"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "ChoutesOS 6.0 Beta 2"
 
 #: desktopview.cpp:218
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "Plasma de KDE 6.0 RC1"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "ChoutesOS 6.0 RC1"
 
 #: desktopview.cpp:221
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "Plasma de KDE 6.0 RC2"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "ChoutesOS 6.0 RC2"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "Plasma de KDE %1 dev"
+msgid "ChoutesOS %1 Dev"
+msgstr "ChoutesOS %1 dev"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "Plasma de KDE %1 beta"
+msgid "ChoutesOS %1 Beta"
+msgstr "ChoutesOS %1 beta"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
-msgstr "Plasma de KDE %1 beta %2"
+msgid "ChoutesOS %1 Beta %2"
+msgstr "ChoutesOS %1 beta %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "Plasma de KDE %1"
+msgid "ChoutesOS %1"
+msgstr "ChoutesOS %1"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -105,8 +105,8 @@ msgstr "Visiteu bugs.kde.org per a informar de problemes"
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
-msgstr "Copia la versió de Plasma"
+msgid "Copy ChoutesOS Version"
+msgstr "Copia la versió de ChoutesOS"
 
 #: desktopview.cpp:278
 #, kde-format
@@ -164,8 +164,8 @@ msgstr "Ix del mode edició"
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
-msgstr "Intèrpret d'ordres de Plasma"
+msgid "ChoutesOS Shell"
+msgstr "Intèrpret d'ordres de ChoutesOS"
 
 #: main.cpp:139
 #, kde-format
@@ -176,7 +176,7 @@ msgstr "Habilita el depurador de JavaScript de QML"
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr ""
-"No reiniciar automàticament l'intèrpret d'ordres de Plasma després d'una "
+"No reiniciar automàticament l'intèrpret d'ordres de ChoutesOS després d'una "
 "fallada"
 
 #: main.cpp:145
@@ -196,17 +196,17 @@ msgstr "Llista les opcions disponibles per als comentaris dels usuaris"
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
-msgstr "Ha fallat mentre s'iniciava Plasma"
+msgid "ChoutesOS Failed To Start"
+msgstr "Ha fallat mentre s'iniciava ChoutesOS"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
-"Plasma és incapaç d'iniciar-se, atés que no ha pogut utilitzar correctament "
+"ChoutesOS és incapaç d'iniciar-se, atés que no ha pogut utilitzar correctament "
 "OpenGL 2 o el programari alternatiu.\n"
 "Comproveu que els controladors gràfics estan configurats correctament."
 

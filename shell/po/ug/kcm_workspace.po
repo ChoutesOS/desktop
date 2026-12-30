@@ -37,14 +37,14 @@ msgstr "قايتا قوزغات"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Plasma نىڭ كۆرسىتىشىگە يول قويىدۇ:"
+msgid "Allow ChoutesOS to show:"
+msgstr "ChoutesOS نىڭ كۆرسىتىشىگە يول قويىدۇ:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -56,12 +56,12 @@ msgstr "كۆزنەكچە ۋە ئەپچە كۆرسەتمىسى"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"نۇر بەلگىسى بارلىق Plasma كۆزنەكچە ۋە ئۈستەلئۈستى ئەپچە ئۈستىگە "
+"نۇر بەلگىسى بارلىق ChoutesOS كۆزنەكچە ۋە ئۈستەلئۈستى ئەپچە ئۈستىگە "
 "توغرىلانغاندا بايان خاراكتېرلىك كۆرسەتمە كۆرسىتىشكە يول قويىدۇ. نىشانلىغۇچ "
 "يەككە توپچە ۋە باشقا ئىشلەتكۈچى ئارايۈز ئېلېمېنتى ئۈستىگە توغرىلانغاندا "
 "كۆرسىتىدىغان كىچىك كۆرسەتمىگە بۇ تەڭشەك تەسىر كۆرسەتمەيدۇ."
@@ -78,10 +78,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"بارلىق Plasma ئەپچەنىڭ ئاۋاز مىقدارى، يورۇقلۇق دەرىجىسى ئۆزگەرگەندە ياكى "
+"بارلىق ChoutesOS ئەپچەنىڭ ئاۋاز مىقدارى، يورۇقلۇق دەرىجىسى ئۆزگەرگەندە ياكى "
 "ئاۋاز ئۈسكۈنىسى ئالماشقاندا ئېكراندا كۆزنەك قاڭقىتىشىغا يول قويىدۇ."
 
 #: ui/main.qml:88
@@ -385,9 +385,9 @@ msgstr "چوڭ كۆزنەكچە ۋە ئەپچە كۆرسەتمىسىنى كۆر�
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Plasma ئەپچەنىڭ نۇر بەلگىدە نىشانلانغاندا چوڭ كۆزنەكچە ۋە ئەپچە كۆرسەتمە "
+"ChoutesOS ئەپچەنىڭ نۇر بەلگىدە نىشانلانغاندا چوڭ كۆزنەكچە ۋە ئەپچە كۆرسەتمە "
 "ئۇچۇرىنى كۆرسىتىشكە يول قويىدۇ"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -400,10 +400,10 @@ msgstr "ھالەت ئۆزگىرىشىنى ئەكس ئەتتۈرىدىغان كى
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Plasma ئەپچەنىڭ يورۇقلۇق ياكى ئاۋازنىڭ ھالەت ئۆزگىرىشىنى ئەكس ئەتتۈرىدىغان "
+"ChoutesOS ئەپچەنىڭ يورۇقلۇق ياكى ئاۋازنىڭ ھالەت ئۆزگىرىشىنى ئەكس ئەتتۈرىدىغان "
 "كىچىك قاڭقىش كۆزنىكىنى كۆرسىتىشىگە يول قويىدۇ"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

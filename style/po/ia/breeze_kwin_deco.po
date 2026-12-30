@@ -19,18 +19,18 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
-msgstr "Nove exception - Preferentias de Breeze"
+msgid "New Exception - ChoutesOS Classic Settings"
+msgstr "Nove exception - Preferentias de ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
-msgstr "Modifica exception - Preferentias de Breeze"
+msgid "Edit Exception - ChoutesOS Classic Settings"
+msgstr "Modifica exception - Preferentias de ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
-msgstr "Demanda - Preferentias de Breeze"
+msgid "Question - ChoutesOS Classic Settings"
+msgstr "Demanda - Preferentias de ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:168
 #, kde-format
@@ -46,8 +46,8 @@ msgstr "Remove"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
-msgstr "Aviso - Preferentias de Breeze"
+msgid "Warning - ChoutesOS Classic Settings"
+msgstr "Aviso - Preferentias de ChoutesOS Classic"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format

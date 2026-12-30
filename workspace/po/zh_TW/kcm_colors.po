@@ -1149,20 +1149,20 @@ msgstr "焦點"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
-"此工具讓您能為目前 Plasma 工作階段設定配色方案，而不會意外套用無法使用或是已"
+"此工具讓您能為目前 ChoutesOS 工作階段設定配色方案，而不會意外套用無法使用或是已"
 "經設定的配色方案。"
 
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"您希望為目前 Plasma 工作階段設定的配色方案名稱（若輸入完整路徑，將只會使用它"
+"您希望為目前 ChoutesOS 工作階段設定的配色方案名稱（若輸入完整路徑，將只會使用它"
 "尾端的部分）"
 
 #: plasma-apply-colorscheme.cpp:47
@@ -1187,13 +1187,13 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
-msgstr "您要求設定的配色主題「%1」已經是目前 Plasma 工作階段的配色主題了。"
+"ChoutesOS session."
+msgstr "您要求設定的配色主題「%1」已經是目前 ChoutesOS 工作階段的配色主題了。"
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
-msgstr "成功套用配色方案 %1 到您目前的 Plasma 工作階段"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
+msgstr "成功套用配色方案 %1 到您目前的 ChoutesOS 工作階段"
 
 #: plasma-apply-colorscheme.cpp:114
 #, kde-format

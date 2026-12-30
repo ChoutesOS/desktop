@@ -227,7 +227,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "Tallenrast bi't Hoochfohren vun KDE"
+msgstr "Tallenrast bi't Hoochfohren vun ChoutesOS"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format

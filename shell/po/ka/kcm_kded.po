@@ -40,7 +40,7 @@ msgstr "სერვისის გაშვების შეცდომა.
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
 "KDE-ის სერვისების მმართველისთვის (kded6) შენახული ცვლილებების შესახებ "
 "შეტყობინების გაგზავნის შეცდომა: %1"

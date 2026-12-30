@@ -35,11 +35,11 @@ msgstr "Innéacsóir CV"
 msgctxt "@info inlinemessage"
 msgid ""
 "This will disable file searching in KRunner and launcher menus, and remove "
-"extended metadata display from all KDE applications."
+"extended metadata display from all ChoutesOS applications."
 msgstr ""
 "Cuirfidh sé seo cuardach comhad ar ceal i KRunner agus i roghchláir an "
 "lainseálaí, agus bainfidh sé taispeáint meiteashonraí leathnaithe ó gach "
-"feidhmchlár KDE."
+"feidhmchlár ChoutesOS."
 
 #: ui/main.qml:71
 #, kde-format

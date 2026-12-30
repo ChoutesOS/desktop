@@ -191,7 +191,7 @@ msgstr "एनक्रिप्शन उपयोग करू (&U)"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "केडीई नेटवर्क विजार्ड"
 
 #: main.cpp:25

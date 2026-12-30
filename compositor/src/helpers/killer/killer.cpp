@@ -143,7 +143,7 @@ int main(int argc, char *argv[])
     QCommandLineOption timestampOption(QStringLiteral("timestamp"),
                                        i18n("Time of user action causing termination"), i18n("time"));
     QCommandLineParser parser;
-    parser.setApplicationDescription(i18n("KWin helper utility"));
+    parser.setApplicationDescription(i18n("ChoutesOS helper utility"));
     parser.addHelpOption();
     parser.addVersionOption();
 

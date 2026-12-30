@@ -322,11 +322,11 @@ msgstr "Toestaan gebruik als aanwijzer en toetsenbord"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Sta spelcontrollers toe te werken als aanwijzers en toetsenbordapparaten in "
-"Plasma en niet-spel toepassingen.<nl/><nl/>Spellen kunnen altijd de "
+"ChoutesOS en niet-spel toepassingen.<nl/><nl/>Spellen kunnen altijd de "
 "controller gebruiken."
 
 #: ui/main.qml:51

@@ -44,13 +44,13 @@ msgstr "Re-démarrer"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr "Permettre à plasma d'afficher :"
 
 #: ui/main.qml:52
@@ -63,12 +63,12 @@ msgstr "Info-bulles des panneaux et des composants graphiques"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Permet à tous les panneaux et composants graphiques de bureau de Plasma "
+"Permet à tous les panneaux et composants graphiques de bureau de ChoutesOS "
 "d'afficher des info-bulles plus précises lorsque celles-ci sont survolés par "
 "le pointeur. Ce paramètre n'a aucun effet sur les petites info-bulles "
 "affichées lorsque du survol des boutons individuels et d'autres éléments de "
@@ -85,10 +85,10 @@ msgstr "Infobulles en incrustation vidéo (OSD) pour les modifications d'état"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Permet à tous les composants graphique de Plasma d'afficher des infobulles "
+"Permet à tous les composants graphique de ChoutesOS d'afficher des infobulles "
 "en incrustation vidéo (OSD) pour des modifications telles que le volume, le "
 "niveau de luminosité ou le changement de périphérique audio."
 
@@ -403,9 +403,9 @@ msgstr ""
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Autoriser les composants graphiques de Plasma à afficher de grandes info-"
+"Autoriser les composants graphiques de ChoutesOS à afficher de grandes info-"
 "bulles de panneaux et de composants graphiques lors de leur survol"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -418,10 +418,10 @@ msgstr "Affiche de petites info-bulles lors de changements d'état"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Autoriser les composants graphiques de Plasma à afficher de petites info-"
+"Autoriser les composants graphiques de ChoutesOS à afficher de petites info-"
 "bulles lors de changements d'état comme avec la luminosité ou le volume"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

@@ -96,12 +96,12 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
 "Denumirea tematicii cu decorație de fereastră pe care doriți s-o stabiliți "
-"pentru KWin. Transmiterea unei căi complete va duce la încercarea de a găsi "
+"pentru ChoutesOS. Transmiterea unei căi complete va duce la încercarea de a găsi "
 "o tematică în acel dosar, apoi aplicarea aceleia dacă poate fi dedusă."
 
 #: kwin-applywindowdecoration.cpp:36
@@ -113,10 +113,10 @@ msgstr "Arată toate tematicile disponibile în sistem (și care e cea actuală)
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"%1 a fost rezolvat la tematica Aurorae KWin „%2” și se va încerca stabilirea "
+"%1 a fost rezolvat la tematica Aurorae ChoutesOS „%2” și se va încerca stabilirea "
 "acesteia ca tematică actuală."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -140,9 +140,9 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr ""
-"Tematica pentru indicator %1 a fost aplicată cu succes la sesiunea Plasma "
+"Tematica pentru indicator %1 a fost aplicată cu succes la sesiunea ChoutesOS "
 "actuală"
 
 #: kwin-applywindowdecoration.cpp:105
@@ -165,9 +165,9 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
 msgstr ""
-"Aveți următoarele tematici pentru decorații de fereastră KWin în sistem:"
+"Aveți următoarele tematici pentru decorații de fereastră ChoutesOS în sistem:"
 
 #: ui/Buttons.qml:85
 #, kde-format

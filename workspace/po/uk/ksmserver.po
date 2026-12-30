@@ -59,7 +59,7 @@ msgstr "Немає доступу на читання до «%1»."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Під час спроби запустити Плазму виявлено таку проблему\n"
 "зі встановленими компонентами:"
@@ -78,7 +78,7 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
 "Надійний менеджер сеансів Плазми, який вміє спілкуватися стандартним \n"

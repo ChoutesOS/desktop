@@ -216,37 +216,37 @@ msgstr "Bilinmeyen Uygulamacık"
 #: plasmaquick/appletquickitem.cpp:575
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Bu araç takımı Plasma’nın bilinmeyen eski bir sürümü için yazılmış ve Plasma "
+"Bu araç takımı ChoutesOS’nın bilinmeyen eski bir sürümü için yazılmış ve ChoutesOS "
 "%1 ile uyumlu değil. Güncel bir sürüm için araç takımının yazarıyla "
 "iletişime geçin."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "%1, Plasma %2 ile uyumlu değil"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1, ChoutesOS %2 ile uyumlu değil"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Bu araç takımı Plasma %1 için yazıldı ve Plasma %2 ile uyumlu değil. Güncel "
+"Bu araç takımı ChoutesOS %1 için yazıldı ve ChoutesOS %2 ile uyumlu değil. Güncel "
 "bir sürüm için araç takımının yazarıyla iletişime geçin."
 
 #: plasmaquick/appletquickitem.cpp:588
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Bu araç takımı Plasma %1 için yazıldı ve Plasma %2 ile uyumlu değil. Araç "
-"takımını kullanmak için lütfen Plasma’yı güncelleyin."
+"Bu araç takımı ChoutesOS %1 için yazıldı ve ChoutesOS %2 ile uyumlu değil. Araç "
+"takımını kullanmak için lütfen ChoutesOS’yı güncelleyin."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
 #, kde-format
@@ -291,13 +291,13 @@ msgstr "%1 yüklenirken bir sorun oluştu. Lütfen kurulumunuzu denetleyin."
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
-msgstr "Plasma Başlatılırken Hata"
+msgid "Error Starting ChoutesOS"
+msgstr "ChoutesOS Başlatılırken Hata"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Plasma Paketi"
+msgid "ChoutesOS Package"
+msgstr "ChoutesOS Paketi"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

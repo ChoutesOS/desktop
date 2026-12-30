@@ -20,18 +20,18 @@ msgstr ""
 
 #: config/breezeexceptionlistwidget.cpp:88
 #, kde-format
-msgid "New Exception - Breeze Settings"
-msgstr "Jauns izņēmums — „Breeze“ iestatījumi"
+msgid "New Exception - ChoutesOS Classic Settings"
+msgstr "Jauns izņēmums — „ChoutesOS Classic“ iestatījumi"
 
 #: config/breezeexceptionlistwidget.cpp:136
 #, kde-format
-msgid "Edit Exception - Breeze Settings"
-msgstr "Rediģēt izņēmumu — „Breeze“ iestatījumi"
+msgid "Edit Exception - ChoutesOS Classic Settings"
+msgstr "Rediģēt izņēmumu — „ChoutesOS Classic“ iestatījumi"
 
 #: config/breezeexceptionlistwidget.cpp:167
 #, kde-format
-msgid "Question - Breeze Settings"
-msgstr "Jautājums — „Breeze“ iestatījumi"
+msgid "Question - ChoutesOS Classic Settings"
+msgstr "Jautājums — „ChoutesOS Classic“ iestatījumi"
 
 #: config/breezeexceptionlistwidget.cpp:168
 #, kde-format
@@ -47,8 +47,8 @@ msgstr "Noņemt"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format
-msgid "Warning - Breeze Settings"
-msgstr "Uzmanību — „Breeze“ iestatījumi"
+msgid "Warning - ChoutesOS Classic Settings"
+msgstr "Uzmanību — „ChoutesOS Classic“ iestatījumi"
 
 #: config/breezeexceptionlistwidget.cpp:300
 #, kde-format

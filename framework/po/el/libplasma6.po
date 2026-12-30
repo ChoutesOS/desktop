@@ -218,19 +218,19 @@ msgstr "Άγνωστη μικροεφαρμογή"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Αυτό το συστατικό γράφτηκε για μια άγνωστη παλαιότερη έκδοση του Plasma και "
-"δεν είναι συμβατό με το Plasma %1. Παρακαλούμε επικοινωνήστε με τον "
+"Αυτό το συστατικό γράφτηκε για μια άγνωστη παλαιότερη έκδοση του ChoutesOS και "
+"δεν είναι συμβατό με το ChoutesOS %1. Παρακαλούμε επικοινωνήστε με τον "
 "συγγραφέα του συστατικού για μια ενημερωμένη έκδοση."
 
 #: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
 #: plasmaquick/appletquickitem.cpp:591
 #, kde-format
-msgid "%1 is not compatible with Plasma %2"
-msgstr "Το %1 δεν είναι συμβατό με το Plasma %2"
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "Το %1 δεν είναι συμβατό με το ChoutesOS %2"
 
 #: plasmaquick/appletquickitem.cpp:582
 #, fuzzy, kde-format
@@ -238,11 +238,11 @@ msgstr "Το %1 δεν είναι συμβατό με το Plasma %2"
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Αυτό το συστατικό γράφτηκε για το Plasma %1 και δεν είναι συμβατό με το "
-"Plasma %2. Παρακαλούμε επικοινωνήστε με τον δημιουργό του συστατικού για μια "
+"Αυτό το συστατικό γράφτηκε για το ChoutesOS %1 και δεν είναι συμβατό με το "
+"ChoutesOS %2. Παρακαλούμε επικοινωνήστε με τον δημιουργό του συστατικού για μια "
 "ενημερωμένη έκδοση."
 
 #: plasmaquick/appletquickitem.cpp:588
@@ -251,11 +251,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Αυτό το συστατικό γράφτηκε για το Plasma %1 και δεν είναι συμβατό με το "
-"Plasma %2. Παρακαλούμε ενημερώστε το Plasma για να χρησιμοποιήσετε το "
+"Αυτό το συστατικό γράφτηκε για το ChoutesOS %1 και δεν είναι συμβατό με το "
+"ChoutesOS %2. Παρακαλούμε ενημερώστε το ChoutesOS για να χρησιμοποιήσετε το "
 "συστατικό."
 
 #: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
@@ -300,13 +300,13 @@ msgstr ""
 
 #: plasmaquick/containmentview.cpp:327
 #, kde-format
-msgid "Error Starting Plasma"
+msgid "Error Starting ChoutesOS"
 msgstr ""
 
 #: plasmaquick/plasmoid/containmentitem.cpp:574
 #, kde-format
-msgid "Plasma Package"
-msgstr "Πακέτο Plasma"
+msgid "ChoutesOS Package"
+msgstr "Πακέτο ChoutesOS"
 
 #: plasmaquick/plasmoid/containmentitem.cpp:578
 #, kde-format

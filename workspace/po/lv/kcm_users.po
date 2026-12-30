@@ -496,7 +496,7 @@ msgstr "Vēss zaļganzilais"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
+msgid "ChoutesOS Blue"
 msgstr "Plazmas zils"
 
 #: src/ui/PicturesSheet.qml:39

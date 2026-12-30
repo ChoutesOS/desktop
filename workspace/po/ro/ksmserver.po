@@ -54,9 +54,9 @@ msgstr "Lipsește accesul de citire în „%1”."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
-"La pornirea Plasma a fost depistată următoarea\n"
+"La pornirea ChoutesOS a fost depistată următoarea\n"
 "problemă cu instalarea:"
 
 #: main.cpp:87
@@ -73,10 +73,10 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"Un gestionar de sesiune Plasma care comunică prin\n"
+"Un gestionar de sesiune ChoutesOS care comunică prin\n"
 "protocolul standard de gestiune a sesiunii X11R6 (XSMP)."
 
 #: main.cpp:115

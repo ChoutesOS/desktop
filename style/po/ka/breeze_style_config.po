@@ -20,8 +20,8 @@ msgstr ""
 
 #: main.cpp:25 main.cpp:29
 #, kde-format
-msgid "Breeze Settings"
-msgstr "Breeze -ის მორგება"
+msgid "ChoutesOS Classic Settings"
+msgstr "ChoutesOS Classic -ის მორგება"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: ui/breezestyleconfig.ui:39

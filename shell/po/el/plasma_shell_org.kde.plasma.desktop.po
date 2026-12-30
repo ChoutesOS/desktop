@@ -579,8 +579,8 @@ msgstr "Αδιαφάνεια"
 #: contents/configuration/PanelConfiguration.qml:465
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "The current Plasma style does not support opacity options."
-msgstr "Το τρέχον στυλ Plasma δεν υποστηρίζει επιλογές αδιαφάνειας."
+msgid "The current ChoutesOS style does not support opacity options."
+msgstr "Το τρέχον στυλ ChoutesOS δεν υποστηρίζει επιλογές αδιαφάνειας."
 
 #: contents/configuration/PanelConfiguration.qml:487
 #, kde-format

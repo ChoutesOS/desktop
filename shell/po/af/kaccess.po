@@ -32,7 +32,7 @@ msgstr "frix@expertron.co.za, juanita.franz@vr-web.de, kobusv@therugby.co.za"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "KDE Toegang Gereedskap"
+msgstr "ChoutesOS Toegang Gereedskap"
 
 #: main.cpp:44
 #, kde-format

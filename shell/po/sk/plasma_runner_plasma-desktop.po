@@ -32,9 +32,9 @@ msgstr "wm konzola"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
-msgstr "Otvorí interaktívnu konzolu plochy Plasma s cestou k skriptu na disku."
+msgstr "Otvorí interaktívnu konzolu plochy ChoutesOS s cestou k skriptu na disku."
 
 #: plasma-desktop-runner.cpp:29
 #, kde-format
@@ -45,8 +45,8 @@ msgstr "konzola plochy :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
-msgstr "Otvorí interaktívnu konzolu KWin s cestou k súboru skriptu na disku."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
+msgstr "Otvorí interaktívnu konzolu ChoutesOS s cestou k súboru skriptu na disku."
 
 #: plasma-desktop-runner.cpp:32
 #, kde-format
@@ -56,10 +56,10 @@ msgstr "wm konzola :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Otvoriť interaktívnu konzolu plochy Plasma"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "Otvoriť interaktívnu konzolu plochy ChoutesOS"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
-msgstr "Otvoriť interaktívnu konzolu KWin"
+msgid "Open ChoutesOS interactive console"
+msgstr "Otvoriť interaktívnu konzolu ChoutesOS"

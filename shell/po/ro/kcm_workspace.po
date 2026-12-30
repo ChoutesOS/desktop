@@ -37,14 +37,14 @@ msgstr "Repornește"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "Permite Plasma să arate:"
+msgid "Allow ChoutesOS to show:"
+msgstr "Permite ChoutesOS să arate:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -56,12 +56,12 @@ msgstr "Indicii pentru panou și controale grafice"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Permite tuturor controalelor grafice Plasma pentru panou și birou să arate "
+"Permite tuturor controalelor grafice ChoutesOS pentru panou și birou să arate "
 "indicii descriptive la planarea cu indicatorul. Această opțiune nu are "
 "niciun efect asupra indiciilor mici afișate la planarea peste butoane "
 "individuale și alte elemente ale interfeței cu utilizatorul."
@@ -77,10 +77,10 @@ msgstr "Indicii plutitoare la schimbarea stării"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Permite controalelor grafice Plasma să arate indicii plutitoare (OSD) pentru "
+"Permite controalelor grafice ChoutesOS să arate indicii plutitoare (OSD) pentru "
 "schimbările volumului, nivelului de luminozitate, sau a dispozitivului sonor."
 
 #: ui/main.qml:88
@@ -384,8 +384,8 @@ msgstr "Arată indicii mari pentru panouri și controale"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
-msgstr "Permite controalelor grafice Plasma să afișeze indicii mari la planare"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
+msgstr "Permite controalelor grafice ChoutesOS să afișeze indicii mari la planare"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
 #: workspaceoptions_plasmasettings.kcfg:16
@@ -397,10 +397,10 @@ msgstr "Arată indicii mici pentru schimbări de stare"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Permite controalelor grafice Plasma să afișeze indicii mici pentru schimbări "
+"Permite controalelor grafice ChoutesOS să afișeze indicii mici pentru schimbări "
 "de stare ca luminozitatea și volumul"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

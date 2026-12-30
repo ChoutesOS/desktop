@@ -33,7 +33,7 @@ msgstr "donga.nb@gmail.com, drrider@gmail.com"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "เครื่องมือปรับแต่งการช่วยใช้งานของ KDE"
+msgstr "เครื่องมือปรับแต่งการช่วยใช้งานของ ChoutesOS"
 
 #: main.cpp:44
 #, kde-format

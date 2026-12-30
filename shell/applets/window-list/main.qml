@@ -355,7 +355,7 @@ PlasmoidItem {
                 return tasksModel.data(tasksModel.activeTask, TaskManager.AbstractTasksModel.AppName) ||
                        tasksModel.data(tasksModel.activeTask, 0 /* display name, window title if app name not present */)
             } else {
-                return i18nc("@title:window title shown e.g. for desktop and expanded widgets", "Plasma Desktop")
+                return i18nc("@title:window title shown e.g. for desktop and expanded widgets", "ChoutesOS Desktop")
             }
 
             iconSource: if (root.lastActiveTaskIcon) {

@@ -85,7 +85,7 @@ msgstr "Zeitüberschreitung in Sekunden"
 #: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
@@ -96,7 +96,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
 "Der Name des Mauszeiger-Designs, das Sie für die aktuelle Plasma-Sitzung "
@@ -120,7 +120,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
 "Das gewählte Design „%1“ wird bereits für die aktuelle Plasma-Sitzung "
@@ -129,7 +129,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
 "Das Mauszeiger-Design „%1“ wurde erfolgreich für die aktuelle Plasma-Sitzung "
@@ -138,7 +138,7 @@ msgstr ""
 #: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
 "Die Plasma-Sitzung muss neu gestartet werden, damit das gerade übernommene "
@@ -160,7 +160,7 @@ msgstr "Sie haben die folgenden Mauszeiger-Designs auf Ihrem System:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
+msgid "(Current theme for this ChoutesOS session)"
 msgstr "(Aktuelles Design dieser Plasma-Sitzung)"
 
 #: ui/Delegate.qml:48

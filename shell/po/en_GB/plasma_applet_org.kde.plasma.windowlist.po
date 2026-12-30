@@ -184,8 +184,8 @@ msgstr "Show list of opened windows"
 #, fuzzy, kde-format
 #| msgid "Plasma Desktop"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma Desktop"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS Desktop"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Show active application's name on Panel button"

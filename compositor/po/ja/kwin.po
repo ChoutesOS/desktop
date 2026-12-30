@@ -55,8 +55,8 @@ msgstr "右 Ctrl でポインタをキャプチャします"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland コンポジター %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland コンポジター %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -80,8 +80,8 @@ msgstr "右 Ctrl で入力をキャプチャします"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland コンポジター"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland コンポジター"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1293,8 +1293,8 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin ヘルパーユーティリティ"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS ヘルパーユーティリティ"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1523,13 +1523,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE ウィンドウマネージャ"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS ウィンドウマネージャ"
 
 #: main.cpp:182
 #, fuzzy, kde-format
@@ -1691,8 +1691,8 @@ msgstr "ロケール情報を抽出する際、ユーザー設定よりも local
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "KWin が開始する入力メゾット"
+msgid "Input method that ChoutesOS starts."
+msgstr "ChoutesOS が開始する入力メゾット"
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1716,8 +1716,8 @@ msgstr "KActivities の統合を無効化"
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
-msgstr "KWin が開始したセッションアプリが閉じたら終了する"
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
+msgstr "ChoutesOS が開始したセッションアプリが閉じたら終了する"
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4408,7 +4408,7 @@ msgstr ""
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4418,7 +4418,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"KWin サポート情報\n"
+"ChoutesOS サポート情報\n"
 "以下の情報は https://discuss.kde.org などでサポートを依頼する際に使用するため"
 "のものです。\n"
 "この情報には現在実行中のインスタンスに関する情報、使用されているオプション"

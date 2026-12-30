@@ -35,10 +35,10 @@ msgstr "langų tvarkytuvės pultas"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
-"Atverti interaktyvų Plasma darbalaukio pultą su keliu į diske esantį "
+"Atverti interaktyvų ChoutesOS darbalaukio pultą su keliu į diske esantį "
 "scenarijų."
 
 #: plasma-desktop-runner.cpp:29
@@ -50,8 +50,8 @@ msgstr "darbalaukio pultas :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
-msgstr "Atveria interaktyvų KWin pultą su keliu į diske esantį scenarijų."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
+msgstr "Atveria interaktyvų ChoutesOS pultą su keliu į diske esantį scenarijų."
 
 #: plasma-desktop-runner.cpp:32
 #, kde-format
@@ -61,10 +61,10 @@ msgstr "langų tvarkytuvės pultas :q:."
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Atverti interaktyvų Plasma darbalaukio pultą"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "Atverti interaktyvų ChoutesOS darbalaukio pultą"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
-msgstr "Atverti interaktyvų KWin pultą"
+msgid "Open ChoutesOS interactive console"
+msgstr "Atverti interaktyvų ChoutesOS pultą"

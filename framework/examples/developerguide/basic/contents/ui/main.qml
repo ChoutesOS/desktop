@@ -29,7 +29,7 @@ Item {
         // A title on top
         Kirigami.Heading {
             level: 1 // from 1 to 5; level 1 is the size used for titles
-            text: i18n("Hello Plasma World!")
+            text: i18n("Hello ChoutesOS World!")
         }
 
         // The central area is a rectangle

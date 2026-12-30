@@ -194,7 +194,7 @@ msgstr "&மறையாக்கத்தைப் பயன்படுத்�
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "கே.டி.யீ. பிணைய உதவிநிரல்"
 
 #: main.cpp:25

@@ -32,7 +32,7 @@ msgstr "(C) 2019 Aleix Pol i Gonzalez"
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE 中国, DuckSoft, Guo Yunhe, Magsom, Tyson Tan"
+msgstr "ChoutesOS 中国, DuckSoft, Guo Yunhe, Magsom, Tyson Tan"
 
 #: app/emojier.cpp:49
 #, kde-format

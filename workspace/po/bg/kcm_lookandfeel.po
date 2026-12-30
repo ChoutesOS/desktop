@@ -128,7 +128,7 @@ msgstr "Предотвратяване на деактивирането на а
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "Възстановяване на стандартни настройки"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -249,10 +249,10 @@ msgstr "Запазване на текущата тема"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Настоящият външен вид и настройките на темата на Plasma ще бъдат запазени в "
+"Настоящият външен вид и настройките на темата на ChoutesOS ще бъдат запазени в "
 "нова глобална тема."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -373,8 +373,8 @@ msgstr "Икони"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Стил на Plasma"
+msgid "ChoutesOS Style"
+msgstr "Стил на ChoutesOS"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

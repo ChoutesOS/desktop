@@ -323,11 +323,11 @@ msgstr "Ceadaigh úsáid mar phointeoir agus méarchlár"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Lig do rialtóirí cluiche gníomhú mar ghléasanna pointeora agus méarchláir i "
-"Plasma agus i bhfeidhmchláir neamhchluiche.<nl/><nl/>Is féidir le cluichí an "
+"ChoutesOS agus i bhfeidhmchláir neamhchluiche.<nl/><nl/>Is féidir le cluichí an "
 "rialtóir a úsáid i gcónaí."
 
 #: ui/main.qml:51

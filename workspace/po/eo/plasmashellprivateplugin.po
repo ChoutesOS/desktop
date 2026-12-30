@@ -198,12 +198,12 @@ msgstr "Filtriloj"
 #| "compatible with Plasma %1. Please contact the widget's author for an "
 #| "updated version."
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Ĉi tiu Fenestraĵo estis skribita por nekonata pli malnova versio de Plasma "
-"kaj ne estas kongrua kun Plasma %1. Bonvolu kontakti la aŭtoron de la "
+"Ĉi tiu Fenestraĵo estis skribita por nekonata pli malnova versio de ChoutesOS "
+"kaj ne estas kongrua kun ChoutesOS %1. Bonvolu kontakti la aŭtoron de la "
 "fenestraĵo pri ĝisdatigita versio."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
@@ -212,11 +212,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please contact the widget's author for an updated version."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Ĉi tiu Fenestraĵo estis skribita por Plasma %1 kaj ne estas kongrua kun "
-"Plasma %2. Bonvolu kontakti la aŭtoron de la fenestraĵo pri ĝisdatigita "
+"Ĉi tiu Fenestraĵo estis skribita por ChoutesOS %1 kaj ne estas kongrua kun "
+"ChoutesOS %2. Bonvolu kontakti la aŭtoron de la fenestraĵo pri ĝisdatigita "
 "versio."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
@@ -225,11 +225,11 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with Plasma "
 #| "%2. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Ĉi tiu Fenestraĵo estis skribita por Plasma %1 kaj ne estas kongrua kun "
-"Plasma %2. Bonvolu kontakti la aŭtoron de la fenestraĵo pri ĝisdatigita "
+"Ĉi tiu Fenestraĵo estis skribita por ChoutesOS %1 kaj ne estas kongrua kun "
+"ChoutesOS %2. Bonvolu kontakti la aŭtoron de la fenestraĵo pri ĝisdatigita "
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, fuzzy, kde-format
@@ -237,12 +237,12 @@ msgstr ""
 #| "This Widget was written for Plasma %1 and is not compatible with the "
 #| "latest version of Plasma. Please update Plasma in order to use the widget."
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Ĉi tiu Fenestraĵo estis skribita por Plasma %1 kaj ne estas kongrua kun la "
-"plej lasta versio de Plasma. Bonvolu ĝisdatigi Plasma por uzi la fenestraĵon."
+"Ĉi tiu Fenestraĵo estis skribita por ChoutesOS %1 kaj ne estas kongrua kun la "
+"plej lasta versio de ChoutesOS. Bonvolu ĝisdatigi ChoutesOS por uzi la fenestraĵon."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -396,7 +396,7 @@ msgstr "Kategorioj:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
+msgid "Download New ChoutesOS Widgets"
 msgstr "Elŝuti Novajn Plasma-Fenestraĵojn"
 
 #: shellprivate/widgetexplorer.cpp:245

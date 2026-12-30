@@ -44,9 +44,9 @@ msgstr "Ezin izan da zerbitzua abiarazi."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Ezin izan zaio KDE Zerbitzu-kudeatzaileari (kded6) gordetako aldaketen berri "
+"Ezin izan zaio ChoutesOS Zerbitzu-kudeatzaileari (kded6) gordetako aldaketen berri "
 "eman: %1"
 
 #: ui/main.qml:48

@@ -40,13 +40,13 @@ msgstr "Ponovni zagon"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr "Dovoli Plasmi prikaz:"
 
 #: ui/main.qml:52
@@ -59,7 +59,7 @@ msgstr "Namigov za plošče in gradnike"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -80,7 +80,7 @@ msgstr "Prikaz pojavnih oken na zaslonu za spremembe stanja"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "Omogoča vsem gradnikom Plasme prikaz pojavnih oken na zaslonu (OSD) za "
@@ -392,9 +392,9 @@ msgstr "Prikaži veliko ploščo in opise orodij gradnikov"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Dovoli gradnikom Plasma, da prikažejo veliko ploščo in opise orodij "
+"Dovoli gradnikom ChoutesOS, da prikažejo veliko ploščo in opise orodij "
 "gradnikov ob lebdenju nad njimi"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -407,7 +407,7 @@ msgstr "Prikaži majhna pojavna okna za spremembe stanja"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "Dovoli gradnikom Plasme, da prikažejo majhna pojavna okna za spremembe "

@@ -35,7 +35,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "צוות התרגום של KDE ישראל"
+msgstr "צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -103,7 +103,7 @@ msgstr "האם להחיל צבע משני מתמונת הרקע"
 #: editor/kcolorschemeeditor.cpp:23
 #, kde-format
 msgid "KColorSchemeEditor"
-msgstr "עורך ערכות צבעים של KDE"
+msgstr "עורך ערכות צבעים של ChoutesOS"
 
 #: editor/kcolorschemeeditor.cpp:25
 #, kde-format
@@ -1156,7 +1156,7 @@ msgstr "ממוקד"
 #: plasma-apply-colorscheme.cpp:40
 #, kde-format
 msgid ""
-"This tool allows you to set the color scheme for the current Plasma session, "
+"This tool allows you to set the color scheme for the current ChoutesOS session, "
 "without accidentally setting it to one that is either not available, or "
 "which is already set."
 msgstr ""
@@ -1166,7 +1166,7 @@ msgstr ""
 #: plasma-apply-colorscheme.cpp:44
 #, kde-format
 msgid ""
-"The name of the color scheme you wish to set for your current Plasma session "
+"The name of the color scheme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
 "שם ערכת הצבעים להגדרה בהפעלת הפלזמה הנוכחית שלך (העברת נתיב מלא תשתמש רק "
@@ -1194,13 +1194,13 @@ msgstr ""
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
 "ערכת העיצוב המבוקשת „%1” כבר מוגדרת בתור ערכת הנושא להפעלת הפלזמה הנוכחית."
 
 #: plasma-apply-colorscheme.cpp:112
 #, kde-format
-msgid "Successfully applied the color scheme %1 to your current Plasma session"
+msgid "Successfully applied the color scheme %1 to your current ChoutesOS session"
 msgstr "ערכת הצבעים %1 הוחלה בהצלחה על הפעלת הפלזמה הנוכחית שלך"
 
 #: plasma-apply-colorscheme.cpp:114

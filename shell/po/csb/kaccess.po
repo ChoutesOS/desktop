@@ -33,7 +33,7 @@ msgstr "mark@linuxcsb.org, michol@linuxcsb.org"
 #, fuzzy, kde-format
 #| msgid "KDE Accessibility Tool"
 msgid "Accessibility"
-msgstr "Nôrzãdze przistãpù KDE"
+msgstr "Nôrzãdze przistãpù ChoutesOS"
 
 #: main.cpp:44
 #, kde-format

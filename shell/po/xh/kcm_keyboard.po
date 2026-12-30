@@ -219,7 +219,7 @@ msgstr ""
 #, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "Numlock kuqaliso lwe KDE:"
+msgstr "Numlock kuqaliso lwe ChoutesOS:"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format
@@ -416,7 +416,7 @@ msgstr "Ubeko"
 #, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Keyboard Model"
-msgstr "Isixhobo Sebodi yezitshixo ye KDE"
+msgstr "Isixhobo Sebodi yezitshixo ye ChoutesOS"
 
 #: ui/main_phone.qml:72
 #, fuzzy, kde-format

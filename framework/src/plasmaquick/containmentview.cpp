@@ -324,7 +324,7 @@ void ContainmentView::setSource(const QUrl &url)
                            i18nc("Fatal error message: impossible to show panels or desktops",
                                  "There was a problem loading %1. Please check your installation.",
                                  url.toString()),
-                           i18n("Error Starting Plasma"));
+                           i18n("Error Starting ChoutesOS"));
         QCoreApplication::exit(EXIT_FAILURE);
         return;
     }

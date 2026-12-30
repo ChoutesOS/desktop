@@ -53,8 +53,8 @@ msgstr "Odomknutie zlyhalo"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "Uvítač pre zamykač obrazovky KDE pracovnej plochy Plasma"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Uvítač pre zamykač obrazovky ChoutesOS pracovnej plochy ChoutesOS"
 
 #: main.cpp:106
 #, kde-format

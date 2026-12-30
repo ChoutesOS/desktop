@@ -204,7 +204,7 @@ msgstr "&Uzi ĉifradon"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
+msgid "ChoutesOS Network Wizard"
 msgstr "KDE-reta asistilo"
 
 #: main.cpp:25

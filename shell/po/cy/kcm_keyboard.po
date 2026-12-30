@@ -221,7 +221,7 @@ msgstr ""
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr "Clo Rhifol wrth Gychwyn KDE:"
+msgstr "Clo Rhifol wrth Gychwyn ChoutesOS:"
 
 #: ui/main.qml:112
 #, fuzzy, kde-format
@@ -422,7 +422,7 @@ msgstr "Lao"
 #, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Keyboard Model"
-msgstr "Erfyn Allweddell KDE"
+msgstr "Erfyn Allweddell ChoutesOS"
 
 #: ui/main_phone.qml:72
 #, fuzzy, kde-format

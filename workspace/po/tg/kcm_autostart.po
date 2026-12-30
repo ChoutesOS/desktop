@@ -218,7 +218,7 @@ msgstr ""
 #, fuzzy, kde-format
 #| msgid "Pre-KDE startup"
 msgid "Pre-startup Scripts"
-msgstr "Танзимоти оғозии KDE"
+msgstr "Танзимоти оғозии ChoutesOS"
 
 #: ui/main.qml:204
 #, fuzzy, kde-format

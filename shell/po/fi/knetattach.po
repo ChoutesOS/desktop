@@ -203,8 +203,8 @@ msgstr "&Käytä salausta"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE:n opastettu verkkokansiotoiminto"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS:n opastettu verkkokansiotoiminto"
 
 #: main.cpp:25
 #, kde-format

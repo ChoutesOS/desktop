@@ -123,7 +123,7 @@ msgstr "--apply தனைப் பயன்படுத்தும்போத
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "பிளாஸ்மா பணிமேடையின் தளவமைப்பை இயல்பிருப்புக்கு மீட்டமை"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -244,7 +244,7 @@ msgstr "தற்போதைய தோற்றத்திட்டத்த�
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 "பிளாஸ்மாவின் தற்போதைய தோற்ற அமைப்புகள் புதிய பொதுவான தோற்றத்திட்டமாக சேமிக்கப்படும்"
@@ -367,7 +367,7 @@ msgstr "சின்னங்கள்"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "பிளாஸ்மா தோற்றத்திட்டம்"
 
 #: ui/MoreOptions.qml:75

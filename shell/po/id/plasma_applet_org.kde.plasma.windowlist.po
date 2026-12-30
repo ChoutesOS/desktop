@@ -188,8 +188,8 @@ msgstr "Tidak ada jendela yang dibuka"
 #, fuzzy, kde-format
 #| msgid "Plasma Desktop"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Desktop Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Desktop ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Tampilkan nama aplikasi yang aktif pada tombol Panel"

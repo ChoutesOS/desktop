@@ -19,14 +19,14 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
-msgstr "Nhập khẩu kịch bản KWin"
+msgid "Import ChoutesOS Script"
+msgstr "Nhập khẩu kịch bản ChoutesOS"
 
 #: module.cpp:53
 #, fuzzy, kde-format
 #| msgid "*.kwinscript|KWin scripts (*.kwinscript)"
-msgid "KWin Script (*.kwinscript)"
-msgstr "*.kwinscript|kịch bản KWin (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
+msgstr "*.kwinscript|kịch bản ChoutesOS (*.kwinscript)"
 
 #: module.cpp:65
 #, kde-format
@@ -46,8 +46,8 @@ msgstr "Kịch bản \"%1\" đã được nhập khẩu thành công."
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
-msgstr "Lỗi khi gỡ cài đặt kịch bản KWin: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
+msgstr "Lỗi khi gỡ cài đặt kịch bản ChoutesOS: %1"
 
 #: ui/main.qml:23
 #, fuzzy, kde-format

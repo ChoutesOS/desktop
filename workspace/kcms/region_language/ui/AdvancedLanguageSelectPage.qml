@@ -234,7 +234,7 @@ KCM.ScrollViewKCM {
                 visible: availableLanguagesList.count === 0
                 icon.name: "languages-symbolic"
                 text: i18nc("@info:placeholder", "This system does not include “%1”", searchField.text)
-                explanation: xi18nc("@info:usagetip", "Learn how to help <link url='%1'>translate KDE software into your language</link>.", "https://community.kde.org/Get_Involved/translation")
+                explanation: xi18nc("@info:usagetip", "Learn how to help <link url='%1'>translate ChoutesOS software into your language</link>.", "https://community.kde.org/Get_Involved/translation")
             }
         }
     }

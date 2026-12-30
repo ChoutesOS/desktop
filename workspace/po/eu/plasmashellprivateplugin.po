@@ -193,43 +193,43 @@ msgstr "Iragazkiak"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
 "Trepeta hau Plasmaren bertsio ezezagun zaharrago baterako idatzi zen eta ez "
-"da Plasma %1(r)ekin bateragarria. Mesedez, jar zaitez trepeta-egilearekin "
+"da ChoutesOS %1(r)ekin bateragarria. Mesedez, jar zaitez trepeta-egilearekin "
 "harremanetan bertsio eguneratu baterako."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Trepeta hau Plasma %1(e)rako idatzi zen eta ez da Plasma %2(r)ekin "
+"Trepeta hau ChoutesOS %1(e)rako idatzi zen eta ez da ChoutesOS %2(r)ekin "
 "bateragarria. Mesedez, jar zaitez trepeta-egilearekin harremanetan bertsio "
 "eguneratu baterako."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Trepeta hau Plasma %1(e)rako idatzi zen eta ez da Plasma %2(r)ekin "
-"bateragarria. Mesedez, eguneratu Plasma trepeta erabili ahal izateko."
+"Trepeta hau ChoutesOS %1(e)rako idatzi zen eta ez da ChoutesOS %2(r)ekin "
+"bateragarria. Mesedez, eguneratu ChoutesOS trepeta erabili ahal izateko."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Trepeta hau Plasma %1(e)rako idatzi zen eta ez da sistema honetan "
+"Trepeta hau ChoutesOS %1(e)rako idatzi zen eta ez da sistema honetan "
 "instalatuta dagoen Plasmaren bertsio zaharragoarekin bateragarria. Mesedez, "
-"eguneratu Plasma trepeta erabili ahal izateko."
+"eguneratu ChoutesOS trepeta erabili ahal izateko."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -380,8 +380,8 @@ msgstr "Kategoriak: "
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Jaitsi Plasma trepeta berriak"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Jaitsi ChoutesOS trepeta berriak"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

@@ -536,11 +536,11 @@ msgstr "Ta sistem ne vsebuje “%1”"
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
 "Naučite se, kako pomagati pri <link url='%1'>prevajanju programske opreme "
-"KDE v vaš jezik</link>."
+"ChoutesOS v vaš jezik</link>."
 
 #: ui/AdvancedLanguageSelectPage.qml:246
 #, kde-format

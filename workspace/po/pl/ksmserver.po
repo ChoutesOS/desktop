@@ -55,7 +55,7 @@ msgstr "Brak prawa odczytu do '%1'."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Wykryto następujący problem z wgranymi pakietami\n"
 "przy próbie uruchomienia Plazmy:"
@@ -74,7 +74,7 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
 "Niezawodne zarządzanie posiedzeniem Plazmy, które posługuje się standardowym "

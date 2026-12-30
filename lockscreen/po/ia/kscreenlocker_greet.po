@@ -55,10 +55,10 @@ msgstr "Il falleva disblocar"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
 msgstr ""
-"Systema de benvenita pro le blocator de schermo de KDE Plasma Workspaces "
-"(Spatios de travalio de Plasma de KDE)"
+"Systema de benvenita pro le blocator de schermo de ChoutesOS Workspaces "
+"(Spatios de travalio de ChoutesOS)"
 
 #: main.cpp:106
 #, kde-format

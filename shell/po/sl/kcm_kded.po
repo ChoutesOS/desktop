@@ -46,9 +46,9 @@ msgstr "Ni bilo mogoče zagnati storitve."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Ni bilo mogoče obvestiti KDE Service Managerja (kded6) o shranjeni "
+"Ni bilo mogoče obvestiti ChoutesOS Service Managerja (kded6) o shranjeni "
 "spremembi: %1"
 
 #: ui/main.qml:48

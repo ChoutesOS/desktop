@@ -125,8 +125,8 @@ msgstr ""
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Set ulang tataletak Desktop Plasma"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Set ulang tataletak Desktop ChoutesOS"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -247,7 +247,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 
@@ -370,8 +370,8 @@ msgstr "Ikon"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Gaya Plasma"
+msgid "ChoutesOS Style"
+msgstr "Gaya ChoutesOS"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

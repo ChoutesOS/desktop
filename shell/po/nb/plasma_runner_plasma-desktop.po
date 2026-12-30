@@ -35,10 +35,10 @@ msgstr "wm-konsoll"
 #: plasma-desktop-runner.cpp:28 plasma-desktop-runner.cpp:30
 #, kde-format
 msgid ""
-"Opens the Plasma desktop interactive console with a file path to a script on "
+"Opens the ChoutesOS desktop interactive console with a file path to a script on "
 "disk."
 msgstr ""
-"Åpner den interaktive skrivebordskonsollen på Plasma med en filadresse til "
+"Åpner den interaktive skrivebordskonsollen på ChoutesOS med en filadresse til "
 "et skript på disken."
 
 #: plasma-desktop-runner.cpp:29
@@ -50,9 +50,9 @@ msgstr "skrivebordskonsoll :q:"
 #: plasma-desktop-runner.cpp:31 plasma-desktop-runner.cpp:32
 #, kde-format
 msgid ""
-"Opens the KWin interactive console with a file path to a script on disk."
+"Opens the ChoutesOS interactive console with a file path to a script on disk."
 msgstr ""
-"Åpner interaktive skrivebordskonsollen på KWin med en filadresse til et "
+"Åpner interaktive skrivebordskonsollen på ChoutesOS med en filadresse til et "
 "skript på disken."
 
 #: plasma-desktop-runner.cpp:32
@@ -63,10 +63,10 @@ msgstr "wm-konsoll :q:"
 
 #: plasma-desktop-runner.cpp:42
 #, kde-format
-msgid "Open Plasma desktop interactive console"
-msgstr "Åpne Plasma interaktivt konsoll på skrivebordet"
+msgid "Open ChoutesOS desktop interactive console"
+msgstr "Åpne ChoutesOS interaktivt konsoll på skrivebordet"
 
 #: plasma-desktop-runner.cpp:51
 #, kde-format
-msgid "Open KWin interactive console"
-msgstr "Åpne KWin interaktivt konsoll"
+msgid "Open ChoutesOS interactive console"
+msgstr "Åpne ChoutesOS interaktivt konsoll"

@@ -34,12 +34,12 @@ msgstr "demetremeliates+i18n@gmail.com"
 #| "These settings adjust the QtQuick settings used by Plasma. Only adjust if "
 #| "you know what you are doing."
 msgid ""
-"These settings adjust the QtQuick settings used by Plasma. Modifying these "
+"These settings adjust the QtQuick settings used by ChoutesOS. Modifying these "
 "settings can break your desktop. Only adjust these settings if you know what "
 "you are doing."
 msgstr ""
 "Αυτές οι ρυθμίσεις προσαρμόζουν τις ρυθμίσεις QtQuick που χρησιμοποιούνται "
-"από το Plasma. Ρυθμίστε μόνο αν ξέρετε τι κάνετε."
+"από το ChoutesOS. Ρυθμίστε μόνο αν ξέρετε τι κάνετε."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: kcmqtquicksettingswidget.ui:41

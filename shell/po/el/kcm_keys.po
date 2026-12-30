@@ -43,8 +43,8 @@ msgstr "Διαχείριση παραθύρων"
 #: basemodel.cpp:194
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Workspace"
-msgstr "Χώρος εργασίας Plasma"
+msgid "ChoutesOS Workspace"
+msgstr "Χώρος εργασίας ChoutesOS"
 
 #: globalaccelmodel.cpp:281
 #, kde-format

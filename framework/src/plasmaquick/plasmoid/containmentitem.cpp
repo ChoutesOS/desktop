@@ -571,7 +571,7 @@ void ContainmentItem::mimeTypeRetrieved(KIO::Job *job, const QString &mimetype)
         if ((!appletList.isEmpty() || !wallpaperList.isEmpty() || isPlasmaPackage) && !m_dropMenu->isMultipleMimetypes()) {
             QAction *installPlasmaPackageAction = nullptr;
             if (isPlasmaPackage) {
-                QAction *action = new QAction(i18n("Plasma Package"), m_dropMenu);
+                QAction *action = new QAction(i18n("ChoutesOS Package"), m_dropMenu);
                 action->setSeparator(true);
                 m_dropMenu->addAction(action);
 

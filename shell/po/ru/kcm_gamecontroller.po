@@ -324,11 +324,11 @@ msgstr "Использовать для управления курсором и
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
-"Allow game controllers to act like pointer and keyboard devices in Plasma "
+"Allow game controllers to act like pointer and keyboard devices in ChoutesOS "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
 "Разрешить использование игровых контроллеров в качестве устройств управления "
-"курсором и клавиатуры в Plasma и неигровых приложениях.<nl/><nl/>Игры всегда "
+"курсором и клавиатуры в ChoutesOS и неигровых приложениях.<nl/><nl/>Игры всегда "
 "могут использовать контроллер."
 
 #: ui/main.qml:51

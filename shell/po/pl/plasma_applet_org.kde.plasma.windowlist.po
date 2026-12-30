@@ -181,7 +181,7 @@ msgstr "Nie otwarto żadnego okna"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
+msgid "ChoutesOS Desktop"
 msgstr "Pulpit Plazmy"
 
 #~ msgid "Show active application's name on Panel button"

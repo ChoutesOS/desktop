@@ -39,8 +39,8 @@ msgstr "启动服务失败。"
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
-msgstr "无法将已保存的更改通知到 KDE 服务管理器 (kded6)：%1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
+msgstr "无法将已保存的更改通知到 ChoutesOS 服务管理器 (kded6)：%1"
 
 #: ui/main.qml:48
 #, kde-kuit-format

@@ -23,7 +23,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "אלקנה ברדוגו,צוות התרגום של KDE ישראל"
+msgstr "אלקנה ברדוגו,צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -38,62 +38,62 @@ msgstr "הגדרת תוסף פעולות עכבר"
 #: desktopview.cpp:206
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Dev"
-msgstr "פלזמה 6.0 למפתחים מבית KDE‏"
+msgid "ChoutesOS 6.0 Dev"
+msgstr "פלזמה 6.0 למפתחים מבית ChoutesOS‏"
 
 #: desktopview.cpp:209
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Alpha"
-msgstr "פלזמה 6.0 אלפא מבית KDE‏"
+msgid "ChoutesOS 6.0 Alpha"
+msgstr "פלזמה 6.0 אלפא מבית ChoutesOS‏"
 
 #: desktopview.cpp:212
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 1"
-msgstr "פלזמה 6.0 בטא 1 מבית KDE‏"
+msgid "ChoutesOS 6.0 Beta 1"
+msgstr "פלזמה 6.0 בטא 1 מבית ChoutesOS‏"
 
 #: desktopview.cpp:215
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma 6.0 Beta 2"
-msgstr "פלזמה 6.0 בטא 2 מבית KDE‏"
+msgid "ChoutesOS 6.0 Beta 2"
+msgstr "פלזמה 6.0 בטא 2 מבית ChoutesOS‏"
 
 #: desktopview.cpp:218
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC1"
-msgstr "פלזמה 6.0 מועמדת ראשונה להפצה מבית KDE‏"
+msgid "ChoutesOS 6.0 RC1"
+msgstr "פלזמה 6.0 מועמדת ראשונה להפצה מבית ChoutesOS‏"
 
 #: desktopview.cpp:221
 #, kde-format
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
-msgid "KDE Plasma 6.0 RC2"
-msgstr "פלזמה 6.0 מועמדת שנייה להפצה מבית KDE‏"
+msgid "ChoutesOS 6.0 RC2"
+msgstr "פלזמה 6.0 מועמדת שנייה להפצה מבית ChoutesOS‏"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Dev"
-msgstr "פלזמה מבית KDE‏ %1 למפתחים"
+msgid "ChoutesOS %1 Dev"
+msgstr "פלזמה מבית ChoutesOS‏ %1 למפתחים"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1 Beta"
-msgstr "פלזמה מבית KDE‏ %1 בטא"
+msgid "ChoutesOS %1 Beta"
+msgstr "פלזמה מבית ChoutesOS‏ %1 בטא"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
-msgid "KDE Plasma %1 Beta %2"
-msgstr "פלזמה מבית KDE‏ %1 בטא %2"
+msgid "ChoutesOS %1 Beta %2"
+msgstr "פלזמה מבית ChoutesOS‏ %1 בטא %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
-msgid "KDE Plasma %1"
-msgstr "פלזמה מבית KDE‏ %1"
+msgid "ChoutesOS %1"
+msgstr "פלזמה מבית ChoutesOS‏ %1"
 
 #: desktopview.cpp:264
 #, kde-format
@@ -104,7 +104,7 @@ msgstr "נא לפנות אל bugs.kde.org כדי לדווח על תקלות"
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
-msgid "Copy Plasma Version"
+msgid "Copy ChoutesOS Version"
 msgstr "העתקת גרסת פלזמה"
 
 #: desktopview.cpp:278
@@ -162,7 +162,7 @@ msgstr "יציאה ממצב עריכה"
 
 #: main.cpp:126
 #, kde-format
-msgid "Plasma Shell"
+msgid "ChoutesOS Shell"
 msgstr "מעטפת פלזמה"
 
 #: main.cpp:139
@@ -192,13 +192,13 @@ msgstr "מציג את האפשרויות הזמינות למשוב המשתמש"
 
 #: main.cpp:208
 #, kde-format
-msgid "Plasma Failed To Start"
+msgid "ChoutesOS Failed To Start"
 msgstr "הפעלת פלזמה נכשלה"
 
 #: main.cpp:209
 #, kde-format
 msgid ""
-"Plasma is unable to start as it could not correctly use OpenGL 2 or software "
+"ChoutesOS is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""

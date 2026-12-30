@@ -41,9 +41,9 @@ msgstr "Nem sikerült elindítani a szolgáltatást."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"A KDE Szolgáltatáskezelő (kded6) értesítése a mentett módosításokról nem "
+"A ChoutesOS Szolgáltatáskezelő (kded6) értesítése a mentett módosításokról nem "
 "sikerült: %1"
 
 #: ui/main.qml:48

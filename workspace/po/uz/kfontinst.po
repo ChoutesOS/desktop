@@ -42,7 +42,7 @@ msgstr "Qaerga oʻrnatish"
 #: apps/Installer.cpp:113
 #, fuzzy, kde-format
 msgid "Font Installer"
-msgstr "KDE shrift oʻrnatgich"
+msgstr "ChoutesOS shrift oʻrnatgich"
 
 #: apps/Installer.cpp:115
 #, fuzzy, kde-format

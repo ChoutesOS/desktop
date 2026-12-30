@@ -22,13 +22,13 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
-msgstr "Inportatu KWin gidoia"
+msgid "Import ChoutesOS Script"
+msgstr "Inportatu ChoutesOS gidoia"
 
 #: module.cpp:53
 #, kde-format
-msgid "KWin Script (*.kwinscript)"
-msgstr "KWin gidoiak (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
+msgstr "ChoutesOS gidoiak (*.kwinscript)"
 
 #: module.cpp:65
 #, kde-format
@@ -48,7 +48,7 @@ msgstr "\"%1\" gidoia ondo inportatu da."
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
 msgstr "Errorea KWin-en gidoia desinstalatzean: %1"
 
 #: ui/main.qml:23

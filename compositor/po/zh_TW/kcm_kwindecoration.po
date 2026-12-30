@@ -96,11 +96,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"您想要為 KWin 設定的視窗裝置佈景主題名稱。傳遞完整完整路徑將會嘗試在該目錄中"
+"您想要為 ChoutesOS 設定的視窗裝置佈景主題名稱。傳遞完整完整路徑將會嘗試在該目錄中"
 "尋找佈景主題，然後套用該主題（若可識別）。"
 
 #: kwin-applywindowdecoration.cpp:36
@@ -112,10 +112,10 @@ msgstr "顯示系統上所有可用的佈景主題（以及哪個是目前的佈
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"已解析 %1 到 KWin Aurorae 佈景主題「%2」，且將會嘗試設定為您的目前佈景主題。"
+"已解析 %1 到 ChoutesOS Aurorae 佈景主題「%2」，且將會嘗試設定為您的目前佈景主題。"
 
 #: kwin-applywindowdecoration.cpp:73
 #, kde-format
@@ -135,8 +135,8 @@ msgstr "要求的佈景主體「%1」已設定為視窗裝飾佈景主題。"
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
-msgstr "成功套用游標佈景主題 %1 到您目前的 Plasma 工作階段"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
+msgstr "成功套用游標佈景主題 %1 到您目前的 ChoutesOS 工作階段"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -156,8 +156,8 @@ msgstr "找不到佈景主題「%1」。佈景主題應該是以下選項的其�
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
-msgstr "您的系統上有以下的 KWin 視窗裝飾佈景主題："
+msgid "You have the following ChoutesOS window decoration themes on your system:"
+msgstr "您的系統上有以下的 ChoutesOS 視窗裝飾佈景主題："
 
 #: ui/Buttons.qml:85
 #, kde-format

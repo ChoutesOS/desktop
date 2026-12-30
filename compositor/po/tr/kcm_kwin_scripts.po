@@ -21,13 +21,13 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
-msgstr "KWin Betiği İçe Aktar"
+msgid "Import ChoutesOS Script"
+msgstr "ChoutesOS Betiği İçe Aktar"
 
 #: module.cpp:53
 #, kde-format
-msgid "KWin Script (*.kwinscript)"
-msgstr "KWin betiği (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
+msgstr "ChoutesOS betiği (*.kwinscript)"
 
 #: module.cpp:65
 #, kde-format
@@ -47,8 +47,8 @@ msgstr "“%1” betiği başarıyla içe aktarıldı."
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
-msgstr "KWin Betiği kaldırılırken hata: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
+msgstr "ChoutesOS Betiği kaldırılırken hata: %1"
 
 #: ui/main.qml:23
 #, kde-format

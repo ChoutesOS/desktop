@@ -128,8 +128,8 @@ msgstr "Neļaut „--apply“ slēdzim izslēgt automātisko režīmu"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Atiestatīt „Plasma“ darbvirsmas izkārtojumu"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Atiestatīt „ChoutesOS“ darbvirsmas izkārtojumu"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -249,10 +249,10 @@ msgstr "Saglabāt pašreizējo motīvu"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Pašreizējais „Plasma“ izskats un motīva iestatījumi tiks saglabāti kā jauns "
+"Pašreizējais „ChoutesOS“ izskats un motīva iestatījumi tiks saglabāti kā jauns "
 "globālais motīvs."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -373,8 +373,8 @@ msgstr "Ikonas"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "„Plasma“ stils"
+msgid "ChoutesOS Style"
+msgstr "„ChoutesOS“ stils"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

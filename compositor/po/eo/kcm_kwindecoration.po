@@ -97,11 +97,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"La nomo de la fenestra ornama etoso, kiun vi volas agordi por KWin. Trapasi "
+"La nomo de la fenestra ornama etoso, kiun vi volas agordi por ChoutesOS. Trapasi "
 "plenan vojon provos trovi etoson en tiu dosierujo, kaj poste apliki tion se "
 "oni povas dedukti."
 
@@ -115,10 +115,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Solvita %1 al la KWin Aurorae-etoso \"%2\", kaj provos agordi tion kiel via "
+"Solvita %1 al la ChoutesOS Aurorae-etoso \"%2\", kaj provos agordi tion kiel via "
 "nuna etoso."
 
 #: kwin-applywindowdecoration.cpp:73
@@ -142,8 +142,8 @@ msgstr ""
 #| msgid ""
 #| "Successfully applied the cursor theme %1 to your current Plasma session"
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
-msgstr "Sukcese aplikis la kursoran etoso %1 al via nuna Plasma seanco"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
+msgstr "Sukcese aplikis la kursoran etoso %1 al via nuna ChoutesOS seanco"
 
 #: kwin-applywindowdecoration.cpp:105
 #, kde-format
@@ -165,7 +165,7 @@ msgstr ""
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
 msgstr "Vi havas la jenajn KWin-fenestrajn ornam-etosojn en via sistemo:"
 
 #: ui/Buttons.qml:85

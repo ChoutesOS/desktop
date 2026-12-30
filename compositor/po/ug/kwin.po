@@ -42,8 +42,8 @@ msgstr "ئوڭ Ctrl بېسىلسا نىشانلىغۇچقا ئېرىشىدۇ"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland بىرىكتۈرگۈچ %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland بىرىكتۈرگۈچ %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -67,8 +67,8 @@ msgstr "ئوڭ Ctrl بېسىلسا كىرگۈزۈشكە ئېرىشىدۇ"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland بىرىكتۈرگۈچ"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland بىرىكتۈرگۈچ"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1285,8 +1285,8 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "KWin ياردەمچى قورالى"
+msgid "ChoutesOS helper utility"
+msgstr "ChoutesOS ياردەمچى قورالى"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1504,13 +1504,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE كۆزنەك باشقۇرغۇچ"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS كۆزنەك باشقۇرغۇچ"
 
 #: main.cpp:182
 #, kde-format
@@ -1682,8 +1682,8 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "KWin قوزغىتىدىغان كىرگۈزگۈچ."
+msgid "Input method that ChoutesOS starts."
+msgstr "ChoutesOS قوزغىتىدىغان كىرگۈزگۈچ."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1707,8 +1707,8 @@ msgstr "KActivities توپلاشتۇرۇشنى چەكلەيدۇ."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
-msgstr "KWin قوزغاتقان جەريانچاق پىروگرامما  يېپىلغاندىن كېيىن چېكىنىدۇ."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
+msgstr "ChoutesOS قوزغاتقان جەريانچاق پىروگرامما  يېپىلغاندىن كېيىن چېكىنىدۇ."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4401,7 +4401,7 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4411,7 +4411,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"KWin قوللاش ئۇچۇرى:\n"
+"ChoutesOS قوللاش ئۇچۇرى:\n"
 "تېخنىكىلىق قوللاش تەلەپ قىلغاندا (مەسىلەن، https://discuss.kde.org) "
 "تۆۋەندىكى ئۇچۇر تەمىنلىنىشى كېرەك.\n"
 "بۇ ئۇچۇرلار نۆۋەتتە ئىجرا قىلىنىۋاتقان Kwin ئەمەلىي مىسالىغا مۇناسىۋەتلىك "

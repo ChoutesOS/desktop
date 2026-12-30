@@ -41,9 +41,9 @@ msgstr "पुनरावृत्ति अनुक्रमणिका"
 msgctxt "@info inlinemessage"
 msgid ""
 "This will disable file searching in KRunner and launcher menus, and remove "
-"extended metadata display from all KDE applications."
+"extended metadata display from all ChoutesOS applications."
 msgstr ""
-"एतेन KRunner तथा launcher मेन्यूषु सञ्चिका अन्वेषणं निष्क्रियं भविष्यति, तथा च सर्वेभ्यः KDE "
+"एतेन KRunner तथा launcher मेन्यूषु सञ्चिका अन्वेषणं निष्क्रियं भविष्यति, तथा च सर्वेभ्यः ChoutesOS "
 "अनुप्रयोगेभ्यः विस्तारितं मेटाडाटा प्रदर्शनं निष्कासितम् ।"
 
 #: ui/main.qml:71

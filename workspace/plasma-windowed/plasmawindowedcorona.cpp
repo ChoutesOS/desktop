@@ -103,7 +103,7 @@ void PlasmaWindowedCorona::activateRequested(const QStringList &arguments, const
     }
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(i18n("Plasma Windowed"));
+    parser.setApplicationDescription(i18n("ChoutesOS Windowed"));
     parser.addOption(
         QCommandLineOption(QStringLiteral("statusnotifier"), i18n("Makes the plasmoid stay alive in the Notification Area, even when the window is closed.")));
     parser.addPositionalArgument(QStringLiteral("applet"), i18n("The applet to open."));

@@ -41,9 +41,9 @@ msgstr "Không chạy được dịch vụ."
 #: kcmkded.cpp:226
 #, fuzzy, kde-format
 #| msgid "Failed to notify KDE Service Manager (kded5) of saved changed: %1"
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Không thông báo được cho trình quản lí dịch vụ KDE (kded5) về các thay đổi "
+"Không thông báo được cho trình quản lí dịch vụ ChoutesOS (kded5) về các thay đổi "
 "đã lưu: %1"
 
 #: ui/main.qml:48

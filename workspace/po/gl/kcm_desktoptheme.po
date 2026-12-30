@@ -27,8 +27,8 @@ msgstr ""
 #. i18n: ectx: label, entry (name), group (Theme)
 #: desktopthemesettings.kcfg:9
 #, kde-format
-msgid "Name of the current Plasma Style"
-msgstr "Nome do estilo actual de Plasma"
+msgid "Name of the current ChoutesOS Style"
+msgstr "Nome do estilo actual de ChoutesOS"
 
 #: kcm.cpp:111
 #, kde-format
@@ -58,7 +58,7 @@ msgstr "Fallou retirar o tema: %1"
 #: plasma-apply-desktoptheme.cpp:33
 #, kde-format
 msgid ""
-"This tool allows you to set the theme of the current Plasma session, without "
+"This tool allows you to set the theme of the current ChoutesOS session, without "
 "accidentally setting it to one that is either not available, or which is "
 "already set."
 msgstr ""
@@ -68,10 +68,10 @@ msgstr ""
 #: plasma-apply-desktoptheme.cpp:37
 #, kde-format
 msgid ""
-"The name of the theme you wish to set for your current Plasma session "
+"The name of the theme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 msgstr ""
-"O nome do tema que quere definir para a sesión de Plasma actual (se indica "
+"O nome do tema que quere definir para a sesión de ChoutesOS actual (se indica "
 "unha ruta completa só se usará a última parte da ruta)."
 
 #: plasma-apply-desktoptheme.cpp:38
@@ -84,15 +84,15 @@ msgstr "Amosar todos os temas dispoñíbeis no sistema (e cal é o actual)."
 #, kde-format
 msgid ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 msgstr ""
-"O tema solicitado, «%1», xa está definido como o tema da sesión de Plasma "
+"O tema solicitado, «%1», xa está definido como o tema da sesión de ChoutesOS "
 "actual."
 
 #: plasma-apply-desktoptheme.cpp:76
 #, kde-format
-msgid "The current Plasma session's theme has been set to %1"
-msgstr "O tema da sesión de Plasma actual definiuse como «%1»."
+msgid "The current ChoutesOS session's theme has been set to %1"
+msgstr "O tema da sesión de ChoutesOS actual definiuse como «%1»."
 
 #: plasma-apply-desktoptheme.cpp:78
 #, kde-format
@@ -105,8 +105,8 @@ msgstr ""
 
 #: plasma-apply-desktoptheme.cpp:86
 #, kde-format
-msgid "You have the following Plasma themes on your system:"
-msgstr "Ten os seguintes temas de Plasma no sistema:"
+msgid "You have the following ChoutesOS themes on your system:"
+msgstr "Ten os seguintes temas de ChoutesOS no sistema:"
 
 #: ui/main.qml:101
 #, kde-format
@@ -156,26 +156,26 @@ msgstr "Editar o tema…"
 #, fuzzy, kde-format
 #| msgid "Plasma Style"
 msgctxt "@info:tooltip"
-msgid "Remove Plasma style"
-msgstr "Estilo de Plasma"
+msgid "Remove ChoutesOS style"
+msgstr "Estilo de ChoutesOS"
 
 #: ui/main.qml:160
 #, fuzzy, kde-format
 #| msgid "This module lets you choose the Plasma style."
 msgctxt "@info:tooltip"
-msgid "Cannot delete the active Plasma style"
-msgstr "Este módulo permítelle escoller o estilo de Plasma."
+msgid "Cannot delete the active ChoutesOS style"
+msgstr "Este módulo permítelle escoller o estilo de ChoutesOS."
 
 #: ui/main.qml:162
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Cannot delete system-installed Plasma styles"
+msgid "Cannot delete system-installed ChoutesOS styles"
 msgstr ""
 
 #: ui/main.qml:170
 #, kde-format
 msgctxt "@info:tooltip"
-msgid "Don’t delete this Plasma style"
+msgid "Don’t delete this ChoutesOS style"
 msgstr ""
 
 #: ui/main.qml:189

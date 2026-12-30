@@ -91,11 +91,11 @@ msgstr "Timeout in seconds"
 #| "session, without accidentally setting it to one that is either not "
 #| "available, or which is already set."
 msgid ""
-"This tool allows you to set the mouse pointer theme for the current Plasma "
+"This tool allows you to set the mouse pointer theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
-"This tool allows you to set the mouse cursor theme for the current Plasma "
+"This tool allows you to set the mouse cursor theme for the current ChoutesOS "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 
@@ -105,10 +105,10 @@ msgstr ""
 #| "The name of the cursor theme you wish to set for your current Plasma "
 #| "session (passing a full path will only use the last part of the path)"
 msgid ""
-"The name of the pointer theme you wish to set for your current Plasma "
+"The name of the pointer theme you wish to set for your current ChoutesOS "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
-"The name of the cursor theme you wish to set for your current Plasma session "
+"The name of the cursor theme you wish to set for your current ChoutesOS session "
 "(passing a full path will only use the last part of the path)"
 
 #: plasma-apply-cursortheme.cpp:43
@@ -129,11 +129,11 @@ msgstr "Use a specific size, rather than the theme default size"
 #| "The requested theme \"%1\" is already set as the theme for the current "
 #| "Plasma session."
 msgid ""
-"The requested theme “%1” is already set as the theme for the current Plasma "
+"The requested theme “%1” is already set as the theme for the current ChoutesOS "
 "session."
 msgstr ""
 "The requested theme \"%1\" is already set as the theme for the current "
-"Plasma session."
+"ChoutesOS session."
 
 #: plasma-apply-cursortheme.cpp:77
 #, fuzzy, kde-format
@@ -141,10 +141,10 @@ msgstr ""
 #| "Successfully applied the mouse cursor theme %1 to your current Plasma "
 #| "session"
 msgid ""
-"Successfully applied the mouse pointer theme %1 to your current Plasma "
+"Successfully applied the mouse pointer theme %1 to your current ChoutesOS "
 "session"
 msgstr ""
-"Successfully applied the mouse cursor theme %1 to your current Plasma session"
+"Successfully applied the mouse cursor theme %1 to your current ChoutesOS session"
 
 #: plasma-apply-cursortheme.cpp:79
 #, fuzzy, kde-format
@@ -152,10 +152,10 @@ msgstr ""
 #| "You have to restart the Plasma session for your newly applied mouse "
 #| "cursor theme to display correctly."
 msgid ""
-"You have to restart the Plasma session for your newly applied mouse pointer "
+"You have to restart the ChoutesOS session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"You have to restart the Plasma session for your newly applied mouse cursor "
+"You have to restart the ChoutesOS session for your newly applied mouse cursor "
 "theme to display correctly."
 
 #: plasma-apply-cursortheme.cpp:89
@@ -178,8 +178,8 @@ msgstr "You have the following mouse cursor themes on your system:"
 
 #: plasma-apply-cursortheme.cpp:102
 #, kde-format
-msgid "(Current theme for this Plasma session)"
-msgstr "(Current theme for this Plasma session)"
+msgid "(Current theme for this ChoutesOS session)"
+msgstr "(Current theme for this ChoutesOS session)"
 
 #: ui/Delegate.qml:48
 #, fuzzy, kde-format

@@ -79,8 +79,8 @@ msgstr "Превключване на динамични тапети:"
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
-msgid "Based on whether the Plasma style is light or dark "
-msgstr "В зависимост от това, дали стилът на Plasma е тъмен или светъл "
+msgid "Based on whether the ChoutesOS style is light or dark "
+msgstr "В зависимост от това, дали стилът на ChoutesOS е тъмен или светъл "
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
@@ -202,19 +202,19 @@ msgstr "Премахване на тапета"
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
 msgid ""
-"This tool allows you to set an image as the wallpaper for the Plasma session."
+"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
 msgstr ""
-"Този инструмент ви позволява да зададете изображение като тапет на Plasma "
+"Този инструмент ви позволява да зададете изображение като тапет на ChoutesOS "
 "сесия."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
 msgid ""
 "An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your Plasma session"
+"wallpaper for your ChoutesOS session"
 msgstr ""
 "Файл с изображение или инсталиран пакет за тапети kpackage,които искате да "
-"зададете като тапет на вашата Plasma сесия"
+"зададете като тапет на вашата ChoutesOS сесия"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
@@ -240,7 +240,7 @@ msgstr "Зададен е невалиден режим на попълване:
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
-msgid "An error occurred while attempting to set the Plasma wallpaper:\n"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
 msgstr "Възникна грешка при опит за задаване на тапет:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
@@ -407,7 +407,7 @@ msgstr "И двете"
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
-msgid "An error occurred while attempting to set the Plasma wallpaper:<nl/>%1"
+msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
 msgstr "Възникна грешка при опит за задаване на тапет:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108

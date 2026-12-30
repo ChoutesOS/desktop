@@ -54,7 +54,7 @@ msgstr "'%1'에 읽기 권한이 없습니다."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "Plasma를 시작하는 중 다음 설치 오류를\n"
 "발견했습니다:"
@@ -73,10 +73,10 @@ msgstr ""
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"믿을 수 있는 Plasma 세션 관리자는 표준 X11R6 세션 관리 프로토콜\n"
+"믿을 수 있는 ChoutesOS 세션 관리자는 표준 X11R6 세션 관리 프로토콜\n"
 "XSMP와 통신합니다."
 
 #: main.cpp:115

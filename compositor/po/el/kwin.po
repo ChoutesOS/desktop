@@ -51,8 +51,8 @@ msgstr "Πατήστε το δεξί πλήκτρο control για να πιάσ
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "Συνθέτης Wayland του KDE %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "Συνθέτης Wayland του ChoutesOS %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, fuzzy, kde-format
@@ -78,8 +78,8 @@ msgstr "Πατήστε το δεξί πλήκτρο control για να αρπά
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "Συνθέτης Wayland του KDE"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "Συνθέτης Wayland του ChoutesOS"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1307,8 +1307,8 @@ msgstr ""
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
-msgstr "Εργαλείο βοήθειας του KWin"
+msgid "ChoutesOS helper utility"
+msgstr "Εργαλείο βοήθειας του ChoutesOS"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
 #: helpers/dialoghelper/dialoghelper.cpp:122 helpers/killer/killer.cpp:177
@@ -1586,13 +1586,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "Ο διαχειριστής παραθύρων του KDE"
+msgid "ChoutesOS window manager"
+msgstr "Ο διαχειριστής παραθύρων του ChoutesOS"
 
 #: main.cpp:182
 #, kde-format
@@ -1766,8 +1766,8 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Μέθοδος εισαγωγής που εκκινεί ο KWin."
+msgid "Input method that ChoutesOS starts."
+msgstr "Μέθοδος εισαγωγής που εκκινεί ο ChoutesOS."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1791,10 +1791,10 @@ msgstr "Απενεργοποίηση της ενσωμάτωσης KActivities."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
 msgstr ""
 "Έξοδος μετά από το κλείσιμο της εφαρμογής συνεδρίας, που εκκινείται από τον "
-"KWin."
+"ChoutesOS."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4571,7 +4571,7 @@ msgstr ""
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
@@ -4581,7 +4581,7 @@ msgid ""
 "paste bin service\n"
 "like https://paste.kde.org instead of pasting into support threads.\n"
 msgstr ""
-"Πληροφορίες υποστήριξης KWin:\n"
+"Πληροφορίες υποστήριξης ChoutesOS:\n"
 "Οι ακόλουθες πληροφορίες θα πρέπει να χρησιμοποιούνται όταν ζητάτε "
 "υποστήριξη π.χ. στο http://discuss.kde.org.\n"
 "Παρέχει πληροφορίες σχετικά με την τρέχουσα διεργασία, ποιες επιλογές "

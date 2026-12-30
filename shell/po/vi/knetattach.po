@@ -195,8 +195,8 @@ msgstr "&Dùng mật mã hoá"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "Trình hướng dẫn mạng của KDE"
+msgid "ChoutesOS Network Wizard"
+msgstr "Trình hướng dẫn mạng của ChoutesOS"
 
 #: main.cpp:25
 #, kde-format

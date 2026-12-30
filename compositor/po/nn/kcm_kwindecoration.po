@@ -96,11 +96,11 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:35
 #, kde-format
 msgid ""
-"The name of the window decoration theme you wish to set for KWin. Passing a "
+"The name of the window decoration theme you wish to set for ChoutesOS. Passing a "
 "full path will attempt to find a theme in that directory, and then apply "
 "that if one can be deduced."
 msgstr ""
-"Namnet på temaet for vindaugspynt som du vil bruka i KWin. Viss du oppgjev "
+"Namnet på temaet for vindaugspynt som du vil bruka i ChoutesOS. Viss du oppgjev "
 "ei fullstendig mappe­adresse, så vert det prøvd å finna eit tema i mappa og "
 "ta det i bruk."
 
@@ -114,10 +114,10 @@ msgstr ""
 #: kwin-applywindowdecoration.cpp:67
 #, kde-format
 msgid ""
-"Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that "
+"Resolved %1 to the ChoutesOS Aurorae theme \"%2\", and will attempt to set that "
 "as your current theme."
 msgstr ""
-"Tolka %1 som KWin Aurorae-temaet «%2». Prøver å velja dette som nytt tema."
+"Tolka %1 som ChoutesOS Aurorae-temaet «%2». Prøver å velja dette som nytt tema."
 
 #: kwin-applywindowdecoration.cpp:73
 #, kde-format
@@ -137,7 +137,7 @@ msgstr "Det valde temaet «%1» er alt i bruk som tema for vindaugspynt."
 #: kwin-applywindowdecoration.cpp:101
 #, kde-format
 msgid ""
-"Successfully applied the pointer theme %1 to your current Plasma session"
+"Successfully applied the pointer theme %1 to your current ChoutesOS session"
 msgstr "Peikartemaet %1 er no teke i bruk i gjeldande Plasma-økt."
 
 #: kwin-applywindowdecoration.cpp:105
@@ -158,7 +158,7 @@ msgstr "Fann ikkje temaet «%1». Temaet må vera eitt av følgjande: %2"
 
 #: kwin-applywindowdecoration.cpp:114
 #, kde-format
-msgid "You have the following KWin window decoration themes on your system:"
+msgid "You have the following ChoutesOS window decoration themes on your system:"
 msgstr "Du har desse tema for KWin-vindaugspynt tilgjengeleg:"
 
 #: ui/Buttons.qml:85

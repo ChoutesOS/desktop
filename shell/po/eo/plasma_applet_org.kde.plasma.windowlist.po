@@ -185,8 +185,8 @@ msgstr "Neniuj malfermitaj fenestroj"
 #, fuzzy, kde-format
 #| msgid "Plasma Desktop"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Plasma Labortablo"
+msgid "ChoutesOS Desktop"
+msgstr "ChoutesOS Labortablo"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Montri nomon de aktiva aplikaĵo sur Panela butono"

@@ -37,14 +37,14 @@ msgstr "Újraindítás"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
-msgstr "Plasma"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
-msgstr "A Plasma megjelenítheti:"
+msgid "Allow ChoutesOS to show:"
+msgstr "A ChoutesOS megjelenítheti:"
 
 #: ui/main.qml:52
 #, kde-format
@@ -56,12 +56,12 @@ msgstr "Panelek és felületi elemek buboréksúgóit"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Lehetővé teszi a Plasma paneljeinek és asztali felületi elemeinek részletes "
+"Lehetővé teszi a ChoutesOS paneljeinek és asztali felületi elemeinek részletes "
 "buboréksúgók megjelenítését, ha rájuk mutatnak. Ez a beállítás nincs "
 "hatással az egyedi gombokra és a felhasználói felület egyéb elemeire "
 "rámutatáskor megjelenített kis buboréksúgókra."
@@ -77,10 +77,10 @@ msgstr "Képernyőn megjelenő felugrók megjelenítése elrendezésváltozásko
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Lehetővé teszi minden Plasma felületi elemnek képernyőn megjelenő felugrók "
+"Lehetővé teszi minden ChoutesOS felületi elemnek képernyőn megjelenő felugrók "
 "megjelenítését például a hangerő, a fényerő vagy a hangeszköz változásakor."
 
 #: ui/main.qml:88
@@ -386,9 +386,9 @@ msgstr "Nagy buboréksúgók megjelenítése a paneleken és felületi elemeken"
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Engedélyezi a Plasma felületi elemeknek nagy buboréksúgók megjelenítését "
+"Engedélyezi a ChoutesOS felületi elemeknek nagy buboréksúgók megjelenítését "
 "panelekre és felületi elemekre mutatáskor"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
@@ -401,10 +401,10 @@ msgstr "Kis felugró ablakok megjelenítése állapotváltozások esetén"
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Engedélyezi a Plasma felületi elemeknek, hogy kis felugró ablakokat "
+"Engedélyezi a ChoutesOS felületi elemeknek, hogy kis felugró ablakokat "
 "jelenítsenek meg az állapotváltozásokhoz, mint például fényerő vagy hangerő"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)

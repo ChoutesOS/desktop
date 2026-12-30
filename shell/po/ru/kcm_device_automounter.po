@@ -81,11 +81,11 @@ msgid ""
 "mounted the next time it is seen. Once they have been accessed, however, the "
 "device's contents will be automatically made available to the system."
 msgstr ""
-"Если этот пункт не отмечен, KDE будет автоматически монтировать только "
+"Если этот пункт не отмечен, ChoutesOS будет автоматически монтировать только "
 "носители информации, которые она помнит. Носитель «запоминается», если он "
 "был хотя бы один раз смонтирован. Если носитель был подсоединён, но не был "
 "смонтирован (например, если вы подключили аудиоплеер, чтобы зарядить его), "
-"KDE не будет автоматически его монтировать при последующих подключениях."
+"ChoutesOS не будет автоматически его монтировать при последующих подключениях."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutomountUnknownDevices)
 #: DeviceAutomounterKCM.ui:70

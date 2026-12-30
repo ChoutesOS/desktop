@@ -20,13 +20,13 @@ msgstr ""
 
 #: module.cpp:52
 #, kde-format
-msgid "Import KWin Script"
-msgstr "Importar guion de KWin"
+msgid "Import ChoutesOS Script"
+msgstr "Importar guion de ChoutesOS"
 
 #: module.cpp:53
 #, kde-format
-msgid "KWin Script (*.kwinscript)"
-msgstr "Guion de KWin (*.kwinscript)"
+msgid "ChoutesOS Script (*.kwinscript)"
+msgstr "Guion de ChoutesOS (*.kwinscript)"
 
 #: module.cpp:65
 #, kde-format
@@ -46,8 +46,8 @@ msgstr "El guion «%1» se ha importado con éxito."
 
 #: module.cpp:131
 #, kde-format
-msgid "Error when uninstalling KWin Script: %1"
-msgstr "Ha ocurrido un error al desinstalar el guion de KWin: %1"
+msgid "Error when uninstalling ChoutesOS Script: %1"
+msgstr "Ha ocurrido un error al desinstalar el guion de ChoutesOS: %1"
 
 #: ui/main.qml:23
 #, kde-format

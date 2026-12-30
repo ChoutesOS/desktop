@@ -56,8 +56,8 @@ msgstr "قۇلۇپ ئاچالمىدى"
 
 #: main.cpp:102
 #, kde-format
-msgid "Greeter for the KDE Plasma Workspaces Screen locker"
-msgstr "KDE Plasma خىزمەت بوشلۇقى ئېكران قۇلۇپ پىروگراممىسى"
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "ChoutesOS خىزمەت بوشلۇقى ئېكران قۇلۇپ پىروگراممىسى"
 
 #: main.cpp:106
 #, kde-format

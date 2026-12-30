@@ -44,7 +44,7 @@ msgstr "Lle i Arsefydlu"
 #: apps/Installer.cpp:113
 #, fuzzy, kde-format
 msgid "Font Installer"
-msgstr "Arsefydlydd Wynebfathau KDE"
+msgstr "Arsefydlydd Wynebfathau ChoutesOS"
 
 #: apps/Installer.cpp:115
 #, fuzzy, kde-format

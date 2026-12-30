@@ -20,7 +20,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr ""
 
 #: kcmaccess.cpp:126
@@ -863,7 +863,7 @@ msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
 "هرگاه تغییردهنده یا کلید قفل تغییر، وضعیت خود را تغییر داد، از سازوکار اخطار "
-"سیستم KDE استفاده شود"
+"سیستم ChoutesOS استفاده شود"
 
 #: ui/ModifierKeys.qml:126
 #, fuzzy, kde-format

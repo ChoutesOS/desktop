@@ -488,8 +488,8 @@ msgstr "Teal Redup"
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
-msgid "Plasma Blue"
-msgstr "Biru Plasma"
+msgid "ChoutesOS Blue"
+msgstr "Biru ChoutesOS"
 
 #: src/ui/PicturesSheet.qml:39
 #, kde-format

@@ -202,8 +202,8 @@ msgstr "Nasnavkirin &Bi kar bîne"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
-msgid "KDE Network Wizard"
-msgstr "KDE Sêrbaza Torê"
+msgid "ChoutesOS Network Wizard"
+msgstr "ChoutesOS Sêrbaza Torê"
 
 #: main.cpp:25
 #, kde-format

@@ -128,8 +128,8 @@ msgstr "Preveni --applica ab dishabilitar lemodo automatic"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
-msgstr "Refixa le disposition de scriptorio de Plasma"
+msgid "Reset the ChoutesOS Desktop layout"
+msgstr "Refixa le disposition de scriptorio de ChoutesOS"
 
 #: ui/ConfirmDeletionDialog.qml:16
 #, kde-format
@@ -249,10 +249,10 @@ msgstr "Salveguarda Thema Currente"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
-"Preferentias de thema e apparentia currente de Plasma essera salveguardate "
+"Preferentias de thema e apparentia currente de ChoutesOS essera salveguardate "
 "in un nove thema global."
 
 #: ui/LookAndFeelSnapshot.qml:69
@@ -374,8 +374,8 @@ msgstr "Icones"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
-msgstr "Stilo de Plasma"
+msgid "ChoutesOS Style"
+msgstr "Stilo de ChoutesOS"
 
 #: ui/MoreOptions.qml:75
 #, kde-format

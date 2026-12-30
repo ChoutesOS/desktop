@@ -23,7 +23,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "אלקנה ברדוגו,צוות התרגום של KDE ישראל"
+msgstr "אלקנה ברדוגו,צוות התרגום של ChoutesOS ישראל"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -126,7 +126,7 @@ msgstr "למנוע מ־‎--apply להשבית את המצב האוטומטי"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "איפוס פריסת שולחן העבודה פלזמה"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -247,7 +247,7 @@ msgstr "שמירת ערכת העיצוב הנוכחית"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 "המראה הנוכחי והגדרות ערכת העיצוב של פלזמה יישמרו בערכת עיצוב מקיפה חדשה."
@@ -370,7 +370,7 @@ msgstr "סמלים"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "סגנון פלזמה"
 
 #: ui/MoreOptions.qml:75

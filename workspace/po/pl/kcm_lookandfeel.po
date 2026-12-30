@@ -128,7 +128,7 @@ msgstr "--apply ma nie wyłączać trybu samoczynnego"
 
 #: tool/lnftool.cpp:53
 #, kde-format
-msgid "Reset the Plasma Desktop layout"
+msgid "Reset the ChoutesOS Desktop layout"
 msgstr "Wyzeruj układ pulpitu Plazmy"
 
 #: ui/ConfirmDeletionDialog.qml:16
@@ -249,7 +249,7 @@ msgstr "Zapisz bieżący wygląd"
 #, kde-format
 msgctxt "@info"
 msgid ""
-"Plasma’s current appearance and theme settings will be saved in a new global "
+"ChoutesOS’s current appearance and theme settings will be saved in a new global "
 "theme."
 msgstr ""
 "Obecny wygląd i jego ustawienia zostaną zapisane jako nowy globalny wygląd."
@@ -372,7 +372,7 @@ msgstr "Ikony"
 
 #: ui/MoreOptions.qml:74
 #, kde-format
-msgid "Plasma Style"
+msgid "ChoutesOS Style"
 msgstr "Wygląd Plazmy"
 
 #: ui/MoreOptions.qml:75

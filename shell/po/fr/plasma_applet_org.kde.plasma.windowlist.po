@@ -184,8 +184,8 @@ msgstr "Aucune fenêtre ouverte"
 #: main.qml:358
 #, kde-format
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
-msgid "Plasma Desktop"
-msgstr "Bureau Plasma"
+msgid "ChoutesOS Desktop"
+msgstr "Bureau ChoutesOS"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Afficher le nom des applications actives sur le bouton de panneaux"

@@ -192,41 +192,41 @@ msgstr "Filtre"
 #: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
-"This widget was written for an unknown older version of Plasma and is not "
-"compatible with Plasma %1. Please contact the widget's author for an updated "
+"This widget was written for an unknown older version of ChoutesOS and is not "
+"compatible with ChoutesOS %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"Acest control grafic a fost scris pentru o versiune Plasma necunoscută și nu "
-"e compatibil cu Plasma %1. Contactați autorul controlului grafic pentru o "
+"Acest control grafic a fost scris pentru o versiune ChoutesOS necunoscută și nu "
+"e compatibil cu ChoutesOS %1. Contactați autorul controlului grafic pentru o "
 "versiune mai nouă."
 
 #: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"Acest control grafic a fost scris pentru Plasma %1 și nu e compatibil cu "
-"Plasma %2. Contactați autorul controlului grafic pentru o versiune mai nouă."
+"Acest control grafic a fost scris pentru ChoutesOS %1 și nu e compatibil cu "
+"ChoutesOS %2. Contactați autorul controlului grafic pentru o versiune mai nouă."
 
 #: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
-"Please update Plasma in order to use the widget."
+"This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. "
+"Please update ChoutesOS in order to use the widget."
 msgstr ""
-"Acest control grafic a fost scris pentru Plasma %1 și nu e compatibil cu "
-"Plasma %2. Actualizați Plasma pentru a folosi controlul grafic."
+"Acest control grafic a fost scris pentru ChoutesOS %1 și nu e compatibil cu "
+"ChoutesOS %2. Actualizați ChoutesOS pentru a folosi controlul grafic."
 
 #: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
-"This widget was written for Plasma %1 and is not compatible with the older "
-"version of Plasma installed on this system. Please update Plasma in order to "
+"This widget was written for ChoutesOS %1 and is not compatible with the older "
+"version of ChoutesOS installed on this system. Please update ChoutesOS in order to "
 "use the widget."
 msgstr ""
-"Acest control grafic a fost scris pentru Plasma %1 și nu e compatibil cu "
-"versiunea mai veche de Plasma instalată în acest sistem. Actualizați Plasma "
+"Acest control grafic a fost scris pentru ChoutesOS %1 și nu e compatibil cu "
+"versiunea mai veche de ChoutesOS instalată în acest sistem. Actualizați ChoutesOS "
 "pentru a folosi controlul grafic."
 
 #: shellprivate/widgetexplorer.cpp:110
@@ -378,8 +378,8 @@ msgstr "Categorii:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
-msgid "Download New Plasma Widgets"
-msgstr "Descarcă controale Plasma noi"
+msgid "Download New ChoutesOS Widgets"
+msgstr "Descarcă controale ChoutesOS noi"
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format

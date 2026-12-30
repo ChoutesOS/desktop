@@ -116,7 +116,7 @@ msgstr ""
 #, fuzzy, kde-format
 msgctxt "Building name"
 msgid "Dev-Building"
-msgstr "KDE Plasma 6.0 Dev"
+msgstr "ChoutesOS 6.0 Dev"
 
 #: exampleutility.cpp:97
 #, fuzzy, kde-format
@@ -541,7 +541,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
-"Learn how to help <link url='%1'>translate KDE software into your language</"
+"Learn how to help <link url='%1'>translate ChoutesOS software into your language</"
 "link>."
 msgstr ""
 

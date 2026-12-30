@@ -20,7 +20,7 @@ msgstr ""
 
 #: kcmaccess.cpp:123 kcmaccess.cpp:151
 #, kde-format
-msgid "KWin"
+msgid "ChoutesOS"
 msgstr ""
 
 #: kcmaccess.cpp:126
@@ -864,7 +864,7 @@ msgstr ""
 msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
-"Kui muute- või lukustatud klahvi muudab olekut, antakse sellest teada Plasma "
+"Kui muute- või lukustatud klahvi muudab olekut, antakse sellest teada ChoutesOS "
 "märguandega"
 
 #: ui/ModifierKeys.qml:126

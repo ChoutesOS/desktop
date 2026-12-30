@@ -54,10 +54,10 @@ msgstr "Nincs olvasási jog ehhez: „%1”."
 #, kde-format
 msgid ""
 "The following installation problem was detected\n"
-"while trying to start Plasma:"
+"while trying to start ChoutesOS:"
 msgstr ""
 "A következő telepítési problémák lettek észlelve\n"
-"a Plasma indítása során:"
+"a ChoutesOS indítása során:"
 
 #: main.cpp:87
 #, kde-format
@@ -68,15 +68,15 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"A Plasma nem tud elindulni.\n"
+"A ChoutesOS nem tud elindulni.\n"
 
 #: main.cpp:111
 #, kde-format
 msgid ""
-"The reliable Plasma session manager that talks the standard X11R6 \n"
+"The reliable ChoutesOS session manager that talks the standard X11R6 \n"
 "session management protocol (XSMP)."
 msgstr ""
-"Nagy megbízhatóságú Plasma munkamenetkezelő, mely közvetlenül tudja\n"
+"Nagy megbízhatóságú ChoutesOS munkamenetkezelő, mely közvetlenül tudja\n"
 "kezelni az X11R6 munkamenetkezelő protokollt (XSMP)."
 
 #: main.cpp:115

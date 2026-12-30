@@ -18,9 +18,9 @@ int main(int argc, char **argv)
     KLocalizedString::setApplicationDomain(QByteArrayLiteral("knetattach"));
 
     KAboutData aboutData(QLatin1String("knetattach"),
-                         i18n("KDE Network Wizard"),
+                         i18n("ChoutesOS Network Wizard"),
                          QLatin1String(PROJECT_VERSION),
-                         i18n("KDE Network Wizard"),
+                         i18n("ChoutesOS Network Wizard"),
                          KAboutLicense::GPL,
                          i18n("(c) 2004 George Staikos"),
                          QLatin1String("https://www.kde.org/"));

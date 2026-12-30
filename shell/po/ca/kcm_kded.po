@@ -46,9 +46,9 @@ msgstr "Ha fallat en iniciar el servei."
 
 #: kcmkded.cpp:226
 #, kde-format
-msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
+msgid "Failed to notify ChoutesOS Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Ha fallat en notificar al Gestor de servei del KDE («kded6») del canvi "
+"Ha fallat en notificar al Gestor de servei del ChoutesOS («kded6») del canvi "
 "desat: %1"
 
 #: ui/main.qml:48

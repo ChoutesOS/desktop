@@ -36,13 +36,13 @@ msgstr "أعد التّشغيل"
 #: ui/main.qml:46
 #, kde-format
 msgctxt "@title:group"
-msgid "Plasma"
+msgid "ChoutesOS"
 msgstr "بلازما"
 
 #: ui/main.qml:49
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
-msgid "Allow Plasma to show:"
+msgid "Allow ChoutesOS to show:"
 msgstr "اسمح لبلازما لعرض:"
 
 #: ui/main.qml:52
@@ -55,7 +55,7 @@ msgstr "تلميحات اللوح والأداة"
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma panel and desktop widgets to show descriptive tooltips "
+"Allows all ChoutesOS panel and desktop widgets to show descriptive tooltips "
 "when hovered with the pointer. This setting has no effect on the small "
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
@@ -75,7 +75,7 @@ msgstr "نوافذ العرض على الشاشة المنبثقة لتغيير 
 #, kde-format
 msgctxt "@info:whatsthis contextualhelpbutton tooltip"
 msgid ""
-"Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
+"Allows all ChoutesOS widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
 "يسمح لجميع أدوات بلازما بإظهار النوافذ المنبثقة على الشاشة (OSD) لإجراء "
@@ -384,7 +384,7 @@ msgstr "عرض تلميحات اللوح الكبير وتلميحات الأد�
 #: workspaceoptions_plasmasettings.kcfg:10
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display large panel and widget tooltips on hover"
+"Allow ChoutesOS widgets to display large panel and widget tooltips on hover"
 msgstr ""
 "اسمح لأدوات البلازما بعرض تلميحات الأدوات و تلميحات اللوح الكبير عند التحويم"
 
@@ -398,7 +398,7 @@ msgstr "عرض النوافذ المنبثقة الصغيرة لتغيير ال�
 #: workspaceoptions_plasmasettings.kcfg:17
 #, kde-format
 msgid ""
-"Allow Plasma widgets to display small popups for status changes such as "
+"Allow ChoutesOS widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
 "اسمح لأدوات البلازما بعرض نوافذ منبثقة صغيرة لتغيير الحالة مثل السطوع أو "

@@ -42,8 +42,8 @@ msgstr "Tryk på højre kontrol for at gribe markøren"
 #, kde-format
 msgctxt ""
 "Title of nested KWin Wayland with Wayland socket identifier as argument"
-msgid "KDE Wayland Compositor %1"
-msgstr "KDE Wayland-kompositør %1"
+msgid "ChoutesOS Wayland Compositor %1"
+msgstr "ChoutesOS Wayland-kompositør %1"
 
 #: backends/wayland/wayland_output.cpp:495
 #, kde-format
@@ -67,8 +67,8 @@ msgstr "Tryk på højre kontrol for at gribe input"
 
 #: backends/x11/x11_windowed_backend.cpp:501
 #, kde-format
-msgid "KDE Wayland Compositor"
-msgstr "KDE Wayland-kompositør"
+msgid "ChoutesOS Wayland Compositor"
+msgstr "ChoutesOS Wayland-kompositør"
 
 #: core/gpumanager.cpp:278
 #, kde-format
@@ -1287,7 +1287,7 @@ msgstr "Beskeden vises (fuldskærm, grænseløs)"
 
 #: helpers/dialoghelper/dialoghelper.cpp:48 helpers/killer/killer.cpp:146
 #, kde-format
-msgid "KWin helper utility"
+msgid "ChoutesOS helper utility"
 msgstr "KWin-hjælperedskab"
 
 #: helpers/dialoghelper/dialoghelper.cpp:72
@@ -1557,13 +1557,13 @@ msgstr ""
 #: plugins/trackmouse/trackmouse_config.cpp:44
 #: plugins/windowview/kcm/windowvieweffectkcm.cpp:36
 #, kde-format
-msgid "KWin"
-msgstr "KWin"
+msgid "ChoutesOS"
+msgstr "ChoutesOS"
 
 #: main.cpp:180 main.cpp:198
 #, kde-format
-msgid "KDE window manager"
-msgstr "KDE vindueshåndtering"
+msgid "ChoutesOS window manager"
+msgstr "ChoutesOS vindueshåndtering"
 
 #: main.cpp:182
 #, kde-format
@@ -1735,8 +1735,8 @@ msgstr ""
 
 #: main_wayland.cpp:443
 #, kde-format
-msgid "Input method that KWin starts."
-msgstr "Inputmetode som KWin starter."
+msgid "Input method that ChoutesOS starts."
+msgstr "Inputmetode som ChoutesOS starter."
 
 #: main_wayland.cpp:449
 #, kde-format
@@ -1760,8 +1760,8 @@ msgstr "Deaktivér integration med KActivities."
 
 #: main_wayland.cpp:466
 #, kde-format
-msgid "Exit after the session application, which is started by KWin, closed."
-msgstr "Afslut efter sessionsprogrammet, som startes af KWin, lukkes."
+msgid "Exit after the session application, which is started by ChoutesOS, closed."
+msgstr "Afslut efter sessionsprogrammet, som startes af ChoutesOS, lukkes."
 
 #: main_wayland.cpp:471
 #, kde-format
@@ -4476,7 +4476,7 @@ msgstr ""
 #, kde-format
 msgctxt "Introductory text shown in the support information."
 msgid ""
-"KWin Support Information:\n"
+"ChoutesOS Support Information:\n"
 "The following information should be used when requesting support on e.g. "
 "https://discuss.kde.org.\n"
 "It provides information about the currently running instance, which options "
