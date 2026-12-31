@@ -5,7 +5,9 @@ name: Build
 on:
   push:
     branches: [main]
+    paths-ignore: ['**.md', 'LICENSE', '.github/ISSUE_TEMPLATE/**', '.github/*.md']
   pull_request:
+    paths-ignore: ['**.md', 'LICENSE', '.github/ISSUE_TEMPLATE/**', '.github/*.md']
   workflow_dispatch:
 
 permissions:
