@@ -9,6 +9,10 @@ on:
   pull_request:
     paths-ignore: ['**.md', 'LICENSE', '.github/ISSUE_TEMPLATE/**', '.github/*.md']
   workflow_dispatch:
+    inputs:
+      theme_ref:
+        description: Branch of ChoutesOS/packaging whose theme packages the VM test uses
+        default: desktop-shell
 
 permissions:
   contents: read
@@ -43,8 +47,44 @@ jobs:
           path: /tmp/pkg/*.pkg.tar.zst
           retention-days: 14
 
+  # The ChoutesOS look for the VM test, built from the packaging branch where it is being worked
+  # on, so the screenshots show the current look and not only the published one.
+  theme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    container: archlinux:latest
+    continue-on-error: true
+    steps:
+      - name: Build tools
+        run: |
+          pacman -Syu --noconfirm --needed base-devel git python gtk-update-icon-cache \
+            plasma-desktop plasma-workspace kwin breeze papirus-icon-theme inter-font ttf-jetbrains-mono \
+            noto-fonts sddm ocean-sound-theme kirigami-addons qt6-tools imagemagick kconfig \
+            cmake extra-cmake-modules gettext libplasma plasma5support qt6-websockets qt6-5compat kirigami \
+            kdecoration kcmutils kcolorscheme kguiaddons kiconthemes kwindowsystem qt6-svg polkit layer-shell-qt qt6-declarative \
+            ninja kio kglobalaccel kservice kjobwidgets kcoreaddons plasma-activities plasma-activities-stats kpackage
+      - uses: actions/checkout@v4
+        with:
+          repository: ChoutesOS/packaging
+          ref: ${{ inputs.theme_ref || 'desktop-shell' }}
+      - name: Build the theme packages
+        run: |
+          useradd -m builder
+          chown -R builder: "${GITHUB_WORKSPACE}"
+          for p in choutes-decoration choutes-motion choutes-music-widgets choutes-polkit-agent choutes-memory choutes-ui choutes-shell choutes-plasma-theme; do
+            [ -d "packages/${p}" ] || continue
+            runuser -u builder -- bash -c "cd packages/${p} && PKGDEST=/tmp/theme makepkg --nodeps --force --noconfirm" || exit 1
+          done
+          ls -l /tmp/theme
+      - uses: actions/upload-artifact@v4
+        with:
+          name: theme-packages
+          path: /tmp/theme/*.pkg.tar.zst
+          retention-days: 7
+
   vm:
-    needs: build
+    needs: [build, theme]
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -57,6 +97,11 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: packages
+          path: /tmp/pkg
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: theme-packages
           path: /tmp/pkg
       - name: QEMU
         run: |

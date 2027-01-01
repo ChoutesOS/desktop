@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # Boots the official cloud image of the base system in QEMU, installs the desktop packages built
-# by the CI in place of the upstream ones, adds the ChoutesOS look from packages.choutes.com, logs
-# a test user in and takes screenshots: the desktop, the desktop and taskbar menus (no Edit Mode,
-# no taskbar settings, no widget adding), the same in Malay, and checks that nothing collects
-# usage statistics. Only for testing: nothing is signed or published.
+# by the CI in place of the upstream ones, adds the ChoutesOS look (the theme packages given with
+# the desktop packages, or else the published ones from packages.choutes.com), logs a test user in
+# and takes screenshots: the desktop, the desktop, taskbar and clock menus (no Edit Mode, no taskbar
+# settings, no widget adding), Start and the tray, the same in Malay, and checks that nothing
+# collects usage statistics. Only for testing: nothing is signed or published.
 # Usage: vm.sh OUTPUT_DIRECTORY KEYRING_DIRECTORY PACKAGE_FILE...
 set -u
 out="$1"
@@ -49,9 +50,19 @@ menus() {
   q click right; sleep 3
   shot "${tag}-2-desktop-menu"
   q keys esc; sleep 2
-  q move $((W / 2 - 200)) $((H - 24)); sleep 1; q click right; sleep 3
+  q move $((W / 2 - 56)) $((H - 30)); sleep 1; q click right; sleep 3
   shot "${tag}-3-taskbar-menu"
   q keys esc; sleep 2
+  q move $((W - 140)) $((H - 30)); sleep 1; q click right; sleep 3
+  shot "${tag}-3b-clock-menu"
+  q keys esc; sleep 2
+  q move 34 $((H - 30)); sleep 1; q click; sleep 4
+  shot "${tag}-5-start"
+  q keys esc; sleep 2
+  q move $((W - 145)) $((H - 30)); sleep 1; q click; sleep 4
+  shot "${tag}-6-tray"
+  q keys esc; sleep 2
+  q move $((W / 2)) $((H / 3)); sleep 1
   # The shortcut that used to open Edit Mode does nothing now.
   vs 'qdbus6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.setEditMode true; qdbus6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.editMode' || true
   sleep 3
@@ -89,7 +100,14 @@ vm 'sudo pacman -Sy --noconfirm archlinux-keyring > /dev/null && sudo pacman -Su
   sudo pacman-key --add ~/choutes.gpg > /dev/null 2>&1
   while read -r line; do sudo pacman-key --lsign-key "${line%%:*}" > /dev/null 2>&1; done < ~/choutes-trusted
   printf "\n[choutes]\nServer = https://packages.choutes.com/\$arch\n" | sudo tee -a /etc/pacman.conf > /dev/null
-  sudo pacman -Sy --noconfirm --needed choutes-wallpapers choutes-plasma-theme > /tmp/choutes.log 2>&1; echo "ChoutesOS look: $?"; tail -3 /tmp/choutes.log
+  theme=$(ls ~/choutes-*.pkg.tar.zst | grep -v /choutes-desktop-)
+  if [ -n "${theme}" ]; then
+    echo "--- ChoutesOS look from the theme packages given:"; ls ${theme} | xargs -n1 basename
+    sudo pacman -Sy --noconfirm --needed choutes-wallpapers > /tmp/choutes.log 2>&1
+    sudo pacman -U --noconfirm --ask 4 ${theme} >> /tmp/choutes.log 2>&1; echo "ChoutesOS look: $?"; tail -3 /tmp/choutes.log
+  else
+    sudo pacman -Sy --noconfirm --needed choutes-wallpapers choutes-plasma-theme > /tmp/choutes.log 2>&1; echo "ChoutesOS look (published): $?"; tail -3 /tmp/choutes.log
+  fi
   pacman -Q | grep -E "^(choutes-desktop|kwin|plasma-workspace|libplasma|breeze) "
   echo "--- usage statistics:"; pacman -Qq | grep -i -E "userfeedback|telemetry|drkonqi" || echo none
   ldd /usr/bin/plasmashell | grep -i feedback || echo "plasmashell links no feedback library"
