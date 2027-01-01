@@ -5,516 +5,455 @@
 # Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>, 2010.
 msgid ""
 msgstr ""
-"Project-Id-Version: plasma_applet_notifications\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-09-10 00:49+0000\n"
-"PO-Revision-Date: 2010-05-30 19:23+0800\n"
-"Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
-"Language-Team: Malay <translation-team-ms@lists.sourceforge.net>\n"
+"Project-Id-Version: plasma_applet_org.kde.plasma.notifications\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
-"X-Generator: KBabel 1.11.4\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: components/ActionContainer.qml:96
 #, kde-format
 msgctxt "Reply to message"
 msgid "Reply"
-msgstr ""
+msgstr "Balas"
 
 #: components/EditContextMenu.qml:32
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Link Address"
-msgstr ""
+msgstr "Salin Alamat Pautan"
 
 #: components/EditContextMenu.qml:44
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
-msgstr ""
+msgstr "Salin"
 
 #: components/EditContextMenu.qml:61
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Select All"
-msgstr ""
+msgstr "Pilih Semua"
 
 #: components/HeadingButtons.qml:80
 #, kde-format
 msgctxt "Notification was added less than a minute ago, keep short"
 msgid "Just now"
-msgstr ""
+msgstr "Baru sahaja"
 
 #: components/HeadingButtons.qml:86
 #, kde-format
 msgctxt "Notification was added minutes ago, keep short"
 msgid "%1 min ago"
 msgid_plural "%1 min ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 min lalu"
 
 #: components/HeadingButtons.qml:121
 #, kde-format
 msgctxt "seconds remaining, keep short"
 msgid "%1 s remaining"
 msgid_plural "%1 s remaining"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 s lagi"
 
 #: components/HeadingButtons.qml:125
 #, kde-format
 msgctxt "minutes remaining, keep short"
 msgid "%1 min remaining"
 msgid_plural "%1 min remaining"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 min lagi"
 
 #: components/HeadingButtons.qml:130
 #, kde-format
 msgctxt "hours remaining, keep short"
 msgid "%1 h remaining"
 msgid_plural "%1 h remaining"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 j lagi"
 
 #: components/HeadingButtons.qml:150
 #, kde-format
 msgid "Configure"
-msgstr ""
+msgstr "Tetapkan"
 
 #: components/HeadingButtons.qml:167
 #, kde-format
 msgctxt "Opposite of minimize"
 msgid "Restore"
-msgstr ""
+msgstr "Pulihkan"
 
 #: components/HeadingButtons.qml:168
 #, kde-format
 msgid "Minimize"
-msgstr ""
+msgstr "Minimumkan"
 
 #: components/HeadingButtons.qml:191
 #, kde-format
 msgid "Close"
-msgstr ""
+msgstr "Tutup"
 
 #: components/JobDetails.qml:37
 #, kde-format
 msgctxt "Row description, e.g. Source"
 msgid "%1:"
-msgstr ""
+msgstr "%1:"
 
 #: components/JobDetails.qml:118
 #, kde-format
 msgctxt "How many bytes have been copied"
 msgid "%2 of %1"
-msgstr ""
+msgstr "%2 daripada %1"
 
 #: components/JobDetails.qml:122
 #, kde-format
 msgctxt "How many files have been copied"
 msgid "%3 of %2 file"
 msgid_plural "%3 of %2 files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%3 daripada %2 fail"
 
 #: components/JobDetails.qml:125
 #, kde-format
 msgctxt "How many dirs have been copied"
 msgid "%3 of %2 folder"
 msgid_plural "%3 of %2 folders"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%3 daripada %2 folder"
 
 #: components/JobDetails.qml:128
 #, kde-format
 msgctxt "How many items (that includes files and dirs) have been copied"
 msgid "%3 of %2 item"
 msgid_plural "%3 of %2 items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%3 daripada %2 item"
 
 #: components/JobDetails.qml:137
 #, kde-format
 msgid "%1 file"
 msgid_plural "%1 files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 fail"
 
 #: components/JobDetails.qml:139
 #, kde-format
 msgid "%1 folder"
 msgid_plural "%1 folders"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 folder"
 
 #: components/JobDetails.qml:141
 #, kde-format
 msgid "%1 item"
 msgid_plural "%1 items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 item"
 
-#: components/JobDetails.qml:158 components/SpeedChart.qml:75
-#: components/SpeedChart.qml:103 components/SpeedChart.qml:204
-#: components/SpeedChart.qml:217
+#: components/JobDetails.qml:158 components/SpeedChart.qml:75 components/SpeedChart.qml:103 components/SpeedChart.qml:204 components/SpeedChart.qml:217
 #, kde-format
 msgctxt "Bytes per second"
 msgid "%1/s"
-msgstr ""
+msgstr "%1/s"
 
 #: components/JobItem.qml:57
 #, kde-format
 msgctxt "Hides/expands item details"
 msgid "Details"
-msgstr ""
+msgstr "Butiran"
 
 #: components/JobItem.qml:78
-#, fuzzy, kde-format
-#| msgid "Resume job"
+#, kde-format
 msgctxt "Resume paused job"
 msgid "Resume"
-msgstr "Sambung tugas"
+msgstr "Sambung"
 
 #: components/JobItem.qml:79
-#, fuzzy, kde-format
-#| msgid "Pause job"
+#, kde-format
 msgctxt "Pause running job"
 msgid "Pause"
-msgstr "Jeda tugas"
+msgstr "Jeda"
 
 #: components/JobItem.qml:93
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Cancel running job"
 msgid "Cancel"
-msgstr "Batal tugas"
+msgstr "Batal"
 
 #: components/JobItem.qml:125 components/ThumbnailStrip.qml:154
 #, kde-format
 msgid "More Options…"
-msgstr ""
+msgstr "Pilihan Lain…"
 
 #: components/JobItem.qml:153
 #, kde-format
 msgid "Open"
-msgstr ""
+msgstr "Buka"
 
 #: components/JobItem.qml:160 filemenu.cpp:117
 #, kde-format
 msgid "Open Containing Folder"
-msgstr ""
+msgstr "Buka Folder Induk"
 
 #: components/NotificationReplyField.qml:39
 #, kde-format
 msgctxt "Text field placeholder"
 msgid "Type a reply…"
-msgstr ""
+msgstr "Taip balasan…"
 
 #: components/NotificationReplyField.qml:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Send"
-msgstr ""
+msgstr "Hantar"
 
 #: components/SpeedChart.qml:155
 #, kde-format
 msgid "Speed"
-msgstr ""
+msgstr "Kelajuan"
 
 #: components/SpeedChart.qml:212
 #, kde-format
 msgid "Average Speed"
-msgstr ""
+msgstr "Kelajuan Purata"
 
 #: components/SpeedChart.qml:272
 #, kde-format
 msgctxt "Percentage of a job"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: components/Summary.qml:36
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Job name, e.g. Copying is paused"
 msgid "%1 (Paused)"
-msgstr "Terhenti"
+msgstr "%1 (Dijeda)"
 
 #: components/Summary.qml:41
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Job name, e.g. Copying has failed"
 msgid "%1 (Failed)"
-msgstr "Terhenti"
+msgstr "%1 (Gagal)"
 
 #: components/Summary.qml:43
 #, kde-format
 msgid "Job Failed"
-msgstr ""
+msgstr "Tugas Gagal"
 
 #: components/Summary.qml:47
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Job name, e.g. Copying has finished"
 msgid "%1 (Finished)"
-msgstr "Terhenti"
+msgstr "%1 (Selesai)"
 
 #: components/Summary.qml:49
 #, kde-format
 msgid "Job Finished"
-msgstr ""
+msgstr "Tugas Selesai"
 
 #: fileinfo.cpp:186
 #, kde-format
 msgid "Open with %1"
-msgstr ""
+msgstr "Buka dengan %1"
 
 #: fileinfo.cpp:190
 #, kde-format
 msgid "Open with…"
-msgstr ""
+msgstr "Buka dengan…"
 
 #: filemenu.cpp:131
 #, kde-format
 msgid "&Copy"
-msgstr ""
+msgstr "&Salin"
 
 #: filemenu.cpp:140
 #, kde-format
 msgctxt "@action:incontextmenu"
 msgid "Copy Location"
-msgstr ""
+msgstr "Salin Lokasi"
 
 #: filemenu.cpp:198
 #, kde-format
 msgid "Properties"
-msgstr ""
+msgstr "Sifat"
 
 #: FullRepresentation.qml:81
 #, kde-format
 msgid "Do not disturb"
-msgstr ""
+msgstr "Jangan ganggu"
 
 #: FullRepresentation.qml:131
 #, kde-format
 msgid "For 1 hour"
-msgstr ""
+msgstr "Selama 1 jam"
 
 #: FullRepresentation.qml:136
 #, kde-format
 msgid "For 4 hours"
-msgstr ""
+msgstr "Selama 4 jam"
 
 #: FullRepresentation.qml:145
 #, kde-format
 msgid "Until this evening"
-msgstr ""
+msgstr "Sehingga petang ini"
 
 #: FullRepresentation.qml:155
 #, kde-format
 msgid "Until tomorrow morning"
-msgstr ""
+msgstr "Sehingga esok pagi"
 
 #: FullRepresentation.qml:167
 #, kde-format
 msgid "Until Monday"
-msgstr ""
+msgstr "Sehingga Isnin"
 
 #: FullRepresentation.qml:174
 #, kde-format
 msgid "Until manually disabled"
-msgstr ""
+msgstr "Sehingga dimatikan sendiri"
 
 #: FullRepresentation.qml:226
 #, kde-format
 msgctxt "Do not disturb until date"
 msgid "Automatically ends: %1"
-msgstr ""
+msgstr "Tamat secara automatik: %1"
 
 #: FullRepresentation.qml:238
 #, kde-format
 msgctxt "Do not disturb until app has finished (reason)"
 msgid "While %1 is active (%2)"
-msgstr ""
+msgstr "Semasa %1 aktif (%2)"
 
 #: FullRepresentation.qml:240
 #, kde-format
 msgctxt "Do not disturb until app has finished"
 msgid "While %1 is active"
-msgstr ""
+msgstr "Semasa %1 aktif"
 
 #: FullRepresentation.qml:246
 #, kde-format
 msgctxt "Do not disturb because external mirrored screens connected"
 msgid "Screens are mirrored"
-msgstr ""
+msgstr "Skrin sedang dicerminkan"
 
 #: FullRepresentation.qml:250
 #, kde-format
 msgctxt "Do not disturb because fullscreen app is focused"
 msgid "Fullscreen app is focused"
-msgstr ""
+msgstr "Aplikasi skrin penuh sedang difokuskan"
 
 #: FullRepresentation.qml:510 FullRepresentation.qml:516
 #, kde-format
 msgctxt "@action:button"
 msgid "View"
-msgstr ""
+msgstr "Lihat"
 
 #: FullRepresentation.qml:597
 #, kde-format
 msgid "Close Group"
-msgstr ""
+msgstr "Tutup Kumpulan"
 
 #: FullRepresentation.qml:619
 #, kde-format
 msgid "Show Fewer"
-msgstr ""
+msgstr "Tunjukkan Kurang"
 
 #: FullRepresentation.qml:621
 #, kde-format
 msgctxt "Expand to show n more notifications"
 msgid "Show %1 More"
-msgstr ""
+msgstr "Tunjukkan %1 Lagi"
 
 #: FullRepresentation.qml:650 main.qml:108
-#, fuzzy, kde-format
+#, kde-format
 msgid "No unread notifications"
-msgstr "Pemberitahuan"
+msgstr "Tiada pemberitahuan belum dibaca"
 
 #: FullRepresentation.qml:665 main.qml:77
-#, fuzzy, kde-format
+#, kde-format
 msgid "Notification service not available"
-msgstr "Tiada pemberitahuan dan tiada tugas"
+msgstr "Perkhidmatan pemberitahuan tidak tersedia"
 
 #: FullRepresentation.qml:667
 #, kde-format
 msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2'"
-msgstr ""
+msgstr "Pemberitahuan kini disediakan oleh '%1 %2'"
 
 #: globalshortcuts.cpp:24
 #, kde-format
 msgid "Toggle do not disturb"
-msgstr ""
+msgstr "Togol jangan ganggu"
 
 #: globalshortcuts.cpp:33
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action"
 msgid "Clear Notification History"
-msgstr "Pemberitahuan"
+msgstr "Kosongkan Sejarah Pemberitahuan"
 
 #: globalshortcuts.cpp:52
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "OSD popup, keep short"
 msgid "Notifications Off"
-msgstr "Pemberitahuan"
+msgstr "Pemberitahuan Dimatikan"
 
 #: globalshortcuts.cpp:53
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "OSD popup, keep short"
 msgid "Notifications On"
-msgstr "Pemberitahuan"
+msgstr "Pemberitahuan Dihidupkan"
 
 #: globalshortcuts.cpp:68
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label OSD popup, keep short"
 msgid "Notification history cleared"
-msgstr "Pemberitahuan"
+msgstr "Sejarah pemberitahuan dikosongkan"
 
 #: main.qml:61
 #, kde-format
 msgid "%1 running job"
 msgid_plural "%1 running jobs"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 tugas sedang berjalan"
 
 #: main.qml:65
 #, kde-format
 msgctxt "Job title (percentage)"
 msgid "%1 (%2%)"
-msgstr ""
+msgstr "%1 (%2%)"
 
 #: main.qml:70
 #, kde-format
 msgid "%1 running job (%2%)"
 msgid_plural "%1 running jobs (%2%)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 tugas sedang berjalan (%2%)"
 
 #: main.qml:83
-#, fuzzy, kde-format
+#, kde-format
 msgid "%1 unread notification"
 msgid_plural "%1 unread notifications"
-msgstr[0] "Pemberitahuan"
-msgstr[1] "Pemberitahuan"
+msgstr[0] "%1 pemberitahuan belum dibaca"
 
 #: main.qml:88
-#, fuzzy, kde-format
+#, kde-format
 msgid "%1 active notification"
 msgid_plural "%1 active notifications"
-msgstr[0] "Pemberitahuan"
-msgstr[1] "Pemberitahuan"
+msgstr[0] "%1 pemberitahuan aktif"
 
 #: main.qml:101
 #, kde-format
 msgid "Do not disturb until %1; middle-click to exit now"
-msgstr ""
+msgstr "Jangan ganggu sehingga %1; klik tengah untuk keluar sekarang"
 
 #: main.qml:104
 #, kde-format
 msgid "Do not disturb mode active; middle-click to exit"
-msgstr ""
+msgstr "Mod jangan ganggu aktif; klik tengah untuk keluar"
 
 #: main.qml:110
 #, kde-format
 msgid "Middle-click to enter do not disturb mode"
-msgstr ""
+msgstr "Klik tengah untuk masuk mod jangan ganggu"
 
 #: main.qml:245
-#, fuzzy, kde-format
+#, kde-format
 msgid "Clear All Notifications"
-msgstr "Pemberitahuan"
+msgstr "Kosongkan Semua Pemberitahuan"
 
 #: main.qml:264
 #, kde-format
 msgid "&Configure Event Notifications and Actions…"
-msgstr ""
-
-#, fuzzy
-#~ msgid "No unread notifications."
-#~ msgstr "Pemberitahuan"
-
-#, fuzzy
-#~ msgid "Information"
-#~ msgstr "Maklumat"
-
-#, fuzzy
-#~ msgid "Show application and system notifications"
-#~ msgstr "Pemberitahuan"
-
-#, fuzzy
-#~ msgid "Show a history of notifications"
-#~ msgstr "Pemberitahuan"
-
-#, fuzzy
-#~ msgid "No notifications or jobs"
-#~ msgstr "Tiada pemberitahuan dan tiada tugas"
-
-#, fuzzy
-#~ msgid "&Application notifications:"
-#~ msgstr "Pemberitahuan"
-
-#, fuzzy
-#~ msgid "All"
-#~ msgstr "Semua"
-
-#~ msgid "More"
-#~ msgstr "Lagi"
-
-#, fuzzy
-#~ msgid "Less"
-#~ msgstr "Kurang"
-
-#, fuzzy
-#~ msgid "Popup"
-#~ msgstr "Pop Keluar"
+msgstr "&Tetapkan Pemberitahuan dan Tindakan Acara…"

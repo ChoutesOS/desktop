@@ -25,6 +25,8 @@ _setup_relations() {
   local p
   provides=()
   conflicts=()
+  # replaces lets a normal system update move an installed base-system package to this one.
+  replaces=("${_replaces[@]}")
   for p in "${_replaces[@]}"; do
     provides+=("${p}=${pkgver}")
     conflicts+=("${p}")

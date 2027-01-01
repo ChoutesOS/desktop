@@ -7,85 +7,63 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_containmentactions_contextmenu\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2010-05-12 21:10+0800\n"
-"Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
-"Language-Team: Malay <translation-team-ms@lists.sourceforge.net>\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: menu.cpp:107
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Show KRunner"
-msgstr ""
+msgstr "Tunjukkan Carian"
 
 #: menu.cpp:112
 #, kde-format
 msgid "Open Terminal"
-msgstr ""
+msgstr "Buka Terminal"
 
 #: menu.cpp:116
-#, fuzzy, kde-format
-#| msgid "Lock Screen"
+#, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Lock Screen"
 msgstr "Kunci Skrin"
 
 #: menu.cpp:125
-#, fuzzy, kde-format
-#| msgid "Lock Screen"
+#, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Show Logout Screen"
-msgstr "Kunci Skrin"
+msgstr "Tunjukkan Skrin Log Keluar"
 
 #: menu.cpp:130
 #, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Display Configuration"
-msgstr ""
+msgstr "Tetapan Paparan"
 
 #: menu.cpp:278
-#, fuzzy, kde-format
-#| msgid "Configure Contextual Menu Plugin"
+#, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Configure Contextual Menu Plugin"
-msgstr "Tetapkan Plugin Konteks Menu"
+msgstr "Tetapkan Pemalam Menu Konteks"
 
 #: menu.cpp:288
-#, fuzzy, kde-format
-#| msgid "[Other Actions]"
+#, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "[Other Actions]"
 msgstr "[Tindakan Lain]"
 
 #: menu.cpp:291
-#, fuzzy, kde-format
-#| msgid "Wallpaper Actions"
+#, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "Wallpaper Actions"
 msgstr "Tindakan Kertas Dinding"
 
 #: menu.cpp:295
-#, fuzzy, kde-format
-#| msgid "[Separator]"
+#, kde-format
 msgctxt "plasma_containmentactions_contextmenu"
 msgid "[Separator]"
-msgstr "[Pengasing]"
-
-#, fuzzy
-#~| msgid "Leave..."
-#~ msgctxt "plasma_containmentactions_contextmenu"
-#~ msgid "Leave…"
-#~ msgstr "Tinggalkan..."
-
-#, fuzzy
-#~| msgid "Run Command..."
-#~ msgctxt "plasma_containmentactions_contextmenu"
-#~ msgid "Run Command..."
-#~ msgstr "Laksanakan Arahan..."
+msgstr "[Pemisah]"

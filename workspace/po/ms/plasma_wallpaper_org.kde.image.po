@@ -5,18 +5,14 @@
 # Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>, 2008.
 msgid ""
 msgstr ""
-"Project-Id-Version: plasma_wallpaper_image\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-21 00:46+0000\n"
-"PO-Revision-Date: 2008-08-29 22:07+0800\n"
-"Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
-"Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
+"Project-Id-Version: plasma_wallpaper_org.kde.image\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -29,118 +25,110 @@ msgid "Your emails"
 msgstr "sharuzzaman@myrealbox.com"
 
 #: imagepackage/contents/ui/AddFileDialog.qml:56
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@title:window"
 msgid "Open Image"
-msgstr "Imej"
+msgstr "Buka Imej"
 
 #: imagepackage/contents/ui/AddFileDialog.qml:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Directory with the wallpaper to show slides from"
-msgstr ""
+msgstr "Direktori dengan kertas dinding untuk tayangan slaid"
 
 #: imagepackage/contents/ui/config.qml:156
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Positioning:"
-msgstr ""
+msgstr "Kedudukan:"
 
 #: imagepackage/contents/ui/config.qml:159
-#, fuzzy, kde-format
-#| msgid "Scaled & Cropped"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled and cropped"
-msgstr "Skala & Pangkas"
+msgstr "Diskala dan dipangkas"
 
 #: imagepackage/contents/ui/config.qml:163
-#, fuzzy, kde-format
-#| msgid "Scaled"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled"
-msgstr "Dengan Skala"
+msgstr "Diskala"
 
 #: imagepackage/contents/ui/config.qml:167
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Scaled, keep proportions"
-msgstr ""
+msgstr "Diskala, kekalkan nisbah"
 
 #: imagepackage/contents/ui/config.qml:171
-#, fuzzy, kde-format
-#| msgid "Centered"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Centered"
-msgstr "Tengah"
+msgstr "Di tengah"
 
 #: imagepackage/contents/ui/config.qml:199
-#, fuzzy, kde-format
-#| msgid "Images"
-msgctxt ""
-"@label:listbox part of a sentence: 'Switch dynamic wallpapers [based on]'"
+#, kde-format
+msgctxt "@label:listbox part of a sentence: 'Switch dynamic wallpapers [based on]'"
 msgid "Switch dynamic wallpapers:"
-msgstr "Imej"
+msgstr "Tukar kertas dinding dinamik:"
 
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on whether the ChoutesOS style is light or dark "
-msgstr ""
+msgstr "Mengikut sama ada gaya ChoutesOS cerah atau gelap "
 
 #: imagepackage/contents/ui/config.qml:209
 #, kde-format
 msgctxt "@item:inlistbox part of a sentence: 'Switch dynamic wallpapers'"
 msgid "Based on the day-night cycle"
-msgstr ""
+msgstr "Mengikut kitaran siang-malam"
 
 #: imagepackage/contents/ui/config.qml:213
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use light variant"
-msgstr ""
+msgstr "Sentiasa guna versi cerah"
 
 #: imagepackage/contents/ui/config.qml:217
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always use dark variant"
-msgstr ""
+msgstr "Sentiasa guna versi gelap"
 
 #: imagepackage/contents/ui/config.qml:231
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
-msgstr ""
+msgstr "Tetapkan…"
 
 #: imagepackage/contents/ui/config.qml:242
 #, kde-format
 msgid "Background:"
-msgstr ""
+msgstr "Latar:"
 
 #: imagepackage/contents/ui/config.qml:243
 #, kde-format
 msgid "Blur"
-msgstr ""
+msgstr "Kabur"
 
 #: imagepackage/contents/ui/config.qml:252
 #, kde-format
 msgid "Solid color"
-msgstr ""
+msgstr "Warna padu"
 
 #: imagepackage/contents/ui/config.qml:263
 #, kde-format
 msgid "Select Background Color"
-msgstr ""
+msgstr "Pilih Warna Latar"
 
 #: imagepackage/contents/ui/main.qml:37
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgid "Open Wallpaper Image"
-msgstr "Imej"
+msgstr "Buka Imej Kertas Dinding"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:88
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgid "Images"
 msgstr "Imej"
 
@@ -148,326 +136,248 @@ msgstr "Imej"
 #, kde-format
 msgctxt "@action:button the thing being added is an image file"
 msgid "Add…"
-msgstr ""
+msgstr "Tambah…"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:93
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Wallpaper Image…"
-msgstr "Imej"
+msgstr "Tambah Imej Kertas Dinding…"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:99
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@action:button the new things being gotten are wallpapers"
 msgid "Get New…"
-msgstr "Imej"
+msgstr "Dapatkan Baharu…"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:100
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@action:button"
 msgid "Get New Wallpaper Images…"
-msgstr "Imej"
+msgstr "Dapatkan Imej Kertas Dinding Baharu…"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:107
 #, kde-format
 msgctxt "@action:button the things being selected are wallpapers"
 msgid "Select All"
-msgstr ""
+msgstr "Pilih Semua"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:108
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All Slides"
-msgstr ""
+msgstr "Pilih Semua Slaid"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:116
 #, kde-format
 msgctxt "@action:button the things being unselected are wallpapers"
 msgid "Select None"
-msgstr ""
+msgstr "Nyahpilih Semua"
 
 #: imagepackage/contents/ui/ThumbnailsComponent.qml:117
 #, kde-format
 msgctxt "@action:button"
 msgid "Unselect All Slides"
-msgstr ""
+msgstr "Nyahpilih Semua Slaid"
 
 #: imagepackage/contents/ui/WallpaperDelegate.qml:33
 #, kde-format
 msgid "Open Containing Folder"
-msgstr ""
+msgstr "Buka Folder Induk"
 
 #: imagepackage/contents/ui/WallpaperDelegate.qml:39
 #, kde-format
 msgid "Restore wallpaper"
-msgstr ""
+msgstr "Pulihkan kertas dinding"
 
 #: imagepackage/contents/ui/WallpaperDelegate.qml:44
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgid "Remove Wallpaper"
-msgstr "Imej"
+msgstr "Buang Kertas Dinding"
 
 #: plasma-apply-wallpaperimage.cpp:28
 #, kde-format
-msgid ""
-"This tool allows you to set an image as the wallpaper for the ChoutesOS session."
-msgstr ""
+msgid "This tool allows you to set an image as the wallpaper for the ChoutesOS session."
+msgstr "Alat ini membolehkan anda menetapkan imej sebagai kertas dinding sesi ChoutesOS."
 
 #: plasma-apply-wallpaperimage.cpp:30
 #, kde-format
-msgid ""
-"An image file or an installed wallpaper kpackage that you wish to set as the "
-"wallpaper for your ChoutesOS session"
-msgstr ""
+msgid "An image file or an installed wallpaper kpackage that you wish to set as the wallpaper for your ChoutesOS session"
+msgstr "Fail imej atau pakej kertas dinding terpasang yang mahu anda tetapkan sebagai kertas dinding sesi ChoutesOS"
 
 #: plasma-apply-wallpaperimage.cpp:33
 #, kde-format
 msgid "Specify the fill mode (e.g., stretch, preserveAspectCrop, etc.)"
-msgstr ""
+msgstr "Nyatakan mod isian (cth. stretch, preserveAspectCrop, dll.)"
 
 #: plasma-apply-wallpaperimage.cpp:58
 #, kde-format
-msgid ""
-"There is a stray single quote in the filename of this wallpaper (') - please "
-"contact the author of the wallpaper to fix this, or rename the file "
-"yourself: %1"
-msgstr ""
+msgid "There is a stray single quote in the filename of this wallpaper (') - please contact the author of the wallpaper to fix this, or rename the file yourself: %1"
+msgstr "Ada satu tanda petik tunggal (') tersesat dalam nama fail kertas dinding ini. Hubungi pembuat kertas dinding untuk membetulkannya, atau namakan semula fail itu sendiri: %1"
 
 #: plasma-apply-wallpaperimage.cpp:96
 #, kde-format
 msgid "Invalid fill mode specified: %1"
-msgstr ""
+msgstr "Mod isian tidak sah: %1"
 
 #: plasma-apply-wallpaperimage.cpp:112
 #, kde-format
 msgid "An error occurred while attempting to set the ChoutesOS wallpaper:\n"
-msgstr ""
+msgstr "Ralat berlaku semasa cuba menetapkan kertas dinding ChoutesOS:\n"
 
 #: plasma-apply-wallpaperimage.cpp:116
 #, kde-format
-msgid ""
-"Successfully set the wallpaper for all desktops to the KPackage based %1"
-msgstr ""
+msgid "Successfully set the wallpaper for all desktops to the KPackage based %1"
+msgstr "Berjaya menetapkan kertas dinding semua desktop kepada pakej %1"
 
 #: plasma-apply-wallpaperimage.cpp:118
 #, kde-format
 msgid "Successfully set the wallpaper for all desktops to the image %1"
-msgstr ""
+msgstr "Berjaya menetapkan kertas dinding semua desktop kepada imej %1"
 
 #: plasma-apply-wallpaperimage.cpp:125
 #, kde-format
-msgid ""
-"The file passed to be set as wallpaper does not exist, or we cannot identify "
-"it as a wallpaper: %1"
-msgstr ""
+msgid "The file passed to be set as wallpaper does not exist, or we cannot identify it as a wallpaper: %1"
+msgstr "Fail yang diberi sebagai kertas dinding tidak wujud, atau tidak dapat dikenal pasti sebagai kertas dinding: %1"
 
 #: plugin/imagebackend.cpp:42
 #, kde-format
 msgid "Next Wallpaper Image"
-msgstr ""
+msgstr "Imej Kertas Dinding Seterusnya"
 
 #. i18n people, this isn't a "word puzzle". there is a specific string format for QFileDialog::setNameFilters
 #: plugin/imagebackend.cpp:384
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgid "Media Files"
-msgstr "Imej"
+msgstr "Fail Media"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:53
 #, kde-format
 msgid "Order:"
-msgstr ""
+msgstr "Susunan:"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:60
 #, kde-format
 msgid "Random"
-msgstr ""
+msgstr "Rawak"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:64
 #, kde-format
 msgid "A to Z"
-msgstr ""
+msgstr "A hingga Z"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:68
 #, kde-format
 msgid "Z to A"
-msgstr ""
+msgstr "Z hingga A"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:72
 #, kde-format
 msgid "Date modified (newest first)"
-msgstr ""
+msgstr "Tarikh diubah (terbaru dahulu)"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:76
 #, kde-format
 msgid "Date modified (oldest first)"
-msgstr ""
+msgstr "Tarikh diubah (terlama dahulu)"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:101
 #, kde-format
 msgid "Group by folders"
-msgstr ""
+msgstr "Kumpulkan mengikut folder"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:113
 #, kde-format
 msgid "Change every:"
-msgstr ""
+msgstr "Tukar setiap:"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:123
 #, kde-format
 msgid "%1 hour"
 msgid_plural "%1 hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 jam"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:143
 #, kde-format
 msgid "%1 minute"
 msgid_plural "%1 minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 minit"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:163
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 saat"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:175
 #, kde-kuit-format
 msgctxt "@info:tooltip"
-msgid ""
-"Set all times to 0 to disable automatic wallpaper changing. You can still "
-"change wallpapers manually with the <interface>Next Wallpaper Image</"
-"interface> menu item in the desktop context menu."
-msgstr ""
+msgid "Set all times to 0 to disable automatic wallpaper changing. You can still change wallpapers manually with the <interface>Next Wallpaper Image</interface> menu item in the desktop context menu."
+msgstr "Tetapkan semua masa kepada 0 untuk mematikan pertukaran kertas dinding automatik. Anda masih boleh menukar kertas dinding sendiri dengan item menu <interface>Imej Kertas Dinding Seterusnya</interface> dalam menu klik kanan desktop."
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:207
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgid "Folders"
-msgstr "Imej"
+msgstr "Folder"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:211
 #, kde-format
 msgctxt "@action button the thing being added is a folder"
 msgid "Add…"
-msgstr ""
+msgstr "Tambah…"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:212
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@action:button"
 msgid "Add Folder…"
-msgstr "Imej"
+msgstr "Tambah Folder…"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:250
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgid "Remove Folder"
-msgstr "Imej"
+msgstr "Buang Folder"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:261
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgid "Open Folder…"
-msgstr "Imej"
+msgstr "Buka Folder…"
 
 #: slideshowpackage/contents/ui/SlideshowComponent.qml:276
 #, kde-format
 msgid "There are no wallpaper locations configured"
-msgstr ""
+msgstr "Tiada lokasi kertas dinding ditetapkan"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:47
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Set as Wallpaper"
-msgstr "Imej"
+msgstr "Tetapkan sebagai Kertas Dinding"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:50
 #, kde-format
 msgctxt "@action:inmenu Set as Desktop Wallpaper"
 msgid "Desktop"
-msgstr ""
+msgstr "Desktop"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:56
 #, kde-format
 msgctxt "@action:inmenu Set as Lockscreen Wallpaper"
 msgid "Lockscreen"
-msgstr ""
+msgstr "Skrin Kunci"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:62
 #, kde-format
 msgctxt "@action:inmenu Set as both lockscreen and Desktop Wallpaper"
 msgid "Both"
-msgstr ""
+msgstr "Kedua-duanya"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:95
 #, kde-kuit-format
 msgctxt "@info %1 is the dbus error message"
 msgid "An error occurred while attempting to set the ChoutesOS wallpaper:<nl/>%1"
-msgstr ""
+msgstr "Ralat berlaku semasa cuba menetapkan kertas dinding ChoutesOS:<nl/>%1"
 
 #: wallpaperfileitemactionplugin/wallpaperfileitemaction.cpp:108
 #, kde-format
 msgid "An error occurred while attempting to open kscreenlockerrc config file."
-msgstr ""
-
-#, fuzzy
-#~| msgid "Tiled"
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Tiled"
-#~ msgstr "Berjubin"
-
-#, fuzzy
-#~| msgid "Images"
-#~ msgctxt "@title:window"
-#~ msgid "Open Media"
-#~ msgstr "Imej"
-
-#, fuzzy
-#~| msgid "Images"
-#~ msgid "Wallpapers"
-#~ msgstr "Imej"
-
-#, fuzzy
-#~| msgid "..."
-#~ msgid "Open..."
-#~ msgstr "..."
-
-#~ msgid "Center Tiled"
-#~ msgstr "Tengah Jubin"
-
-#~ msgid "&Color:"
-#~ msgstr "&Warna:"
-
-#~ msgctxt "Wallpaper info, author name"
-#~ msgid "%1"
-#~ msgstr "%1"
-
-#~ msgid "Email:"
-#~ msgstr "Emel:"
-
-#~ msgid "License:"
-#~ msgstr "Lesen:"
-
-#~ msgid "..."
-#~ msgstr "..."
-
-#~ msgid "Color:"
-#~ msgstr "Warna:"
-
-#~ msgid "Author:"
-#~ msgstr "Pengarang:"
-
-#~ msgid "Browse"
-#~ msgstr "Lungsur"
-
-#~ msgid "&Picture:"
-#~ msgstr "&Gambar:"
+msgstr "Ralat berlaku semasa cuba membuka fail tetapan kscreenlockerrc."

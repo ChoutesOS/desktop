@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Boots the official cloud image of the base system in QEMU, installs the desktop packages built
-# by the CI in place of the upstream ones, adds the ChoutesOS look (the theme packages given with
-# the desktop packages, or else the published ones from packages.choutes.com), logs a test user in
+# Boots the official cloud image of the base system in QEMU, sets it up as a Stable user has it
+# (base desktop and the published ChoutesOS look), then runs an ordinary system update from a
+# repository holding the packages given (the desktop packages built by the CI and the theme
+# packages), which must replace the upstream desktop packages. Then it logs a test user in
 # and takes screenshots: the desktop, the desktop, taskbar and clock menus (no Edit Mode, no taskbar
 # settings, no widget adding), Start and the tray, the same in Malay, and checks that nothing
 # collects usage statistics. Only for testing: nothing is signed or published.
@@ -95,21 +96,24 @@ vm 'sudo pacman -Sy --noconfirm archlinux-keyring > /dev/null && sudo pacman -Su
   mesa kactivitymanagerd kglobalacceld qt6-tools kirigami-addons xdg-desktop-portal-kde plasma-nm networkmanager \
   plasma-pa pipewire-pulse wireplumber krunner kdeplasma-addons plasma-integration layer-shell-qt plasma5support \
   powerdevil > /tmp/pacman.log 2>&1; echo "base: $?"; tail -2 /tmp/pacman.log
-  sudo pacman -U --noconfirm --ask 4 ~/choutes-desktop-*.pkg.tar.zst > /tmp/desktop.log 2>&1; echo "desktop packages: $?"; tail -4 /tmp/desktop.log
-  pacman -Q | grep -E "^(choutes-desktop|kwin|plasma-workspace|plasma-desktop|libplasma|breeze|kscreenlocker|kdecoration) "
   sudo pacman-key --add ~/choutes.gpg > /dev/null 2>&1
   while read -r line; do sudo pacman-key --lsign-key "${line%%:*}" > /dev/null 2>&1; done < ~/choutes-trusted
   printf "\n[choutes]\nServer = https://packages.choutes.com/\$arch\n" | sudo tee -a /etc/pacman.conf > /dev/null
-  theme=$(ls ~/choutes-*.pkg.tar.zst | grep -v /choutes-desktop-)
-  if [ -n "${theme}" ]; then
-    echo "--- ChoutesOS look from the theme packages given:"; ls ${theme} | xargs -n1 basename
-    sudo pacman -Sy --noconfirm --needed choutes-wallpapers > /tmp/choutes.log 2>&1
-    sudo pacman -U --noconfirm --ask 4 ${theme} >> /tmp/choutes.log 2>&1; echo "ChoutesOS look: $?"; tail -3 /tmp/choutes.log
-  else
-    sudo pacman -Sy --noconfirm --needed choutes-wallpapers choutes-plasma-theme > /tmp/choutes.log 2>&1; echo "ChoutesOS look (published): $?"; tail -3 /tmp/choutes.log
-  fi
+  # First the system as a Stable user has it today: the base desktop with the published ChoutesOS look.
+  sudo pacman -Sy --noconfirm --needed choutes-wallpapers choutes-plasma-theme > /tmp/choutes.log 2>&1; echo "Stable look: $?"; tail -3 /tmp/choutes.log
+  # Then an ordinary system update from a repository that holds the new packages, as the update will.
+  sudo mkdir -p /srv/update && sudo cp ~/choutes-*.pkg.tar.zst /srv/update/ && sudo rm -f /srv/update/*-debug-*.pkg.tar.zst
+  echo "--- packages in the update:"; ls /srv/update | grep -c pkg.tar.zst
+  sudo repo-add -q /srv/update/update.db.tar.gz /srv/update/*.pkg.tar.zst
+  printf "\n[update]\nSigLevel = Optional TrustAll\nServer = file:///srv/update\n" | sudo tee -a /etc/pacman.conf > /dev/null
+  sudo pacman -Syu --noconfirm > /tmp/desktop.log 2>&1; echo "system update: $?"
+  grep -E "^:: (Replace|.*conflict)|^error|^warning: .*(replac|conflict)" /tmp/desktop.log | head -20; tail -4 /tmp/desktop.log
+  echo "--- left from the base desktop (should be none):"
+  pacman -Qq kwin plasma-workspace plasma-desktop libplasma breeze breeze-cursors kscreenlocker kdecoration plasma-integration 2>/dev/null || true
+  echo "--- ChoutesOS look now:"; pacman -Q choutes-plasma-theme choutes-shell choutes-terminal 2>&1
   pacman -Q | grep -E "^(choutes-desktop|kwin|plasma-workspace|libplasma|breeze) "
   echo "--- usage statistics:"; pacman -Qq | grep -i -E "userfeedback|telemetry|drkonqi" || echo none
+  pacman -Qi kuserfeedback 2>/dev/null | grep -E "^(Required By|Optional For|Install Reason)"
   ldd /usr/bin/plasmashell | grep -i feedback || echo "plasmashell links no feedback library"
   ls /usr/lib/qt6/plugins/plasma/kcms/systemsettings/ | grep -i feedback || echo "no Feedback settings page"
   echo "--- names:"; plasmashell --help 2>/dev/null | sed -n 2p; kwin_wayland --help 2>/dev/null | sed -n 2p
@@ -117,6 +121,7 @@ vm 'sudo pacman -Sy --noconfirm archlinux-keyring > /dev/null && sudo pacman -Su
   sudo sed -i "s/^#ms_MY.UTF-8/ms_MY.UTF-8/" /etc/locale.gen && sudo locale-gen > /dev/null
   sudo timedatectl set-timezone Asia/Kuala_Lumpur
   printf "KWIN_COMPOSE=O2\n" | sudo tee -a /etc/environment > /dev/null
+  sudo mkdir -p /etc/sddm.conf.d
   printf "[Autologin]\nUser=tester\nSession=plasma\n" | sudo tee /etc/sddm.conf.d/99-desktop-test.conf > /dev/null
   mkdir -p ~/.config
   printf "[KDE]\nLookAndFeelPackage=org.choutes.desktop\n" > ~/.config/kdeglobals

@@ -1,0 +1,54 @@
+# plasma_applet_org.kde.panel Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.panel\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ConfigOverlay.qml:368
+#, kde-format
+msgctxt "@action:inmenu removes widget"
+msgid "Remove"
+msgstr "Buang"
+
+#: ConfigOverlay.qml:378
+#, kde-format
+msgctxt "@action:inmenu opens widget config dialog"
+msgid "Configure…"
+msgstr "Tetapkan…"
+
+#: ConfigOverlay.qml:389
+#, kde-format
+msgctxt "@action:inmenu opens widget alternatives explorer"
+msgid "Show Alternatives…"
+msgstr "Tunjukkan Alternatif…"
+
+#: ConfigOverlay.qml:408
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Spacer width"
+msgstr "Lebar ruang"
+
+#: ConfigOverlay.qml:431
+#, kde-format
+msgctxt "@option:check Whether to allow a spacer widget to fill available space"
+msgid "Flexible size"
+msgstr "Saiz fleksibel"
+
+#: main.qml:467
+#, kde-format
+msgctxt "@info:whatsthis Accessible description for entering Panel edit mode click area"
+msgid "Open Panel configuration ui"
+msgstr "Buka tetapan panel"
+
+#: main.qml:474
+#, kde-format
+msgctxt "@action:button opens widget explorer"
+msgid "Add Widgets…"
+msgstr "Tambah Widget…"

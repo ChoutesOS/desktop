@@ -62,7 +62,9 @@ jobs:
             noto-fonts sddm ocean-sound-theme kirigami-addons qt6-tools imagemagick kconfig \
             cmake extra-cmake-modules gettext libplasma plasma5support qt6-websockets qt6-5compat kirigami \
             kdecoration kcmutils kcolorscheme kguiaddons kiconthemes kwindowsystem qt6-svg polkit layer-shell-qt qt6-declarative \
-            ninja kio kglobalaccel kservice kjobwidgets kcoreaddons plasma-activities plasma-activities-stats kpackage
+            ninja kio kglobalaccel kservice kjobwidgets kcoreaddons plasma-activities plasma-activities-stats kpackage \
+            kbookmarks kcrash kdbusaddons ki18n knewstuff knotifications knotifyconfig kparts kpty ktextwidgets \
+            kxmlgui libssh qt6-multimedia
       - uses: actions/checkout@v4
         with:
           repository: ChoutesOS/packaging
@@ -71,7 +73,7 @@ jobs:
         run: |
           useradd -m builder
           chown -R builder: "${GITHUB_WORKSPACE}"
-          for p in choutes-decoration choutes-motion choutes-music-widgets choutes-polkit-agent choutes-memory choutes-ui choutes-shell choutes-plasma-theme; do
+          for p in choutes-decoration choutes-motion choutes-music-widgets choutes-polkit-agent choutes-memory choutes-ui choutes-shell choutes-terminal choutes-plasma-theme; do
             [ -d "packages/${p}" ] || continue
             runuser -u builder -- bash -c "cd packages/${p} && PKGDEST=/tmp/theme makepkg --nodeps --force --noconfirm" || exit 1
           done
