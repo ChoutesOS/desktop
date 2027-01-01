@@ -29,7 +29,8 @@ _setup_relations() {
     provides+=("${p}=${pkgver}")
     conflicts+=("${p}")
   done
-  mapfile -t depends < <(_base_depends "${_replaces[@]}" | grep -vxF -f <(printf '%s\n' "${_replaces[@]}"))
+  # The usage statistics library is not used by these builds, so it is not pulled in.
+  mapfile -t depends < <(_base_depends "${_replaces[@]}" | grep -vxF -f <(printf '%s\n' "${_replaces[@]}" kuserfeedback))
 }
 
 build() {
