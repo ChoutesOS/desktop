@@ -51,16 +51,17 @@ menus() {
   q click right; sleep 3
   shot "${tag}-2-desktop-menu"
   q keys esc; sleep 2
-  q move $((W / 2 - 56)) $((H - 30)); sleep 1; q click right; sleep 3
+  # The taskbar is one island in the middle of the bottom edge; positions are from its centre.
+  q move $((W / 2 - 31)) $((H - 30)); sleep 1; q click right; sleep 3
   shot "${tag}-3-taskbar-menu"
   q keys esc; sleep 2
-  q move $((W - 140)) $((H - 30)); sleep 1; q click right; sleep 3
+  q move $((W / 2 + 256)) $((H - 30)); sleep 1; q click right; sleep 3
   shot "${tag}-3b-clock-menu"
   q keys esc; sleep 2
-  q move 34 $((H - 30)); sleep 1; q click; sleep 4
+  q move $((W / 2 - 321)) $((H - 30)); sleep 1; q click; sleep 4
   shot "${tag}-5-start"
   q keys esc; sleep 2
-  q move $((W - 145)) $((H - 30)); sleep 1; q click; sleep 4
+  q move $((W / 2 + 161)) $((H - 30)); sleep 1; q click; sleep 4
   shot "${tag}-6-tray"
   q keys esc; sleep 2
   q move $((W / 2)) $((H / 3)); sleep 1
@@ -138,13 +139,14 @@ start_vm 2
 wait_ssh 2 || exit 1
 login
 menus en
+# Malay from the next start of the session, as after choosing it in Settings and logging in again.
+vm 'printf "[Formats]\nLANG=ms_MY.UTF-8\n[Translations]\nLANGUAGE=ms\n" > ~/.config/plasma-localerc'
 vm 'sudo poweroff' || true
 sleep 15
 
 echo "=== third boot: Malay"
 start_vm 3
 wait_ssh 3 || exit 1
-vm 'printf "[Formats]\nLANG=ms_MY.UTF-8\n[Translations]\nLANGUAGE=ms\n" > ~/.config/plasma-localerc; sudo systemctl restart sddm'
 login
 menus ms
 vm 'cat /tmp/pacman.log /tmp/desktop.log /tmp/choutes.log' > "${out}/install.log" 2> /dev/null
