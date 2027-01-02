@@ -148,6 +148,7 @@ echo "=== third boot: Malay"
 start_vm 3
 wait_ssh 3 || exit 1
 login
+vm 'echo "--- language of the session:"; cat ~/.config/plasma-localerc; tr "\0" "\n" < /proc/$(pgrep -xo plasmashell)/environ | grep -E "^(LANG|LANGUAGE|LC_[A-Z]+)="; ls /usr/share/locale/ms/LC_MESSAGES | grep -c -E "^plasma"; locale -a | grep -i ^ms; LANG=ms_MY.UTF-8 LANGUAGE=ms gettext -d plasma_applet_org.kde.plasma.systemtray "Status and Notifications"; echo; cat /etc/locale.conf; grep -s -h -E "LANG|LC_" /etc/environment ~/.config/plasma-workspace/env/* /etc/profile.d/*.sh | head' || true
 menus ms
 vm 'cat /tmp/pacman.log /tmp/desktop.log /tmp/choutes.log' > "${out}/install.log" 2> /dev/null
 vm 'sudo poweroff' || true
