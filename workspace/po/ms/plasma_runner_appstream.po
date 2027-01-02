@@ -1,0 +1,22 @@
+# plasma_runner_appstream Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_runner_appstream\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: appstreamrunner.cpp:35
+#, kde-format
+msgid "Looks for non-installed components according to :q:"
+msgstr "Mencari komponen yang belum dipasang mengikut :q:"
+
+#: appstreamrunner.cpp:125
+#, kde-format
+msgid "Get %1…"
+msgstr "Dapatkan %1…"

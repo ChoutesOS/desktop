@@ -1,0 +1,108 @@
+# kscreenlocker_greet Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: kscreenlocker_greet\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: fallbacktheme/Greeter.qml:59
+msgid "Warning: Caps Lock on"
+msgstr "Amaran: Caps Lock hidup"
+
+#: fallbacktheme/Greeter.qml:75
+msgid "The session is locked"
+msgstr "Sesi dikunci"
+
+#: fallbacktheme/Greeter.qml:76
+msgid "The session has been locked by %1"
+msgstr "Sesi telah dikunci oleh %1"
+
+#: fallbacktheme/Greeter.qml:83
+msgid "Password"
+msgstr "Kata laluan"
+
+#: fallbacktheme/Greeter.qml:101
+msgid "(or place your fingerprint on the reader)"
+msgstr "(atau letakkan jari anda pada pembaca cap jari)"
+
+#: fallbacktheme/Greeter.qml:107
+msgid "(or use your smartcard)"
+msgstr "(atau guna kad pintar anda)"
+
+#: fallbacktheme/Greeter.qml:116
+msgid "&Switch Users"
+msgstr "&Tukar Pengguna"
+
+#: fallbacktheme/Greeter.qml:123
+msgid "Un&lock"
+msgstr "Buka &kunci"
+
+#: fallbacktheme/Greeter.qml:135
+msgid "Unlocking failed"
+msgstr "Gagal membuka kunci"
+
+#: main.cpp:102
+#, kde-format
+msgid "Greeter for the ChoutesOS Workspaces Screen locker"
+msgstr "Skrin sambutan untuk pengunci skrin ChoutesOS"
+
+#: main.cpp:106
+#, kde-format
+msgid "Starts the greeter in testing mode"
+msgstr "Mulakan skrin sambutan dalam mod ujian"
+
+#: main.cpp:109
+#, kde-format
+msgid "Starts the greeter with the selected shell theme (only in Testing mode)"
+msgstr "Mulakan skrin sambutan dengan tema shell yang dipilih (hanya dalam mod ujian)"
+
+#: main.cpp:113
+#, kde-format
+msgid "Lock immediately, ignoring any grace time etc."
+msgstr "Kunci serta-merta, abaikan masa tangguh dan lain-lain."
+
+#: main.cpp:115
+#, kde-format
+msgid "Delay till the lock user interface gets shown in milliseconds."
+msgstr "Tangguh sebelum antara muka kunci ditunjukkan, dalam milisaat."
+
+#: main.cpp:118
+#, kde-format
+msgid "Don't show any lock user interface."
+msgstr "Jangan tunjukkan antara muka kunci."
+
+#: pamauthenticatormodel.cpp:51
+#, kde-format
+msgctxt "authentication type in unlock dialogs"
+msgid "Password"
+msgstr "Kata laluan"
+
+#: pamauthenticatormodel.cpp:60
+#, kde-format
+msgctxt "authentication type in unlock dialogs"
+msgid "Smartcard"
+msgstr "Kad pintar"
+
+#: pamauthenticatormodel.cpp:67
+#, kde-format
+msgctxt "authentication type in unlock dialogs"
+msgid "Fingerprint"
+msgstr "Cap jari"
+
+#: pamauthenticatormodel.cpp:74
+#, kde-format
+msgctxt "authentication type in unlock dialogs - facial authentication"
+msgid "Face"
+msgstr "Wajah"
+
+#: pamauthenticatormodel.cpp:82
+#, kde-format
+msgctxt "authentication type in unlock dialogs - universal 2 factor authentication (yubikey etc)"
+msgid "Universal 2 Factor"
+msgstr "Universal 2 Factor"

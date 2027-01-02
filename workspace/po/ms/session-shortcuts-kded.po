@@ -1,0 +1,53 @@
+# session-shortcuts-kded Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: session-shortcuts-kded\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: main.cpp:32
+#, kde-format
+msgid "Session Management"
+msgstr "Pengurusan Sesi"
+
+#: main.cpp:39
+#, kde-format
+msgctxt "@action"
+msgid "Show Logout Screen"
+msgstr "Tunjukkan Skrin Log Keluar"
+
+#: main.cpp:48
+#, kde-format
+msgid "Log Out"
+msgstr "Log Keluar"
+
+#: main.cpp:54
+#, kde-format
+msgid "Shut Down"
+msgstr "Matikan"
+
+#: main.cpp:60
+#, kde-format
+msgid "Reboot"
+msgstr "Mula Semula"
+
+#: main.cpp:68
+#, kde-format
+msgid "Log Out Without Confirmation"
+msgstr "Log Keluar Tanpa Pengesahan"
+
+#: main.cpp:74
+#, kde-format
+msgid "Shut Down Without Confirmation"
+msgstr "Matikan Tanpa Pengesahan"
+
+#: main.cpp:80
+#, kde-format
+msgid "Reboot Without Confirmation"
+msgstr "Mula Semula Tanpa Pengesahan"

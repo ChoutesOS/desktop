@@ -1,0 +1,48 @@
+# plasma_applet_org.kde.plasma.appmenu Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.appmenu\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: appmenumodel.cpp:86
+#, kde-format
+msgid "Search"
+msgstr "Cari"
+
+#: appmenumodel.cpp:93
+#, kde-format
+msgid "Search…"
+msgstr "Cari…"
+
+#: qml/config.qml:13
+#, kde-format
+msgid "Appearance"
+msgstr "Rupa"
+
+#: qml/configGeneral.qml:21
+#, kde-format
+msgid "Use single button for application menu"
+msgstr "Guna satu butang untuk menu aplikasi"
+
+#: qml/configGeneral.qml:27
+#, kde-format
+msgid "Show full application menu"
+msgstr "Tunjukkan menu aplikasi penuh"
+
+#: qml/configGeneral.qml:32
+#, kde-format
+msgid "Show menus for apps on different screens"
+msgstr "Tunjukkan menu untuk aplikasi pada skrin lain"
+
+#: qml/MenuDelegate.qml:62
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Open a menu"
+msgstr "Buka menu"

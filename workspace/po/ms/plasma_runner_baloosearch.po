@@ -1,0 +1,83 @@
+# plasma_runner_baloosearch Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_runner_baloosearch\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: baloosearchrunner.cpp:42
+#, kde-format
+msgid "File Search"
+msgstr "Carian Fail"
+
+#: baloosearchrunner.cpp:69
+#, kde-format
+msgid "Open Containing Folder"
+msgstr "Buka Folder Induk"
+
+#: baloosearchrunner.cpp:93
+#, kde-format
+msgctxt "Audio files; translate this as a plural noun in languages with a plural form of the word"
+msgid "Audio"
+msgstr "Audio"
+
+#: baloosearchrunner.cpp:95
+#, kde-format
+msgid "Images"
+msgstr "Imej"
+
+#: baloosearchrunner.cpp:96
+#, kde-format
+msgid "Videos"
+msgstr "Video"
+
+#: baloosearchrunner.cpp:97
+#, kde-format
+msgid "Spreadsheets"
+msgstr "Hamparan"
+
+#: baloosearchrunner.cpp:98
+#, kde-format
+msgid "Presentations"
+msgstr "Persembahan"
+
+#: baloosearchrunner.cpp:99
+#, kde-format
+msgid "Folders"
+msgstr "Folder"
+
+#: baloosearchrunner.cpp:100
+#, kde-format
+msgid "Documents"
+msgstr "Dokumen"
+
+#: baloosearchrunner.cpp:101
+#, kde-format
+msgid "Archives"
+msgstr "Arkib"
+
+#: baloosearchrunner.cpp:102
+#, kde-format
+msgid "Texts"
+msgstr "Teks"
+
+#: baloosearchrunner.cpp:103
+#, kde-format
+msgid "Files"
+msgstr "Fail"

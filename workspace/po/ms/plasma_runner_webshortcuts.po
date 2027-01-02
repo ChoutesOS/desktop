@@ -6,17 +6,13 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_runner_webshortcuts\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-12 00:49+0000\n"
-"PO-Revision-Date: 2010-05-07 23:21+0800\n"
-"Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
-"Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: webshortcutrunner.cpp:42 webshortcutrunner.cpp:134 webshortcutrunner.cpp:151
 #, kde-format
@@ -31,14 +27,14 @@ msgstr "Buka \"%1\" dalam pelayar web dengan carian :q:."
 #: webshortcutrunner.cpp:71
 #, kde-format
 msgid "Search using the DuckDuckGo bang syntax"
-msgstr ""
+msgstr "Cari menggunakan sintaks bang DuckDuckGo"
 
 #: webshortcutrunner.cpp:99
 #, kde-format
 msgid "Search in private window"
-msgstr ""
+msgstr "Cari dalam tetingkap peribadi"
 
 #: webshortcutrunner.cpp:99
 #, kde-format
 msgid "Search in incognito window"
-msgstr ""
+msgstr "Cari dalam tetingkap inkognito"

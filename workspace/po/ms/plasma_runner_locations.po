@@ -6,26 +6,18 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_runner_locations\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2009-06-01 00:46+0800\n"
-"Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
-"Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: locationrunner.cpp:30
 #, kde-format
-msgid ""
-"Finds local directories and files, network locations and Internet sites with "
-"paths matching :q:."
-msgstr ""
-"Mencari direktori dan fail tempatan, lokasi rangkaian dan laman Internet "
-"dengan laluan sepadan :q:."
+msgid "Finds local directories and files, network locations and Internet sites with paths matching :q:."
+msgstr "Mencari direktori dan fail tempatan, lokasi rangkaian dan laman Internet dengan laluan sepadan :q:."
 
 #: locationrunner.cpp:52
 #, kde-format
@@ -45,4 +37,4 @@ msgstr "Pergi ke %1"
 #: locationrunner.cpp:90
 #, kde-format
 msgid "Send email to %1"
-msgstr ""
+msgstr "Hantar e-mel kepada %1"

@@ -1,0 +1,314 @@
+# libplasma6 Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: libplasma6\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: declarativeimports/plasmaextracomponents/qml/BasicPlasmoidHeading.qml:82
+#, kde-format
+msgid "More actions"
+msgstr "Tindakan lain"
+
+#: declarativeimports/plasmaextracomponents/qml/ContextualHelpButton.qml:58
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Contextual Help"
+msgstr "Tunjukkan Bantuan Konteks"
+
+#: declarativeimports/plasmaextracomponents/qml/ExpandableListItem.qml:587
+#, kde-format
+msgctxt "@action:button"
+msgid "Collapse"
+msgstr "Kuncupkan"
+
+#: declarativeimports/plasmaextracomponents/qml/ExpandableListItem.qml:587
+#, kde-format
+msgctxt "@action:button"
+msgid "Expand"
+msgstr "Kembangkan"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:50
+#, kde-format
+msgid "Password"
+msgstr "Kata laluan"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:57
+#, kde-format
+msgctxt "@action:button in text field, tooltip/accessible only, displays placeholders for characters"
+msgid "Hide Password"
+msgstr "Sembunyikan Kata Laluan"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:58
+#, kde-format
+msgctxt "@action:button in text field, tooltip/accessible only, reveals password chracters"
+msgid "Show Password"
+msgstr "Tunjukkan Kata Laluan"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:62
+#, kde-format
+msgid "Search…"
+msgstr "Cari…"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:64
+#, kde-format
+msgid "Search"
+msgstr "Cari"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:75
+#, kde-format
+msgid "Clear search"
+msgstr "Kosongkan carian"
+
+#: plasma/applet.cpp:299
+#, kde-format
+msgid "Unknown"
+msgstr "Tidak diketahui"
+
+#: plasma/applet.cpp:745
+#, kde-format
+msgid "Activate %1 Widget"
+msgstr "Aktifkan Widget %1"
+
+#: plasma/containment.cpp:112 plasma/private/applet_p.cpp:98
+#, kde-format
+msgctxt "%1 is the name of the applet"
+msgid "Remove %1"
+msgstr "Buang %1"
+
+#: plasma/containment.cpp:118 plasma/corona.cpp:314 plasma/corona.cpp:435
+#, kde-format
+msgid "Enter Edit Mode"
+msgstr "Masuk Mod Sunting"
+
+#: plasma/containment.cpp:121 plasma/private/applet_p.cpp:103
+#, kde-format
+msgctxt "%1 is the name of the applet"
+msgid "Configure %1..."
+msgstr "Tetapkan %1..."
+
+#: plasma/corona.cpp:263 plasma/corona.cpp:420
+#, kde-format
+msgid "Lock Widgets"
+msgstr "Kunci Widget"
+
+#: plasma/corona.cpp:263
+#, kde-format
+msgid "Unlock Widgets"
+msgstr "Buka Kunci Widget"
+
+#: plasma/corona.cpp:312
+#, kde-format
+msgid "Exit Edit Mode"
+msgstr "Keluar Mod Sunting"
+
+#: plasma/pluginloader.cpp:145
+#, kde-format
+msgid "Could not find requested component: %1"
+msgstr "Komponen yang diminta tidak dijumpai: %1"
+
+#: plasma/private/applet_p.cpp:116
+#, kde-format
+msgid "Show Alternatives..."
+msgstr "Tunjukkan Alternatif..."
+
+#: plasma/private/applet_p.cpp:234
+#, kde-format
+msgid "Widget Removed"
+msgstr "Widget Dibuang"
+
+#: plasma/private/applet_p.cpp:235
+#, kde-format
+msgid "The widget \"%1\" has been removed."
+msgstr "Widget \"%1\" telah dibuang."
+
+#: plasma/private/applet_p.cpp:239
+#, kde-format
+msgid "Panel Removed"
+msgstr "Panel Dibuang"
+
+#: plasma/private/applet_p.cpp:240
+#, kde-format
+msgid "A panel has been removed."
+msgstr "Sebuah panel telah dibuang."
+
+#: plasma/private/applet_p.cpp:243
+#, kde-format
+msgid "Desktop Removed"
+msgstr "Desktop Dibuang"
+
+#: plasma/private/applet_p.cpp:244
+#, kde-format
+msgid "A desktop has been removed."
+msgstr "Sebuah desktop telah dibuang."
+
+#: plasma/private/applet_p.cpp:247
+#, kde-format
+msgid "Undo"
+msgstr "Buat Asal"
+
+#: plasma/private/applet_p.cpp:317
+#, kde-format
+msgid "Widget Settings"
+msgstr "Tetapan Widget"
+
+#: plasma/private/applet_p.cpp:323
+#, kde-format
+msgid "Remove this Widget"
+msgstr "Buang Widget Ini"
+
+#: plasma/private/containment_p.cpp:54
+#, kde-format
+msgid "Remove this Panel"
+msgstr "Buang Panel Ini"
+
+#: plasma/private/containment_p.cpp:56
+#, kde-format
+msgid "Remove this Activity"
+msgstr "Buang Aktiviti Ini"
+
+#: plasma/private/containment_p.cpp:61
+#, kde-format
+msgid "Activity Settings"
+msgstr "Tetapan Aktiviti"
+
+#: plasma/private/containment_p.cpp:73
+#, kde-format
+msgid "Add or Manage Widgets…"
+msgstr "Tambah atau Urus Widget…"
+
+#: plasmaquick/appletquickitem.cpp:548
+#, kde-format
+msgid "The root item of %1 must be of type ContainmentItem"
+msgstr "Item akar %1 mesti berjenis ContainmentItem"
+
+#: plasmaquick/appletquickitem.cpp:553
+#, kde-format
+msgid "The root item of %1 must be of type PlasmoidItem"
+msgstr "Item akar %1 mesti berjenis PlasmoidItem"
+
+#: plasmaquick/appletquickitem.cpp:561
+#, kde-format
+msgid "Unknown Applet"
+msgstr "Aplet Tidak Diketahui"
+
+#: plasmaquick/appletquickitem.cpp:575
+#, kde-format
+msgid "This widget was written for an unknown older version of ChoutesOS and is not compatible with ChoutesOS %1. Please contact the widget's author for an updated version."
+msgstr "Widget ini ditulis untuk versi lama ChoutesOS yang tidak diketahui dan tidak serasi dengan ChoutesOS %1. Sila hubungi pembuat widget untuk versi terkini."
+
+#: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585 plasmaquick/appletquickitem.cpp:591
+#, kde-format
+msgid "%1 is not compatible with ChoutesOS %2"
+msgstr "%1 tidak serasi dengan ChoutesOS %2"
+
+#: plasmaquick/appletquickitem.cpp:582
+#, kde-format
+msgid "This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. Please contact the widget's author for an updated version."
+msgstr "Widget ini ditulis untuk ChoutesOS %1 dan tidak serasi dengan ChoutesOS %2. Sila hubungi pembuat widget untuk versi terkini."
+
+#: plasmaquick/appletquickitem.cpp:588
+#, kde-format
+msgid "This widget was written for ChoutesOS %1 and is not compatible with ChoutesOS %2. Please update ChoutesOS in order to use the widget."
+msgstr "Widget ini ditulis untuk ChoutesOS %1 dan tidak serasi dengan ChoutesOS %2. Sila kemas kini ChoutesOS untuk menggunakan widget ini."
+
+#: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
+#, kde-format
+msgid "Sorry! There was an error loading %1."
+msgstr "Maaf! Ralat berlaku semasa memuatkan %1."
+
+#: plasmaquick/appletquickitem.cpp:614
+#, kde-format
+msgid "Error loading QML file: %1 %2"
+msgstr "Ralat memuatkan fail QML: %1 %2"
+
+#: plasmaquick/appletquickitem.cpp:618
+#, kde-format
+msgid "Error loading Applet: package %1 does not exist."
+msgstr "Ralat memuatkan aplet: pakej %1 tidak wujud."
+
+#: plasmaquick/appletquickitem.cpp:623
+#, kde-format
+msgctxt "@info"
+msgid "Error loading Applet: package format is invalid (does not contain any metadata)."
+msgstr "Ralat memuatkan aplet: format pakej tidak sah (tiada metadata)."
+
+#: plasmaquick/configview.cpp:194
+#, kde-format
+msgid "%1 — %2 Settings"
+msgstr "Tetapan %1 — %2"
+
+#: plasmaquick/configview.cpp:195
+#, kde-format
+msgid "%1 Settings"
+msgstr "Tetapan %1"
+
+#: plasmaquick/containmentview.cpp:325
+#, kde-format
+msgctxt "Fatal error message: impossible to show panels or desktops"
+msgid "There was a problem loading %1. Please check your installation."
+msgstr "Ada masalah memuatkan %1. Sila semak pemasangan anda."
+
+#: plasmaquick/containmentview.cpp:327
+#, kde-format
+msgid "Error Starting ChoutesOS"
+msgstr "Ralat Memulakan ChoutesOS"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:574
+#, kde-format
+msgid "ChoutesOS Package"
+msgstr "Pakej ChoutesOS"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:578
+#, kde-format
+msgid "Install"
+msgstr "Pasang"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:589
+#, kde-format
+msgid "Package Installation Failed"
+msgstr "Pemasangan Pakej Gagal"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:605
+#, kde-format
+msgid "The package you just dropped is invalid."
+msgstr "Pakej yang anda lepaskan tidak sah."
+
+#: plasmaquick/plasmoid/containmentitem.cpp:614
+#, kde-format
+msgid "Widgets"
+msgstr "Widget"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:619
+#, kde-format
+msgctxt "Add widget"
+msgid "Add %1"
+msgstr "Tambah %1"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:633
+#, kde-format
+msgctxt "Add icon widget"
+msgid "Add Icon"
+msgstr "Tambah Ikon"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:645
+#, kde-format
+msgid "Wallpaper"
+msgstr "Kertas Dinding"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:655
+#, kde-format
+msgctxt "Set wallpaper"
+msgid "Set %1"
+msgstr "Tetapkan %1"
+
+#: plasmaquick/plasmoid/dropmenu.cpp:29
+#, kde-format
+msgid "Content dropped"
+msgstr "Kandungan dilepaskan"

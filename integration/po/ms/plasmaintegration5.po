@@ -1,0 +1,83 @@
+# plasmaintegration5 Malay (ms) translation.
+# This file is distributed under the same license as the package it belongs to.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmaintegration5\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: platformtheme/kdeplatformfiledialoghelper.cpp:242
+#, kde-format
+msgctxt "@title:window"
+msgid "Save File"
+msgstr "Simpan Fail"
+
+#: platformtheme/kdeplatformfiledialoghelper.cpp:244
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Folder"
+msgstr "Pilih Folder"
+
+#: platformtheme/kdeplatformfiledialoghelper.cpp:244
+#, kde-format
+msgctxt "@title:window"
+msgid "Open File"
+msgstr "Buka Fail"
+
+#: platformtheme/kdeplatformtheme.cpp:290
+#, kde-format
+msgctxt "@action:button"
+msgid "Save All"
+msgstr "Simpan Semua"
+
+#: platformtheme/kdeplatformtheme.cpp:294
+#, kde-format
+msgctxt "@action:button"
+msgid "&Yes"
+msgstr "&Ya"
+
+#: platformtheme/kdeplatformtheme.cpp:296
+#, kde-format
+msgctxt "@action:button"
+msgid "Yes to All"
+msgstr "Ya untuk Semua"
+
+#: platformtheme/kdeplatformtheme.cpp:298
+#, kde-format
+msgctxt "@action:button"
+msgid "&No"
+msgstr "&Tidak"
+
+#: platformtheme/kdeplatformtheme.cpp:300
+#, kde-format
+msgctxt "@action:button"
+msgid "No to All"
+msgstr "Tidak untuk Semua"
+
+#: platformtheme/kdeplatformtheme.cpp:303
+#, kde-format
+msgctxt "@action:button"
+msgid "Abort"
+msgstr "Henti"
+
+#: platformtheme/kdeplatformtheme.cpp:305
+#, kde-format
+msgctxt "@action:button"
+msgid "Retry"
+msgstr "Cuba Lagi"
+
+#: platformtheme/kdeplatformtheme.cpp:307
+#, kde-format
+msgctxt "@action:button"
+msgid "Ignore"
+msgstr "Abaikan"
+
+#: platformtheme/kioopenwith.cpp:125
+#, kde-format
+msgid "Failed to launch for unknown reasons. Please try with a pre-existing application."
+msgstr "Gagal dibuka atas sebab yang tidak diketahui. Cuba dengan aplikasi yang sedia ada."

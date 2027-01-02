@@ -5,18 +5,14 @@
 # Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>, 2009, 2010.
 msgid ""
 msgstr ""
-"Project-Id-Version: plasma_applet_lockout\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-03-03 00:49+0000\n"
-"PO-Revision-Date: 2010-01-19 00:37+0800\n"
-"Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>\n"
-"Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
+"Project-Id-Version: plasma_applet_org.kde.plasma.lock_logout\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: config.qml:13
 #, kde-format
@@ -26,7 +22,7 @@ msgstr "Umum"
 #: ConfigGeneral.qml:120
 #, kde-format
 msgid "Unavailable"
-msgstr ""
+msgstr "Tidak tersedia"
 
 #: data.js:5
 #, kde-format
@@ -41,62 +37,59 @@ msgstr "Kunci skrin"
 #: data.js:12
 #, kde-format
 msgid "Switch user…"
-msgstr ""
+msgstr "Tukar pengguna…"
 
 #: data.js:13
 #, kde-format
 msgid "Start a parallel session as a different user"
-msgstr ""
+msgstr "Mulakan sesi selari sebagai pengguna lain"
 
 #: data.js:19
 #, kde-format
 msgid "Shut down"
-msgstr ""
+msgstr "Matikan"
 
 #: data.js:20
-#, fuzzy, kde-format
-#| msgid "Logout, turn off or restart the computer"
+#, kde-format
 msgid "Turn off the computer"
-msgstr "Logkeluar, matikan atau ulangmula komputer"
+msgstr "Matikan komputer"
 
 #: data.js:26
 #, kde-format
 msgid "Restart"
-msgstr ""
+msgstr "Mula Semula"
 
 #: data.js:27
 #, kde-format
 msgid "Reboot the computer"
-msgstr ""
+msgstr "Mula semula komputer"
 
 #: data.js:33
 #, kde-format
 msgid "Log out"
-msgstr ""
+msgstr "Log keluar"
 
 #: data.js:34
 #, kde-format
 msgid "End the session"
-msgstr ""
+msgstr "Tamatkan sesi"
 
 #: data.js:40
-#, fuzzy, kde-format
-#| msgid "Show logout button"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show logout screen"
-msgstr "Papar butang logkeluar"
+msgstr "Tunjukkan skrin log keluar"
 
 #: data.js:41
-#, fuzzy, kde-format
-#| msgid "Logout, turn off or restart the computer"
+#, kde-format
 msgid "Log out, turn off, or restart the computer"
-msgstr "Logkeluar, matikan atau ulangmula komputer"
+msgstr "Log keluar, matikan atau mula semula komputer"
 
 #: data.js:47
 #, kde-format
 msgctxt "Suspend to RAM"
 msgid "Sleep"
-msgstr ""
+msgstr "Tidur"
 
 #: data.js:48
 #, kde-format
@@ -112,42 +105,3 @@ msgstr "Hibernasi"
 #, kde-format
 msgid "Hibernate (suspend to disk)"
 msgstr "Hibernasi (gantung ke cakera)"
-
-#, fuzzy
-#~| msgid "Show lock button"
-#~ msgctxt ""
-#~ "Heading for a list of actions (leave, lock, switch user, hibernate, "
-#~ "suspend)"
-#~ msgid "Show actions:"
-#~ msgstr "Papar butang kunci"
-
-#, fuzzy
-#~| msgid "Show logout button"
-#~ msgctxt "@option:check"
-#~ msgid "Show logout screen"
-#~ msgstr "Papar butang logkeluar"
-
-#, fuzzy
-#~| msgid "Leave..."
-#~ msgid "Leave"
-#~ msgstr "Tinggalkan..."
-
-#~ msgid "Leave..."
-#~ msgstr "Tinggalkan..."
-
-#~ msgid "Suspend"
-#~ msgstr "Gantung"
-
-#~ msgid "Configure Lock/Logout"
-#~ msgstr "Tetapkan Kunci/Logkeluar"
-
-#, fuzzy
-#~| msgid "Show sleep button"
-#~ msgid "Show \"switch user\" button"
-#~ msgstr "Papar butang tidur"
-
-#~ msgid "Show hibernate button"
-#~ msgstr "Papar butang hibernasi"
-
-#~ msgid "Show sleep button"
-#~ msgstr "Papar butang tidur"

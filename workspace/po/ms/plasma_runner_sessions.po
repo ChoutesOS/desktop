@@ -7,26 +7,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_runner_sessions\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2011-06-23 22:51+0800\n"
-"Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@gmail.com>\n"
-"Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
+"Report-Msgid-Bugs-To: https://github.com/ChoutesOS/desktop/issues\n"
+"Language-Team: Malay\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: sessionrunner.cpp:20
-#, fuzzy, kde-format
-#| msgid "log out"
-msgctxt ""
-"KRunner keywords (split by semicolons without whitespace) to log out of the "
-"session"
+#, kde-format
+msgctxt "KRunner keywords (split by semicolons without whitespace) to log out of the session"
 msgid "logout;log out"
-msgstr "log keluar"
+msgstr "logout;log out;log keluar"
 
 #: sessionrunner.cpp:23
 #, kde-format
@@ -34,14 +27,10 @@ msgid "Logs out, exiting the current desktop session"
 msgstr "Log keluar, mematikan sesi semasa desktop"
 
 #: sessionrunner.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "shutdown computer command"
-#| msgid "shutdown"
-msgctxt ""
-"KRunner keywords (split by semicolons without whitespace) to shut down the "
-"computer"
+#, kde-format
+msgctxt "KRunner keywords (split by semicolons without whitespace) to shut down the computer"
 msgid "shutdown;shut down;power;poweroff;power off"
-msgstr "matikan"
+msgstr "shutdown;shut down;power;poweroff;power off;matikan;tutup"
 
 #: sessionrunner.cpp:30
 #, kde-format
@@ -49,14 +38,10 @@ msgid "Turns off the computer"
 msgstr "Matikan komputer"
 
 #: sessionrunner.cpp:33
-#, fuzzy, kde-format
-#| msgctxt "restart computer command"
-#| msgid "restart"
-msgctxt ""
-"KRunner keywords (split by semicolons without whitespace) to restart the "
-"computer"
+#, kde-format
+msgctxt "KRunner keywords (split by semicolons without whitespace) to restart the computer"
 msgid "restart;reboot"
-msgstr "ulangmula"
+msgstr "restart;reboot;mula semula"
 
 #: sessionrunner.cpp:36
 #, kde-format
@@ -64,12 +49,10 @@ msgid "Reboots the computer"
 msgstr "Ulangmula komputer"
 
 #: sessionrunner.cpp:40
-#, fuzzy, kde-format
-#| msgid "Lock the screen"
-msgctxt ""
-"KRunner keywords (split by semicolons without whitespace) to lock the screen"
+#, kde-format
+msgctxt "KRunner keywords (split by semicolons without whitespace) to lock the screen"
 msgid "lock;lock screen"
-msgstr "Kunci skrin"
+msgstr "lock;lock screen;kunci;kunci skrin"
 
 #: sessionrunner.cpp:42
 #, kde-format
@@ -77,174 +60,57 @@ msgid "Locks the current sessions and starts the screen saver"
 msgstr "Kunci sesi semasa dan mulakan penghias skrin"
 
 #: sessionrunner.cpp:45
-#, fuzzy, kde-format
-#| msgid "new session"
-msgctxt ""
-"KRunner keywords (split by semicolons without whitespace) to save the "
-"desktop session"
+#, kde-format
+msgctxt "KRunner keywords (split by semicolons without whitespace) to save the desktop session"
 msgid "save;save session"
-msgstr "sesi baru"
+msgstr "save;save session;simpan;simpan sesi"
 
 #: sessionrunner.cpp:48
 #, kde-format
 msgid "Saves the current session for session restoration"
-msgstr ""
+msgstr "Simpan sesi semasa untuk dipulihkan nanti"
 
 #: sessionrunner.cpp:51
-#, fuzzy, kde-format
-#| msgid "switch user"
-msgctxt ""
-"KRunner keywords (split by semicolons without whitespace) to switch user "
-"sessions"
+#, kde-format
+msgctxt "KRunner keywords (split by semicolons without whitespace) to switch user sessions"
 msgid "switch user;new session"
-msgstr "tukar pengguna"
+msgstr "switch user;new session;tukar pengguna;sesi baharu"
 
 #: sessionrunner.cpp:54
-#, fuzzy, kde-format
-#| msgid "Starts a new session as a different user"
+#, kde-format
 msgid "Switch to a session as a different user"
-msgstr "Mulakan sesi baru sebagai pengguna lain"
+msgstr "Tukar ke sesi sebagai pengguna lain"
 
 #: sessionrunner.cpp:75
 #, kde-format
 msgctxt "log out command"
 msgid "Log Out"
-msgstr ""
+msgstr "Log Keluar"
 
 #: sessionrunner.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "shutdown computer command"
-#| msgid "shutdown"
+#, kde-format
 msgctxt "turn off computer command"
 msgid "Shut Down"
-msgstr "matikan"
+msgstr "Matikan"
 
 #: sessionrunner.cpp:90
-#, fuzzy, kde-format
-#| msgctxt "restart computer command"
-#| msgid "restart"
+#, kde-format
 msgctxt "restart computer command"
 msgid "Restart"
-msgstr "ulangmula"
+msgstr "Mula Semula"
 
 #: sessionrunner.cpp:97
 #, kde-format
 msgctxt "lock screen command"
 msgid "Lock"
-msgstr ""
+msgstr "Kunci"
 
 #: sessionrunner.cpp:104
-#, fuzzy, kde-format
-#| msgid "new session"
+#, kde-format
 msgid "Save Session"
-msgstr "sesi baru"
+msgstr "Simpan Sesi"
 
 #: sessionrunner.cpp:111
-#, fuzzy, kde-format
-#| msgid "switch user"
+#, kde-format
 msgid "Switch User"
-msgstr "tukar pengguna"
-
-#, fuzzy
-#~| msgctxt "User sessions"
-#~| msgid "sessions"
-#~ msgctxt "KRunner keyword to list user sessions"
-#~ msgid "sessions"
-#~ msgstr "sesi"
-
-#~ msgid "Lists all sessions"
-#~ msgstr "Senaraikan semua sesi"
-
-#, fuzzy
-#~| msgctxt "switch user command"
-#~| msgid "switch"
-#~ msgctxt "KRunner keyword to switch user sessions"
-#~ msgid "switch"
-#~ msgstr "tukar"
-
-#~ msgid ""
-#~ "Switches to the active session for the user :q:, or lists all active "
-#~ "sessions if :q: is not provided"
-#~ msgstr ""
-#~ "Menukar ke sesi aktif untuk pengguna :q:, atau senaraikan semua sesi "
-#~ "aktif jika :q: tidak diberikan"
-
-#, fuzzy
-#~| msgid "New Session"
-#~ msgid "New Desktop Session"
-#~ msgstr "Sesi Baru"
-
-#~ msgctxt "log out command"
-#~ msgid "logout"
-#~ msgstr "logkeluar"
-
-#~ msgctxt "lock screen command"
-#~ msgid "lock"
-#~ msgstr "kunci"
-
-#~ msgctxt "restart computer command"
-#~ msgid "reboot"
-#~ msgstr "ulangmula"
-
-#~ msgctxt "switch user command"
-#~ msgid "switch :q:"
-#~ msgstr "tukar :q:"
-
-#~ msgid "new session"
-#~ msgstr "sesi baru"
-
-#~ msgctxt "log out command"
-#~ msgid "Logout"
-#~ msgstr "Logkeluar"
-
-#~ msgid "Restart the computer"
-#~ msgstr "Ulangmula komputer"
-
-#, fuzzy
-#~| msgctxt "shutdown computer command"
-#~| msgid "shutdown"
-#~ msgctxt "shut down computer command"
-#~ msgid "shutdown"
-#~ msgstr "matikan"
-
-#, fuzzy
-#~| msgid "Shutdown the computer"
-#~ msgid "Shut down the computer"
-#~ msgstr "Matikan komputer"
-
-#, fuzzy
-#~| msgid "new session"
-#~ msgid "Save the session"
-#~ msgstr "sesi baru"
-
-#~ msgid "Warning - New Session"
-#~ msgstr "Amaran - Sesi Baru"
-
-#, fuzzy
-#~| msgid ""
-#~| "<p>You have chosen to open another desktop session.<br />The current "
-#~| "session will be hidden and a new login screen will be displayed.<br />An "
-#~| "F-key is assigned to each session; F%1 is usually assigned to the first "
-#~| "session, F%2 to the second session and so on. You can switch between "
-#~| "sessions by pressing Ctrl, Alt and the appropriate F-key at the same "
-#~| "time. Additionally, the KDE Panel and Desktop menus have actions for "
-#~| "switching between sessions.</p>"
-#~ msgid ""
-#~ "<p>You have chosen to open another desktop session.<br />The current "
-#~ "session will be hidden and a new login screen will be displayed.<br />An "
-#~ "F-key is assigned to each session; F%1 is usually assigned to the first "
-#~ "session, F%2 to the second session and so on. You can switch between "
-#~ "sessions by pressing Ctrl, Alt and the appropriate F-key at the same "
-#~ "time. Additionally, the Plasma Panel and Desktop menus have actions for "
-#~ "switching between sessions.</p>"
-#~ msgstr ""
-#~ "<p>Anda telah memilih untuk membuka sesi desktop lain.<br />Sesi semasa "
-#~ "akan disembunyikan dan skrin logmasuk baru akan dipaparkan.<br />Kekunci-"
-#~ "F diwakilkan kepada setiap sesi; F%1 biasanya diwakilkan kepada sesi "
-#~ "pertama, F%2 kepada sesi kedua dan seterusnya. Anda boleh menukar antara "
-#~ "sesi sengan menekan Ctrl, Alt dan kekunci-F yang sepatutnya pada masa "
-#~ "yang sama. Tambahan lagi, Panel KDE dan menu Desktop mempunyai tindakan "
-#~ "untuk menukar antara sesi.</p>"
-
-#~ msgid "&Start New Session"
-#~ msgstr "Mulakan &Sesi Baru"
+msgstr "Tukar Pengguna"

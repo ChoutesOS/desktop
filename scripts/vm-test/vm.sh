@@ -98,14 +98,17 @@ vm 'sudo pacman -Sy --noconfirm archlinux-keyring > /dev/null && sudo pacman -Su
   powerdevil > /tmp/pacman.log 2>&1; echo "base: $?"; tail -2 /tmp/pacman.log
   sudo pacman-key --add ~/choutes.gpg > /dev/null 2>&1
   while read -r line; do sudo pacman-key --lsign-key "${line%%:*}" > /dev/null 2>&1; done < ~/choutes-trusted
-  printf "\n[choutes]\nServer = https://packages.choutes.com/\$arch\n" | sudo tee -a /etc/pacman.conf > /dev/null
+  # On installed systems the ChoutesOS repository comes before the base repositories (repo-priority),
+  # which is what lets its packages take the place of base packages at a normal update.
+  sudo sed -i "0,/^\[core\]/s//[choutes]\nServer = https:\/\/packages.choutes.com\/\$arch\n\n[core]/" /etc/pacman.conf
   # First the system as a Stable user has it today: the base desktop with the published ChoutesOS look.
   sudo pacman -Sy --noconfirm --needed choutes-wallpapers choutes-plasma-theme > /tmp/choutes.log 2>&1; echo "Stable look: $?"; tail -3 /tmp/choutes.log
   # Then an ordinary system update from a repository that holds the new packages, as the update will.
   sudo mkdir -p /srv/update && sudo cp ~/choutes-*.pkg.tar.zst /srv/update/ && sudo rm -f /srv/update/*-debug-*.pkg.tar.zst
   echo "--- packages in the update:"; ls /srv/update | grep -c pkg.tar.zst
   sudo repo-add -q /srv/update/update.db.tar.gz /srv/update/*.pkg.tar.zst
-  printf "\n[update]\nSigLevel = Optional TrustAll\nServer = file:///srv/update\n" | sudo tee -a /etc/pacman.conf > /dev/null
+  sudo sed -i "0,/^\[choutes\]/s//[update]\nSigLevel = Optional TrustAll\nServer = file:\/\/\/srv\/update\n\n[choutes]/" /etc/pacman.conf
+  grep "^\[" /etc/pacman.conf | tr "\n" " "; echo
   sudo pacman -Syu --noconfirm > /tmp/desktop.log 2>&1; echo "system update: $?"
   grep -E "^:: (Replace|.*conflict)|^error|^warning: .*(replac|conflict)" /tmp/desktop.log | head -20; tail -4 /tmp/desktop.log
   echo "--- left from the base desktop (should be none):"
